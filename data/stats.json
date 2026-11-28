@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T07:55:16",
+  "generatedAt": "2026-11-28T08:55:16",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1429,
-    "bookingsObserved": 960,
+    "bookingsTracked": 1430,
+    "bookingsObserved": 961,
     "releasesObserved": 933,
-    "inCustody": 496,
+    "inCustody": 497,
     "uniquePeople": 1378
   },
   "bookingsByDay": [
@@ -253,8 +253,8 @@
     },
     {
       "name": "MALICIOUS MISCHIEF-3",
-      "count": 74,
-      "pct": 1.1
+      "count": 75,
+      "pct": 1.2
     },
     {
       "name": "POSSESS DEPICTIONS OF A MINOR 1 ENGAGED IN SEXUALLY EXPLICIT CONDUCT",
@@ -266,7 +266,7 @@
     {
       "name": "SO6",
       "count": 741,
-      "pct": 52.2,
+      "pct": 52.1,
       "label": "SO6"
     },
     {
@@ -319,7 +319,7 @@
     },
     {
       "name": "TRB",
-      "count": 11,
+      "count": 12,
       "pct": 0.8,
       "label": "TRB"
     }
@@ -328,7 +328,7 @@
     {
       "name": "DARR",
       "count": 951,
-      "pct": 17.4,
+      "pct": 17.3,
       "label": "District Court (DARR)"
     },
     {
@@ -402,24 +402,24 @@
     {
       "name": "GM",
       "count": 2889,
-      "pct": 45,
+      "pct": 44.9,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1450,
+      "count": 1452,
       "pct": 22.6,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 964,
+      "count": 966,
       "pct": 15,
       "label": "Class B Felony"
     },
     {
       "name": "M",
-      "count": 615,
+      "count": 616,
       "pct": 9.6,
       "label": "Misdemeanor"
     },
@@ -451,8 +451,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 14,
-      "pct": 2.9
+      "count": 15,
+      "pct": 3.1
     },
     {
       "name": "B",
@@ -462,7 +462,7 @@
     {
       "name": "C",
       "count": 41,
-      "pct": 8.6
+      "pct": 8.5
     },
     {
       "name": "D",
@@ -516,16 +516,16 @@
     {
       "name": "NONE",
       "count": 3381,
-      "pct": 52.6
+      "pct": 52.5
     },
     {
       "name": "COMBINED",
-      "count": 1905,
-      "pct": 29.6
+      "count": 1909,
+      "pct": 29.7
     },
     {
       "name": "BAIL BOND",
-      "count": 1146,
+      "count": 1147,
       "pct": 17.8
     },
     {
@@ -564,15 +564,15 @@
         "count": 77
       }
     ],
-    "currentMedianDaysHeld": 45.4,
-    "currentLongestDaysHeld": 1079.3
+    "currentMedianDaysHeld": 45.5,
+    "currentLongestDaysHeld": 1079.4
   },
   "bond": {
-    "withBond": 346,
+    "withBond": 347,
     "noBond": 150,
-    "medianBond": 27750,
+    "medianBond": 28000,
     "maxBond": 10005000,
-    "totalBond": 61909225
+    "totalBond": 61949225
   },
   "chargesPerBooking": 4.5
 }
