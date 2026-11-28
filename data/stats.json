@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T06:55:17",
+  "generatedAt": "2026-11-28T07:55:16",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1428,
-    "bookingsObserved": 959,
+    "bookingsTracked": 1429,
+    "bookingsObserved": 960,
     "releasesObserved": 933,
-    "inCustody": 495,
-    "uniquePeople": 1377
+    "inCustody": 496,
+    "uniquePeople": 1378
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-28",
-      "booked": 4,
+      "booked": 5,
       "released": 0
     }
   ],
@@ -272,7 +272,7 @@
     {
       "name": "VPD",
       "count": 347,
-      "pct": 24.5,
+      "pct": 24.4,
       "label": "Vancouver Police"
     },
     {
@@ -318,10 +318,10 @@
       "label": "RPD"
     },
     {
-      "name": "CKP",
-      "count": 10,
-      "pct": 0.7,
-      "label": "CKP"
+      "name": "TRB",
+      "count": 11,
+      "pct": 0.8,
+      "label": "TRB"
     }
   ],
   "courts": [
@@ -340,7 +340,7 @@
     {
       "name": "S3",
       "count": 715,
-      "pct": 13.1,
+      "pct": 13,
       "label": "Superior Court (S3)"
     },
     {
@@ -413,7 +413,7 @@
     },
     {
       "name": "FB",
-      "count": 963,
+      "count": 964,
       "pct": 15,
       "label": "Class B Felony"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 29,
-      "pct": 6.1
+      "count": 30,
+      "pct": 6.3
     },
     {
       "name": "C",
@@ -472,17 +472,17 @@
     {
       "name": "E",
       "count": 104,
-      "pct": 21.8
+      "pct": 21.7
     },
     {
       "name": "F",
       "count": 106,
-      "pct": 22.2
+      "pct": 22.1
     },
     {
       "name": "G",
       "count": 105,
-      "pct": 22
+      "pct": 21.9
     },
     {
       "name": "H",
@@ -515,8 +515,8 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3380,
-      "pct": 52.5
+      "count": 3381,
+      "pct": 52.6
     },
     {
       "name": "COMBINED",
@@ -564,12 +564,12 @@
         "count": 77
       }
     ],
-    "currentMedianDaysHeld": 45.5,
+    "currentMedianDaysHeld": 45.4,
     "currentLongestDaysHeld": 1079.3
   },
   "bond": {
     "withBond": 346,
-    "noBond": 149,
+    "noBond": 150,
     "medianBond": 27750,
     "maxBond": 10005000,
     "totalBond": 61909225
