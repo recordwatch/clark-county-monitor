@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T13:55:17",
+  "generatedAt": "2026-11-28T14:55:16",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1432,
-    "bookingsObserved": 963,
+    "bookingsTracked": 1433,
+    "bookingsObserved": 964,
     "releasesObserved": 933,
-    "inCustody": 499,
-    "uniquePeople": 1380
+    "inCustody": 500,
+    "uniquePeople": 1381
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-28",
-      "booked": 8,
+      "booked": 9,
       "released": 0
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 348,
+      "count": 349,
       "pct": 5.4
     },
     {
@@ -271,14 +271,14 @@
     },
     {
       "name": "VPD",
-      "count": 347,
+      "count": 348,
       "pct": 24.4,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
       "count": 163,
-      "pct": 11.5,
+      "pct": 11.4,
       "label": "CLS"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 952,
+      "count": 953,
       "pct": 17.4,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 2890,
+      "count": 2891,
       "pct": 44.9,
       "label": "Gross Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 23,
-      "pct": 4.8
+      "count": 24,
+      "pct": 5
     },
     {
       "name": "C",
@@ -472,7 +472,7 @@
     {
       "name": "E",
       "count": 106,
-      "pct": 22
+      "pct": 21.9
     },
     {
       "name": "F",
@@ -502,7 +502,7 @@
     {
       "name": "SKAMANIA",
       "count": 7,
-      "pct": 1.5
+      "pct": 1.4
     }
   ],
   "releaseStatus": [
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3384,
+      "count": 3385,
       "pct": 52.5
     },
     {
@@ -564,12 +564,12 @@
         "count": 77
       }
     ],
-    "currentMedianDaysHeld": 45.3,
+    "currentMedianDaysHeld": 45,
     "currentLongestDaysHeld": 1079.6
   },
   "bond": {
     "withBond": 347,
-    "noBond": 152,
+    "noBond": 153,
     "medianBond": 28000,
     "maxBond": 10005000,
     "totalBond": 61949225
