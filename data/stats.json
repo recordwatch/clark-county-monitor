@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T03:55:16",
+  "generatedAt": "2026-11-29T04:55:16",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1447,
@@ -202,17 +202,17 @@
       "pct": 2.1
     },
     {
+      "name": "UNLAWFUL CAMPING",
+      "count": 115,
+      "pct": 1.8
+    },
+    {
       "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
       "count": 115,
       "pct": 1.8
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
-      "count": 114,
-      "pct": 1.8
-    },
-    {
-      "name": "UNLAWFUL CAMPING",
       "count": 114,
       "pct": 1.8
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 972,
+      "count": 974,
       "pct": 17.6,
       "label": "District Court (DARR)"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 627,
+      "count": 628,
       "pct": 9.7,
       "label": "Misdemeanor"
     },
@@ -525,12 +525,12 @@
     },
     {
       "name": "COMBINED",
-      "count": 1913,
-      "pct": 29.5
+      "count": 1918,
+      "pct": 29.6
     },
     {
       "name": "BAIL BOND",
-      "count": 1160,
+      "count": 1157,
       "pct": 17.9
     },
     {
@@ -577,7 +577,7 @@
     "noBond": 161,
     "medianBond": 25250,
     "maxBond": 10005000,
-    "totalBond": 61968225
+    "totalBond": 61965725
   },
   "chargesPerBooking": 4.5
 }
