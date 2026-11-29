@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T17:55:19",
+  "generatedAt": "2026-11-28T18:33:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1435,
-    "bookingsObserved": 966,
+    "bookingsTracked": 1436,
+    "bookingsObserved": 967,
     "releasesObserved": 934,
-    "inCustody": 501,
-    "uniquePeople": 1383
+    "inCustody": 502,
+    "uniquePeople": 1384
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-28",
-      "booked": 11,
+      "booked": 12,
       "released": 1
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 265,
+      "count": 266,
       "pct": 4.1
     },
     {
@@ -233,7 +233,7 @@
     },
     {
       "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
-      "count": 92,
+      "count": 93,
       "pct": 1.4
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "BGP",
-      "count": 19,
-      "pct": 1.3,
+      "count": 20,
+      "pct": 1.4,
       "label": "BGP"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 955,
+      "count": 959,
       "pct": 17.4,
       "label": "District Court (DARR)"
     },
@@ -352,7 +352,7 @@
     {
       "name": "S10",
       "count": 569,
-      "pct": 10.4,
+      "pct": 10.3,
       "label": "Superior Court (S10)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 2894,
+      "count": 2896,
       "pct": 44.9,
       "label": "Gross Misdemeanor"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 616,
+      "count": 618,
       "pct": 9.6,
       "label": "Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 26,
-      "pct": 5.4
+      "count": 27,
+      "pct": 5.6
     },
     {
       "name": "C",
@@ -487,7 +487,7 @@
     {
       "name": "H",
       "count": 24,
-      "pct": 5
+      "pct": 4.9
     },
     {
       "name": "JDH",
@@ -515,17 +515,17 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3394,
+      "count": 3396,
       "pct": 52.6
     },
     {
       "name": "COMBINED",
-      "count": 1909,
+      "count": 1910,
       "pct": 29.6
     },
     {
       "name": "BAIL BOND",
-      "count": 1147,
+      "count": 1148,
       "pct": 17.8
     },
     {
@@ -564,15 +564,15 @@
         "count": 77
       }
     ],
-    "currentMedianDaysHeld": 45.1,
-    "currentLongestDaysHeld": 1079.7
+    "currentMedianDaysHeld": 45,
+    "currentLongestDaysHeld": 1079.8
   },
   "bond": {
-    "withBond": 346,
+    "withBond": 347,
     "noBond": 155,
-    "medianBond": 29000,
+    "medianBond": 28000,
     "maxBond": 10005000,
-    "totalBond": 61948725
+    "totalBond": 61950225
   },
   "chargesPerBooking": 4.5
 }
