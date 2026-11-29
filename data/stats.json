@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T19:55:18",
+  "generatedAt": "2026-11-28T20:55:18",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1436,
-    "bookingsObserved": 967,
+    "bookingsTracked": 1437,
+    "bookingsObserved": 968,
     "releasesObserved": 934,
-    "inCustody": 502,
-    "uniquePeople": 1384
+    "inCustody": 503,
+    "uniquePeople": 1385
   },
   "bookingsByDay": [
     {
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 349,
+      "count": 350,
       "pct": 5.4
     },
     {
@@ -228,7 +228,7 @@
     },
     {
       "name": "THEFT-2",
-      "count": 96,
+      "count": 97,
       "pct": 1.5
     },
     {
@@ -401,13 +401,13 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 2896,
+      "count": 2897,
       "pct": 44.9,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1458,
+      "count": 1459,
       "pct": 22.6,
       "label": "Class C Felony"
     },
@@ -451,8 +451,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 17,
-      "pct": 3.5
+      "count": 16,
+      "pct": 3.3
     },
     {
       "name": "B",
@@ -476,8 +476,8 @@
     },
     {
       "name": "F",
-      "count": 109,
-      "pct": 22.5
+      "count": 110,
+      "pct": 22.7
     },
     {
       "name": "G",
@@ -564,12 +564,12 @@
         "count": 77
       }
     ],
-    "currentMedianDaysHeld": 44.9,
-    "currentLongestDaysHeld": 1079.8
+    "currentMedianDaysHeld": 45,
+    "currentLongestDaysHeld": 1079.9
   },
   "bond": {
     "withBond": 347,
-    "noBond": 155,
+    "noBond": 156,
     "medianBond": 28000,
     "maxBond": 10005000,
     "totalBond": 61950225
