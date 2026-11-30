@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T05:55:17",
+  "generatedAt": "2026-11-30T06:55:16",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1459,
-    "bookingsObserved": 990,
-    "releasesObserved": 942,
+    "bookingsTracked": 1460,
+    "bookingsObserved": 991,
+    "releasesObserved": 943,
     "inCustody": 517,
-    "uniquePeople": 1404
+    "uniquePeople": 1405
   },
   "bookingsByDay": [
     {
@@ -151,25 +151,25 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 19,
+      "booked": 20,
       "released": 8
     },
     {
       "date": "2026-11-30",
       "booked": 1,
-      "released": 0
+      "released": 1
     }
   ],
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 594,
+      "count": 593,
       "pct": 9.1
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 355,
-      "pct": 5.4
+      "count": 356,
+      "pct": 5.5
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
@@ -266,13 +266,13 @@
     {
       "name": "SO6",
       "count": 742,
-      "pct": 51.2,
+      "pct": 51.1,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 360,
-      "pct": 24.8,
+      "count": 361,
+      "pct": 24.9,
       "label": "Vancouver Police"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 994,
+      "count": 995,
       "pct": 17.9,
       "label": "District Court (DARR)"
     },
@@ -363,21 +363,21 @@
     },
     {
       "name": "D4",
-      "count": 191,
+      "count": 189,
       "pct": 3.4,
       "label": "District Court (D4)"
+    },
+    {
+      "name": "D3",
+      "count": 165,
+      "pct": 3,
+      "label": "District Court (D3)"
     },
     {
       "name": "D1",
       "count": 163,
       "pct": 2.9,
       "label": "District Court (D1)"
-    },
-    {
-      "name": "D3",
-      "count": 162,
-      "pct": 2.9,
-      "label": "District Court (D3)"
     },
     {
       "name": "D5",
@@ -401,8 +401,8 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 2927,
-      "pct": 45,
+      "count": 2928,
+      "pct": 45.1,
       "label": "Gross Misdemeanor"
     },
     {
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3416,
+      "count": 3417,
       "pct": 52.5
     },
     {
@@ -535,9 +535,9 @@
     }
   ],
   "stay": {
-    "releasedCount": 941,
+    "releasedCount": 942,
     "medianDays": 2.4,
-    "meanDays": 29.1,
+    "meanDays": 29,
     "buckets": [
       {
         "label": "< 1 day",
@@ -545,7 +545,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 350
+        "count": 351
       },
       {
         "label": "3–7 days",
@@ -564,8 +564,8 @@
         "count": 78
       }
     ],
-    "currentMedianDaysHeld": 43.6,
-    "currentLongestDaysHeld": 1081.2
+    "currentMedianDaysHeld": 43.8,
+    "currentLongestDaysHeld": 1081.3
   },
   "bond": {
     "withBond": 352,
