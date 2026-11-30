@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T06:55:16",
+  "generatedAt": "2026-11-30T07:55:18",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1460,
-    "bookingsObserved": 991,
+    "bookingsTracked": 1461,
+    "bookingsObserved": 992,
     "releasesObserved": 943,
-    "inCustody": 517,
-    "uniquePeople": 1405
+    "inCustody": 518,
+    "uniquePeople": 1406
   },
   "bookingsByDay": [
     {
@@ -178,7 +178,7 @@
     },
     {
       "name": "THEFT-3",
-      "count": 212,
+      "count": 214,
       "pct": 3.3
     },
     {
@@ -207,14 +207,14 @@
       "pct": 1.8
     },
     {
-      "name": "UNLAWFUL CAMPING",
+      "name": "OBSTRUCT LAW ENFORCEMENT OFC",
       "count": 115,
       "pct": 1.8
     },
     {
-      "name": "OBSTRUCT LAW ENFORCEMENT OFC",
-      "count": 114,
-      "pct": 1.7
+      "name": "UNLAWFUL CAMPING",
+      "count": 115,
+      "pct": 1.8
     },
     {
       "name": "RESISTING ARREST",
@@ -238,7 +238,7 @@
     },
     {
       "name": "FUGITIVE",
-      "count": 91,
+      "count": 92,
       "pct": 1.4
     },
     {
@@ -254,7 +254,7 @@
     {
       "name": "MALICIOUS MISCHIEF-3",
       "count": 75,
-      "pct": 1.2
+      "pct": 1.1
     },
     {
       "name": "IGNITION INTERLOCK VIOL-NOTATION ON DR REC-VERIFY INTERLOCK",
@@ -401,13 +401,13 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 2928,
+      "count": 2931,
       "pct": 45.1,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1468,
+      "count": 1469,
       "pct": 22.6,
       "label": "Class C Felony"
     },
@@ -564,12 +564,12 @@
         "count": 78
       }
     ],
-    "currentMedianDaysHeld": 43.8,
+    "currentMedianDaysHeld": 43.7,
     "currentLongestDaysHeld": 1081.3
   },
   "bond": {
     "withBond": 352,
-    "noBond": 165,
+    "noBond": 166,
     "medianBond": 25125,
     "maxBond": 10005000,
     "totalBond": 61956225
