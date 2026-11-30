@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T21:55:18",
+  "generatedAt": "2026-11-29T22:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1454,
-    "bookingsObserved": 985,
+    "bookingsTracked": 1457,
+    "bookingsObserved": 988,
     "releasesObserved": 942,
-    "inCustody": 512,
-    "uniquePeople": 1401
+    "inCustody": 515,
+    "uniquePeople": 1403
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 15,
+      "booked": 17,
       "released": 8
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 353,
+      "count": 354,
       "pct": 5.4
     },
     {
@@ -188,13 +188,13 @@
     },
     {
       "name": "ASSAULT-4",
-      "count": 171,
+      "count": 172,
       "pct": 2.6
     },
     {
       "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
-      "count": 153,
-      "pct": 2.3
+      "count": 154,
+      "pct": 2.4
     },
     {
       "name": "PROTECTION ORDER VIO RESIDENCE,WORKPLACE, DAYCARE",
@@ -214,7 +214,7 @@
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
       "count": 114,
-      "pct": 1.8
+      "pct": 1.7
     },
     {
       "name": "RESISTING ARREST",
@@ -266,13 +266,13 @@
     {
       "name": "SO6",
       "count": 742,
-      "pct": 51.3,
+      "pct": 51.2,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 356,
-      "pct": 24.6,
+      "count": 359,
+      "pct": 24.8,
       "label": "Vancouver Police"
     },
     {
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 990,
+      "count": 992,
       "pct": 17.9,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
       "count": 757,
-      "pct": 13.7,
+      "pct": 13.6,
       "label": "Superior Court (S9)"
     },
     {
@@ -401,13 +401,13 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 2922,
+      "count": 2925,
       "pct": 45,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1466,
+      "count": 1468,
       "pct": 22.6,
       "label": "Class C Felony"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 25,
-      "pct": 5.1
+      "count": 27,
+      "pct": 5.4
     },
     {
       "name": "C",
@@ -467,22 +467,22 @@
     {
       "name": "D",
       "count": 34,
-      "pct": 6.9
+      "pct": 6.8
     },
     {
       "name": "E",
       "count": 110,
-      "pct": 22.2
+      "pct": 22.1
     },
     {
       "name": "F",
       "count": 111,
-      "pct": 22.4
+      "pct": 22.3
     },
     {
       "name": "G",
       "count": 110,
-      "pct": 22.2
+      "pct": 22.1
     },
     {
       "name": "H",
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3410,
+      "count": 3414,
       "pct": 52.5
     },
     {
@@ -525,7 +525,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1165,
+      "count": 1166,
       "pct": 17.9
     },
     {
@@ -565,14 +565,14 @@
       }
     ],
     "currentMedianDaysHeld": 43.6,
-    "currentLongestDaysHeld": 1080.9
+    "currentLongestDaysHeld": 1081
   },
   "bond": {
-    "withBond": 351,
-    "noBond": 161,
-    "medianBond": 25250,
+    "withBond": 352,
+    "noBond": 163,
+    "medianBond": 25125,
     "maxBond": 10005000,
-    "totalBond": 61955225
+    "totalBond": 61956225
   },
   "chargesPerBooking": 4.5
 }
