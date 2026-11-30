@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T09:55:16",
+  "generatedAt": "2026-11-30T10:55:19",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1464,
-    "bookingsObserved": 995,
+    "bookingsTracked": 1465,
+    "bookingsObserved": 996,
     "releasesObserved": 944,
-    "inCustody": 520,
-    "uniquePeople": 1408
+    "inCustody": 521,
+    "uniquePeople": 1409
   },
   "bookingsByDay": [
     {
@@ -156,20 +156,20 @@
     },
     {
       "date": "2026-11-30",
-      "booked": 2,
+      "booked": 5,
       "released": 2
     }
   ],
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 594,
+      "count": 596,
       "pct": 9.1
     },
     {
       "name": "ASSAULT-4 - DV",
       "count": 357,
-      "pct": 5.5
+      "pct": 5.4
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
@@ -188,13 +188,13 @@
     },
     {
       "name": "ASSAULT-4",
-      "count": 173,
-      "pct": 2.6
+      "count": 174,
+      "pct": 2.7
     },
     {
       "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
       "count": 154,
-      "pct": 2.4
+      "pct": 2.3
     },
     {
       "name": "PROTECTION ORDER VIO RESIDENCE,WORKPLACE, DAYCARE",
@@ -203,17 +203,17 @@
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
-      "count": 118,
+      "count": 119,
       "pct": 1.8
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
-      "count": 116,
+      "count": 117,
       "pct": 1.8
     },
     {
       "name": "UNLAWFUL CAMPING",
-      "count": 115,
+      "count": 116,
       "pct": 1.8
     },
     {
@@ -234,7 +234,7 @@
     {
       "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
       "count": 95,
-      "pct": 1.5
+      "pct": 1.4
     },
     {
       "name": "FUGITIVE",
@@ -253,8 +253,8 @@
     },
     {
       "name": "MALICIOUS MISCHIEF-3",
-      "count": 75,
-      "pct": 1.1
+      "count": 76,
+      "pct": 1.2
     },
     {
       "name": "IGNITION INTERLOCK VIOL-NOTATION ON DR REC-VERIFY INTERLOCK",
@@ -265,13 +265,13 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 743,
+      "count": 744,
       "pct": 51.1,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 362,
+      "count": 363,
       "pct": 24.9,
       "label": "Vancouver Police"
     },
@@ -319,22 +319,22 @@
     },
     {
       "name": "TRB",
-      "count": 13,
-      "pct": 0.9,
+      "count": 12,
+      "pct": 0.8,
       "label": "TRB"
     }
   ],
   "courts": [
     {
       "name": "DARR",
-      "count": 1004,
-      "pct": 18,
+      "count": 1011,
+      "pct": 18.1,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 766,
-      "pct": 13.7,
+      "count": 786,
+      "pct": 14.1,
       "label": "Superior Court (S9)"
     },
     {
@@ -370,7 +370,7 @@
     {
       "name": "D3",
       "count": 170,
-      "pct": 3.1,
+      "pct": 3,
       "label": "District Court (D3)"
     },
     {
@@ -401,25 +401,25 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 2941,
+      "count": 2947,
       "pct": 45.1,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1470,
+      "count": 1473,
       "pct": 22.5,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 971,
+      "count": 972,
       "pct": 14.9,
       "label": "Class B Felony"
     },
     {
       "name": "M",
-      "count": 632,
+      "count": 634,
       "pct": 9.7,
       "label": "Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 30,
-      "pct": 6
+      "count": 31,
+      "pct": 6.2
     },
     {
       "name": "C",
@@ -467,22 +467,22 @@
     {
       "name": "D",
       "count": 34,
-      "pct": 6.8
+      "pct": 6.7
     },
     {
       "name": "E",
       "count": 111,
-      "pct": 22.1
+      "pct": 22
     },
     {
       "name": "F",
       "count": 110,
-      "pct": 21.9
+      "pct": 21.8
     },
     {
       "name": "G",
       "count": 112,
-      "pct": 22.3
+      "pct": 22.2
     },
     {
       "name": "H",
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3425,
+      "count": 3431,
       "pct": 52.5
     },
     {
@@ -525,7 +525,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1174,
+      "count": 1180,
       "pct": 18
     },
     {
@@ -564,15 +564,15 @@
         "count": 78
       }
     ],
-    "currentMedianDaysHeld": 43.1,
-    "currentLongestDaysHeld": 1081.4
+    "currentMedianDaysHeld": 42.5,
+    "currentLongestDaysHeld": 1081.5
   },
   "bond": {
-    "withBond": 354,
-    "noBond": 166,
+    "withBond": 356,
+    "noBond": 165,
     "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 61965725
+    "totalBond": 61970725
   },
   "chargesPerBooking": 4.5
 }
