@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:55:17",
+  "generatedAt": "2026-11-30T13:55:18",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1466,
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1011,
-      "pct": 18.1,
+      "count": 1015,
+      "pct": 18.2,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 799,
-      "pct": 14.3,
+      "count": 805,
+      "pct": 14.4,
       "label": "Superior Court (S9)"
     },
     {
@@ -401,19 +401,19 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 2949,
+      "count": 2953,
       "pct": 45.1,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1473,
+      "count": 1475,
       "pct": 22.5,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 972,
+      "count": 973,
       "pct": 14.9,
       "label": "Class B Felony"
     },
@@ -456,13 +456,13 @@
     },
     {
       "name": "B",
-      "count": 30,
-      "pct": 6
+      "count": 27,
+      "pct": 5.4
     },
     {
       "name": "C",
-      "count": 44,
-      "pct": 8.8
+      "count": 47,
+      "pct": 9.4
     },
     {
       "name": "D",
@@ -476,8 +476,8 @@
     },
     {
       "name": "F",
-      "count": 111,
-      "pct": 22.2
+      "count": 112,
+      "pct": 22.4
     },
     {
       "name": "G",
@@ -496,8 +496,8 @@
     },
     {
       "name": "M",
-      "count": 11,
-      "pct": 2.2
+      "count": 10,
+      "pct": 2
     },
     {
       "name": "SKAMANIA",
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3432,
+      "count": 3439,
       "pct": 52.5
     },
     {
@@ -526,7 +526,7 @@
     {
       "name": "BAIL BOND",
       "count": 1181,
-      "pct": 18.1
+      "pct": 18
     },
     {
       "name": "APPEAL BOND",
@@ -565,7 +565,7 @@
       }
     ],
     "currentMedianDaysHeld": 42.2,
-    "currentLongestDaysHeld": 1081.5
+    "currentLongestDaysHeld": 1081.6
   },
   "bond": {
     "withBond": 357,
