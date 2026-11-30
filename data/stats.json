@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T15:55:17",
+  "generatedAt": "2026-11-30T15:57:08",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1470,
@@ -168,8 +168,8 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 358,
-      "pct": 5.4
+      "count": 359,
+      "pct": 5.5
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
@@ -178,7 +178,7 @@
     },
     {
       "name": "THEFT-3",
-      "count": 215,
+      "count": 216,
       "pct": 3.3
     },
     {
@@ -238,7 +238,7 @@
     },
     {
       "name": "FUGITIVE",
-      "count": 94,
+      "count": 93,
       "pct": 1.4
     },
     {
@@ -257,7 +257,7 @@
       "pct": 1.2
     },
     {
-      "name": "BURGLARY-2",
+      "name": "IGNITION INTERLOCK VIOL-NOTATION ON DR REC-VERIFY INTERLOCK",
       "count": 72,
       "pct": 1.1
     }
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1019,
+      "count": 1020,
       "pct": 18.2,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 809,
-      "pct": 14.4,
+      "count": 811,
+      "pct": 14.5,
       "label": "Superior Court (S9)"
     },
     {
@@ -363,7 +363,7 @@
     },
     {
       "name": "D4",
-      "count": 189,
+      "count": 190,
       "pct": 3.4,
       "label": "District Court (D4)"
     },
@@ -401,8 +401,8 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 2959,
-      "pct": 45.1,
+      "count": 2961,
+      "pct": 45.2,
       "label": "Gross Misdemeanor"
     },
     {
@@ -413,7 +413,7 @@
     },
     {
       "name": "FB",
-      "count": 979,
+      "count": 977,
       "pct": 14.9,
       "label": "Class B Felony"
     },
@@ -431,13 +431,13 @@
     },
     {
       "name": "H",
-      "count": 93,
+      "count": 92,
       "pct": 1.4,
       "label": "H"
     },
     {
       "name": "O",
-      "count": 46,
+      "count": 47,
       "pct": 0.7,
       "label": "O"
     },
@@ -520,12 +520,12 @@
     },
     {
       "name": "COMBINED",
-      "count": 1925,
+      "count": 1926,
       "pct": 29.3
     },
     {
       "name": "BAIL BOND",
-      "count": 1187,
+      "count": 1186,
       "pct": 18.1
     },
     {
@@ -572,7 +572,7 @@
     "noBond": 162,
     "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 61811475
+    "totalBond": 61810975
   },
   "chargesPerBooking": 4.5
 }
