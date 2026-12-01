@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:55:17",
+  "generatedAt": "2026-12-01T10:55:20",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1488,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 10,
+      "booked": 12,
       "released": 12
     }
   ],
@@ -203,7 +203,7 @@
     },
     {
       "name": "UNLAWFUL CAMPING",
-      "count": 124,
+      "count": 125,
       "pct": 1.9
     },
     {
@@ -327,19 +327,19 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1012,
-      "pct": 17.8,
+      "count": 1013,
+      "pct": 17.9,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 782,
+      "count": 783,
       "pct": 13.8,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S3",
-      "count": 733,
+      "count": 732,
       "pct": 12.9,
       "label": "Superior Court (S3)"
     },
@@ -358,7 +358,7 @@
     {
       "name": "S8",
       "count": 587,
-      "pct": 10.4,
+      "pct": 10.3,
       "label": "Superior Court (S8)"
     },
     {
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 653,
+      "count": 654,
       "pct": 9.9,
       "label": "Misdemeanor"
     },
@@ -451,8 +451,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 14,
-      "pct": 3.1
+      "count": 15,
+      "pct": 3.3
     },
     {
       "name": "B",
@@ -477,7 +477,7 @@
     {
       "name": "F",
       "count": 104,
-      "pct": 22.7
+      "pct": 22.6
     },
     {
       "name": "G",
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3453,
+      "count": 3454,
       "pct": 52
     },
     {
@@ -564,8 +564,8 @@
         "count": 80
       }
     ],
-    "currentMedianDaysHeld": 50.8,
-    "currentLongestDaysHeld": 1082.4
+    "currentMedianDaysHeld": 50.3,
+    "currentLongestDaysHeld": 1082.5
   },
   "bond": {
     "withBond": 353,
