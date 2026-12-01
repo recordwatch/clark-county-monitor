@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:55:19",
+  "generatedAt": "2026-12-01T13:55:19",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1491,
@@ -333,13 +333,13 @@
     },
     {
       "name": "S9",
-      "count": 795,
-      "pct": 14,
+      "count": 799,
+      "pct": 14.1,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S3",
-      "count": 728,
+      "count": 726,
       "pct": 12.8,
       "label": "Superior Court (S3)"
     },
@@ -357,7 +357,7 @@
     },
     {
       "name": "S10",
-      "count": 586,
+      "count": 584,
       "pct": 10.3,
       "label": "Superior Court (S10)"
     },
@@ -381,8 +381,8 @@
     },
     {
       "name": "D5",
-      "count": 153,
-      "pct": 2.7,
+      "count": 157,
+      "pct": 2.8,
       "label": "District Court (D5)"
     },
     {
@@ -451,18 +451,18 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 15,
-      "pct": 3.2
+      "count": 14,
+      "pct": 3
     },
     {
       "name": "B",
-      "count": 29,
-      "pct": 6.3
+      "count": 25,
+      "pct": 5.4
     },
     {
       "name": "C",
-      "count": 44,
-      "pct": 9.5
+      "count": 45,
+      "pct": 9.7
     },
     {
       "name": "D",
@@ -471,13 +471,13 @@
     },
     {
       "name": "E",
-      "count": 101,
-      "pct": 21.8
+      "count": 103,
+      "pct": 22.2
     },
     {
       "name": "F",
-      "count": 104,
-      "pct": 22.5
+      "count": 105,
+      "pct": 22.7
     },
     {
       "name": "G",
@@ -486,8 +486,8 @@
     },
     {
       "name": "H",
-      "count": 16,
-      "pct": 3.5
+      "count": 17,
+      "pct": 3.7
     },
     {
       "name": "JDH",
@@ -564,8 +564,8 @@
         "count": 80
       }
     ],
-    "currentMedianDaysHeld": 50,
-    "currentLongestDaysHeld": 1082.5
+    "currentMedianDaysHeld": 49.4,
+    "currentLongestDaysHeld": 1082.6
   },
   "bond": {
     "withBond": 356,
