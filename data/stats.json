@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:55:20",
+  "generatedAt": "2026-12-01T07:55:21",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1484,
@@ -163,12 +163,12 @@
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 606,
+      "count": 607,
       "pct": 9.1
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 363,
+      "count": 364,
       "pct": 5.5
     },
     {
@@ -203,18 +203,18 @@
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
-      "count": 123,
+      "count": 124,
       "pct": 1.9
+    },
+    {
+      "name": "UNLAWFUL CAMPING",
+      "count": 119,
+      "pct": 1.8
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
       "count": 118,
       "pct": 1.8
-    },
-    {
-      "name": "UNLAWFUL CAMPING",
-      "count": 116,
-      "pct": 1.7
     },
     {
       "name": "RESISTING ARREST",
@@ -328,25 +328,25 @@
     {
       "name": "DARR",
       "count": 1004,
-      "pct": 17.8,
+      "pct": 17.7,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 766,
-      "pct": 13.6,
+      "count": 777,
+      "pct": 13.7,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S3",
       "count": 738,
-      "pct": 13.1,
+      "pct": 13,
       "label": "Superior Court (S3)"
     },
     {
       "name": "S12",
-      "count": 614,
-      "pct": 10.9,
+      "count": 606,
+      "pct": 10.7,
       "label": "Superior Court (S12)"
     },
     {
@@ -363,8 +363,8 @@
     },
     {
       "name": "D4",
-      "count": 207,
-      "pct": 3.7,
+      "count": 214,
+      "pct": 3.8,
       "label": "District Court (D4)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 2998,
+      "count": 3001,
       "pct": 45.4,
       "label": "Gross Misdemeanor"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 638,
+      "count": 642,
       "pct": 9.7,
       "label": "Misdemeanor"
     },
@@ -515,8 +515,8 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3446,
-      "pct": 52
+      "count": 3453,
+      "pct": 52.1
     },
     {
       "name": "COMBINED",
