@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T04:55:19",
+  "generatedAt": "2026-12-01T05:55:19",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1482,
-    "bookingsObserved": 1013,
+    "bookingsTracked": 1483,
+    "bookingsObserved": 1014,
     "releasesObserved": 1008,
-    "inCustody": 474,
-    "uniquePeople": 1425
+    "inCustody": 475,
+    "uniquePeople": 1426
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 6,
+      "booked": 7,
       "released": 9
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 276,
+      "count": 277,
       "pct": 4.2
     },
     {
@@ -203,8 +203,8 @@
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
-      "count": 122,
-      "pct": 1.8
+      "count": 123,
+      "pct": 1.9
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
@@ -214,7 +214,7 @@
     {
       "name": "UNLAWFUL CAMPING",
       "count": 116,
-      "pct": 1.8
+      "pct": 1.7
     },
     {
       "name": "RESISTING ARREST",
@@ -232,13 +232,13 @@
       "pct": 1.5
     },
     {
-      "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
+      "name": "FUGITIVE",
       "count": 95,
       "pct": 1.4
     },
     {
-      "name": "FUGITIVE",
-      "count": 94,
+      "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
+      "count": 95,
       "pct": 1.4
     },
     {
@@ -248,8 +248,8 @@
     },
     {
       "name": "ASSAULT-3",
-      "count": 82,
-      "pct": 1.2
+      "count": 83,
+      "pct": 1.3
     },
     {
       "name": "MALICIOUS MISCHIEF-3",
@@ -265,20 +265,20 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 759,
-      "pct": 51.6,
+      "count": 762,
+      "pct": 51.7,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 365,
-      "pct": 24.8,
+      "count": 364,
+      "pct": 24.7,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
-      "count": 168,
-      "pct": 11.4,
+      "count": 167,
+      "pct": 11.3,
       "label": "CLS"
     },
     {
@@ -314,7 +314,7 @@
     {
       "name": "RPD",
       "count": 14,
-      "pct": 1,
+      "pct": 0.9,
       "label": "RPD"
     },
     {
@@ -333,14 +333,14 @@
     },
     {
       "name": "S9",
-      "count": 781,
-      "pct": 13.8,
+      "count": 761,
+      "pct": 13.5,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S3",
-      "count": 734,
-      "pct": 13,
+      "count": 738,
+      "pct": 13.1,
       "label": "Superior Court (S3)"
     },
     {
@@ -357,8 +357,8 @@
     },
     {
       "name": "S8",
-      "count": 568,
-      "pct": 10.1,
+      "count": 587,
+      "pct": 10.4,
       "label": "Superior Court (S8)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 2992,
+      "count": 2995,
       "pct": 45.3,
       "label": "Gross Misdemeanor"
     },
@@ -414,7 +414,7 @@
     {
       "name": "FB",
       "count": 974,
-      "pct": 14.8,
+      "pct": 14.7,
       "label": "Class B Felony"
     },
     {
@@ -431,7 +431,7 @@
     },
     {
       "name": "H",
-      "count": 93,
+      "count": 94,
       "pct": 1.4,
       "label": "H"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 22,
-      "pct": 4.8
+      "count": 23,
+      "pct": 5
     },
     {
       "name": "C",
@@ -477,7 +477,7 @@
     {
       "name": "F",
       "count": 106,
-      "pct": 23.2
+      "pct": 23.1
     },
     {
       "name": "G",
@@ -515,18 +515,18 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3455,
-      "pct": 52.3
+      "count": 3443,
+      "pct": 52
     },
     {
       "name": "COMBINED",
-      "count": 1950,
-      "pct": 29.5
+      "count": 1963,
+      "pct": 29.7
     },
     {
       "name": "BAIL BOND",
-      "count": 1206,
-      "pct": 18.2
+      "count": 1211,
+      "pct": 18.3
     },
     {
       "name": "APPEAL BOND",
@@ -568,11 +568,11 @@
     "currentLongestDaysHeld": 1082.2
   },
   "bond": {
-    "withBond": 350,
-    "noBond": 124,
+    "withBond": 352,
+    "noBond": 123,
     "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 61795725
+    "totalBond": 62099725
   },
   "chargesPerBooking": 4.5
 }
