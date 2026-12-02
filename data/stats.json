@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T11:55:19",
+  "generatedAt": "2026-12-02T12:55:19",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1506,
-    "bookingsObserved": 1037,
+    "bookingsTracked": 1507,
+    "bookingsObserved": 1038,
     "releasesObserved": 1036,
-    "inCustody": 470,
+    "inCustody": 471,
     "uniquePeople": 1446
   },
   "bookingsByDay": [
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-02",
-      "booked": 9,
+      "booked": 10,
       "released": 10
     }
   ],
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 609,
+      "count": 610,
       "pct": 9.1
     },
     {
@@ -277,7 +277,7 @@
     },
     {
       "name": "CLS",
-      "count": 173,
+      "count": 174,
       "pct": 11.6,
       "label": "CLS"
     },
@@ -327,38 +327,38 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1019,
+      "count": 1020,
       "pct": 17.8,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 800,
-      "pct": 14,
+      "count": 808,
+      "pct": 14.1,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S3",
-      "count": 733,
-      "pct": 12.8,
+      "count": 727,
+      "pct": 12.7,
       "label": "Superior Court (S3)"
     },
     {
       "name": "S12",
-      "count": 625,
-      "pct": 10.9,
+      "count": 629,
+      "pct": 11,
       "label": "Superior Court (S12)"
     },
     {
       "name": "S8",
-      "count": 591,
+      "count": 589,
       "pct": 10.3,
       "label": "Superior Court (S8)"
     },
     {
       "name": "S10",
-      "count": 588,
-      "pct": 10.3,
+      "count": 584,
+      "pct": 10.2,
       "label": "Superior Court (S10)"
     },
     {
@@ -401,8 +401,8 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3026,
-      "pct": 45.2,
+      "count": 3027,
+      "pct": 45.3,
       "label": "Gross Misdemeanor"
     },
     {
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 23,
-      "pct": 5.1
+      "count": 24,
+      "pct": 5.3
     },
     {
       "name": "C",
@@ -472,12 +472,12 @@
     {
       "name": "E",
       "count": 101,
-      "pct": 22.4
+      "pct": 22.3
     },
     {
       "name": "F",
       "count": 105,
-      "pct": 23.3
+      "pct": 23.2
     },
     {
       "name": "G",
@@ -502,7 +502,7 @@
     {
       "name": "SKAMANIA",
       "count": 7,
-      "pct": 1.6
+      "pct": 1.5
     }
   ],
   "releaseStatus": [
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3485,
+      "count": 3486,
       "pct": 52
     },
     {
@@ -564,12 +564,12 @@
         "count": 80
       }
     ],
-    "currentMedianDaysHeld": 51.9,
+    "currentMedianDaysHeld": 52,
     "currentLongestDaysHeld": 1083.5
   },
   "bond": {
     "withBond": 352,
-    "noBond": 118,
+    "noBond": 119,
     "medianBond": 25000,
     "maxBond": 10005000,
     "totalBond": 62000725
