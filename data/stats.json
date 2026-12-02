@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T20:55:18",
+  "generatedAt": "2026-12-01T21:55:19",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1496,
@@ -178,7 +178,7 @@
     },
     {
       "name": "THEFT-3",
-      "count": 223,
+      "count": 224,
       "pct": 3.3
     },
     {
@@ -218,7 +218,7 @@
     },
     {
       "name": "ASSAULT-2 -DV",
-      "count": 105,
+      "count": 106,
       "pct": 1.6
     },
     {
@@ -228,7 +228,7 @@
     },
     {
       "name": "THEFT-2",
-      "count": 102,
+      "count": 101,
       "pct": 1.5
     },
     {
@@ -327,13 +327,13 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1013,
-      "pct": 17.8,
+      "count": 1008,
+      "pct": 17.7,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 808,
+      "count": 809,
       "pct": 14.2,
       "label": "Superior Court (S9)"
     },
@@ -350,16 +350,16 @@
       "label": "Superior Court (S12)"
     },
     {
+      "name": "S10",
+      "count": 588,
+      "pct": 10.3,
+      "label": "Superior Court (S10)"
+    },
+    {
       "name": "S8",
       "count": 587,
       "pct": 10.3,
       "label": "Superior Court (S8)"
-    },
-    {
-      "name": "S10",
-      "count": 586,
-      "pct": 10.3,
-      "label": "Superior Court (S10)"
     },
     {
       "name": "D4",
@@ -387,7 +387,7 @@
     },
     {
       "name": "D2",
-      "count": 117,
+      "count": 122,
       "pct": 2.1,
       "label": "District Court (D2)"
     },
@@ -401,19 +401,19 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3012,
+      "count": 3013,
       "pct": 45.2,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1502,
+      "count": 1505,
       "pct": 22.6,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 975,
+      "count": 976,
       "pct": 14.6,
       "label": "Class B Felony"
     },
@@ -425,7 +425,7 @@
     },
     {
       "name": "FA",
-      "count": 359,
+      "count": 358,
       "pct": 5.4,
       "label": "Class A Felony"
     },
@@ -515,17 +515,17 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3468,
-      "pct": 52
+      "count": 3476,
+      "pct": 52.1
     },
     {
       "name": "COMBINED",
-      "count": 1979,
-      "pct": 29.7
+      "count": 1977,
+      "pct": 29.6
     },
     {
       "name": "BAIL BOND",
-      "count": 1224,
+      "count": 1222,
       "pct": 18.3
     },
     {
@@ -572,7 +572,7 @@
     "noBond": 121,
     "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 62141975
+    "totalBond": 62041975
   },
   "chargesPerBooking": 4.5
 }
