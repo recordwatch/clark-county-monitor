@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:55:19",
+  "generatedAt": "2026-12-02T14:55:18",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1509,
@@ -333,7 +333,7 @@
     },
     {
       "name": "S9",
-      "count": 810,
+      "count": 812,
       "pct": 14.1,
       "label": "Superior Court (S9)"
     },
@@ -351,8 +351,8 @@
     },
     {
       "name": "S8",
-      "count": 589,
-      "pct": 10.3,
+      "count": 587,
+      "pct": 10.2,
       "label": "Superior Court (S8)"
     },
     {
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 26,
-      "pct": 5.7
+      "count": 20,
+      "pct": 4.4
     },
     {
       "name": "C",
@@ -471,18 +471,18 @@
     },
     {
       "name": "E",
-      "count": 100,
-      "pct": 22
+      "count": 101,
+      "pct": 22.2
     },
     {
       "name": "F",
-      "count": 105,
-      "pct": 23.1
+      "count": 106,
+      "pct": 23.3
     },
     {
       "name": "G",
-      "count": 99,
-      "pct": 21.8
+      "count": 103,
+      "pct": 22.7
     },
     {
       "name": "H",
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3494,
+      "count": 3493,
       "pct": 52.1
     },
     {
@@ -525,7 +525,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1236,
+      "count": 1237,
       "pct": 18.4
     },
     {
@@ -564,15 +564,15 @@
         "count": 80
       }
     ],
-    "currentMedianDaysHeld": 51.9,
+    "currentMedianDaysHeld": 51.5,
     "currentLongestDaysHeld": 1083.6
   },
   "bond": {
-    "withBond": 353,
-    "noBond": 120,
+    "withBond": 354,
+    "noBond": 119,
     "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 62005725
+    "totalBond": 62010725
   },
   "chargesPerBooking": 4.5
 }
