@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '*/30 * * * *'
   workflow_dispatch:
+    inputs:
+      allow_large_drop:
+        description: 'Accept an in-custody drop of more than 10% this run (only if the drop is real)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -39,6 +44,8 @@ jobs:
         continue-on-error: true
         timeout-minutes: 20
         run: node scrape.js
+        env:
+          ALLOW_LARGE_DROP: ${{ inputs.allow_large_drop && '1' || '' }}
 
       - name: Record scraper health
         id: health

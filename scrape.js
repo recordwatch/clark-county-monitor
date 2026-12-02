@@ -14,10 +14,15 @@ const LOG_FILE    = path.join(STORAGE_DIR, 'change_log.json');
 const STATS_FILE  = path.join(STORAGE_DIR, 'stats.json');
 const STATUS_FILE = path.join(STORAGE_DIR, 'status.json');
 
-// If the roster suddenly shrinks below this fraction of who we think is in
-// custody, assume the page is broken/partial rather than mass release, and
-// don't mark anyone released this run.
-const MIN_ROSTER_RATIO = 0.5;
+// If the roster drops by more than this fraction of who we think is in
+// custody (and by more than MAX_DROP_PEOPLE people), assume the page is
+// broken or partial rather than a mass release, and stop before marking
+// anyone released. Backtest 2026-11-02..12-02, 811 runs: the largest
+// run-to-run drop was 2.3% (441-521 in custody), so 10% never trips on a
+// normal day. Was 50% before 2026-12-02. ALLOW_LARGE_DROP=1 lets one run
+// through when a big drop is real (workflow_dispatch input allow_large_drop).
+const MAX_DROP_RATIO = 0.10;
+const MAX_DROP_PEOPLE = 5;
 
 // Charges cost one request per person. Each run fetches them for new
 // bookings plus this many existing inmates (least recently checked first),
@@ -82,10 +87,14 @@ async function run() {
   // change the id and log a false release + new booking.
   const inCustodyByCfn = new Map(wasInCustody.map(e => [e.cfn, e]));
 
-  if (inmates.length === 0 || (wasInCustody.length > 20 && inmates.length < wasInCustody.length * MIN_ROSTER_RATIO)) {
-    console.error(`Got ${inmates.length} inmates (expected ~${wasInCustody.length}) — skipping diff to avoid false releases.`);
+  const drop = wasInCustody.length - inmates.length;
+  const bigDrop = drop > MAX_DROP_PEOPLE && drop > wasInCustody.length * MAX_DROP_RATIO;
+  if (inmates.length === 0 || (bigDrop && process.env.ALLOW_LARGE_DROP !== '1')) {
+    console.error(`Got ${inmates.length} inmates (expected ~${wasInCustody.length}) — skipping diff to avoid false releases.` +
+      (inmates.length ? ' If this drop is real, run the workflow by hand with allow_large_drop.' : ''));
     process.exit(1);
   }
+  if (bigDrop) console.log(`  ALLOW_LARGE_DROP: accepting a drop of ${drop} (${wasInCustody.length} -> ${inmates.length}).`);
 
   const currentIds = new Set();
   const needCharges = [];
@@ -177,9 +186,15 @@ async function run() {
   // If they're not listed (yet), fall back to the scrape where they went
   // missing (accurate to ~30 min); later runs retry for two days.
   const recentReleases = await fetchRecentReleases();
+  // A release only counts as official when its time actually parsed
+  // (toLocal() returns unparseable text as-is). It must also be on or after
+  // the booking: CFN is per person, so an older release of the same person
+  // must not match. Bookings with no book date use the day we first saw them.
+  const PARSED_TIME = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}$/;
   function officialRelease(entry) {
+    const since = entry.bookedAt || (entry.firstSeen || '').slice(0, 10);
     const matches = recentReleases.filter(r =>
-      r.cfn === entry.cfn && r.releasedAt && r.releasedAt >= (entry.bookedAt || '')
+      r.cfn === entry.cfn && PARSED_TIME.test(r.releasedAt || '') && r.releasedAt >= since
     );
     // Latest release for that CFN, in case they were in and out twice.
     return matches.sort((a, b) => b.releasedAt.localeCompare(a.releasedAt))[0] || null;
