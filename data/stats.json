@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T07:55:20",
+  "generatedAt": "2026-12-02T08:55:24",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1502,
     "bookingsObserved": 1033,
-    "releasesObserved": 1026,
-    "inCustody": 476,
+    "releasesObserved": 1029,
+    "inCustody": 473,
     "uniquePeople": 1442
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-02",
       "booked": 5,
-      "released": 0
+      "released": 3
     }
   ],
   "topCharges": [
@@ -462,7 +462,7 @@
     {
       "name": "C",
       "count": 45,
-      "pct": 9.8
+      "pct": 9.9
     },
     {
       "name": "D",
@@ -471,17 +471,17 @@
     },
     {
       "name": "E",
-      "count": 106,
-      "pct": 23.1
+      "count": 104,
+      "pct": 22.9
     },
     {
       "name": "F",
-      "count": 106,
+      "count": 105,
       "pct": 23.1
     },
     {
       "name": "G",
-      "count": 101,
+      "count": 100,
       "pct": 22
     },
     {
@@ -496,8 +496,8 @@
     },
     {
       "name": "M",
-      "count": 10,
-      "pct": 2.2
+      "count": 9,
+      "pct": 2
     },
     {
       "name": "SKAMANIA",
@@ -508,7 +508,7 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1010,
+      "count": 1013,
       "pct": 100
     }
   ],
@@ -535,7 +535,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 1025,
+    "releasedCount": 1028,
     "medianDays": 2.6,
     "meanDays": 27.9,
     "buckets": [
@@ -549,30 +549,30 @@
       },
       {
         "label": "3–7 days",
-        "count": 165
+        "count": 166
       },
       {
         "label": "1–4 weeks",
-        "count": 113
+        "count": 114
       },
       {
         "label": "1–3 months",
-        "count": 100
+        "count": 101
       },
       {
         "label": "3+ months",
         "count": 80
       }
     ],
-    "currentMedianDaysHeld": 51.2,
-    "currentLongestDaysHeld": 1083.3
+    "currentMedianDaysHeld": 51.7,
+    "currentLongestDaysHeld": 1083.4
   },
   "bond": {
-    "withBond": 355,
-    "noBond": 121,
+    "withBond": 354,
+    "noBond": 119,
     "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 62082225
+    "totalBond": 62080225
   },
   "chargesPerBooking": 4.5
 }
