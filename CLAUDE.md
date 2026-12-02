@@ -46,6 +46,17 @@ serves a static site.
   `releaseStatus`), else `'observed'` (scrape time) and retried for two days.
 - Safety: if the roster comes back empty or < 50% of the previous in-custody
   count, the run exits non-zero without marking anyone released.
+- Column headers are checked before any table is read (`checkHeaders()` in
+  `scrapers/clark.js`, added 2026-12-02), because columns are read by
+  position. A changed roster header fails the run with nothing written. A
+  changed Recent Releases header logs the error and releases fall back to
+  `observed`; a changed charges header logs it and keeps the charges we have.
+- Reappearance: if a booking marked released is listed again, it goes back
+  to `in_custody` and the undone release is kept in `releaseReversals`
+  (`{ releasedAt, releaseSource, releaseStatus, reversedAt }`, oldest first;
+  added 2026-12-02). Before that, the release was silently erased.
+- Tests: `npm test` (parser header checks, and end-to-end runs of
+  `scrape.js` against saved pages in a throwaway `DATA_DIR`).
 
 ## Scheduling (important)
 - GitHub's own `schedule:` cron is unreliable for small repos — Kitsap's
