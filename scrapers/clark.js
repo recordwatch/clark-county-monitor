@@ -76,12 +76,29 @@ export function bookingId(cfn, bookDate) {
   return `${cfn}-${(bookDate || '').replace(/\D/g, '')}`;
 }
 
+// Columns are read by position, so check the header row first: if the county
+// reorders, renames, adds or drops a column, fail instead of storing names,
+// dates and charges in the wrong fields. Compared after clean(), which also
+// turns the non-breaking spaces Clark uses ("Release&nbsp;Date") into spaces.
+export const ROSTER_HEADERS = ['CFN', 'Name', 'Book Date', 'Location', 'Release Date', 'Charges'];
+export const RELEASE_HEADERS = ['CFN', 'Name', 'Book Date', 'Release Date', 'Status'];
+export const CHARGE_HEADERS = ['RCW', 'Charge #', 'Class', 'LEA', 'Court', 'Court Date', 'Description',
+  'Cit/Wt/Cause#', 'Bail Type', 'Bail Amount', 'Release Type'];
+
+function checkHeaders($, scope, expected, what) {
+  const found = $(scope).find('thead th').toArray().map(th => clean($(th).text()));
+  if (found.length !== expected.length || found.some((h, i) => h !== expected[i])) {
+    throw new Error(`${what}: column headers changed (expected ${JSON.stringify(expected)}, got ${JSON.stringify(found)})`);
+  }
+}
+
 // The roster is one static table: CFN, name, book date, housing location,
 // scheduled release date, and the top charge. Full charges come from
 // fetchCharges().
 export function parseRoster(html) {
   const $ = cheerio.load(html);
   const inmates = [];
+  checkHeaders($, '#inmate-table', ROSTER_HEADERS, 'Roster');
 
   $('#inmate-table tbody tr').each((_, row) => {
     const tds = $(row).children('td').toArray().map(td => clean($(td).text()));
@@ -107,6 +124,7 @@ export function parseRoster(html) {
 export function parseChargesTable(html) {
   const $ = cheerio.load(html);
   const charges = [];
+  checkHeaders($, 'table', CHARGE_HEADERS, 'Charges');
   $('tbody tr').each((_, tr) => {
     // toArray() rather than .map().get(): cheerio's map drops null results,
     // which would shift every column after an empty cell.
@@ -149,6 +167,7 @@ export async function fetchCharges(cfn) {
 export function parseReleases(html) {
   const $ = cheerio.load(html);
   const releases = [];
+  checkHeaders($, '#release-table', RELEASE_HEADERS, 'Recent Releases');
   $('#release-table tbody tr').each((_, row) => {
     const tds = $(row).children('td').toArray().map(td => clean($(td).text()));
     if (!tds[0]) return;

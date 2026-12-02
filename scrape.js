@@ -6,7 +6,8 @@ import { nowLocalIso } from './utils.js';
 import { buildStats } from './stats.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const STORAGE_DIR = path.join(__dirname, 'data');
+// DATA_DIR exists so tests can run against a throwaway folder.
+const STORAGE_DIR = process.env.DATA_DIR || path.join(__dirname, 'data');
 fs.mkdirSync(STORAGE_DIR, { recursive: true });
 
 const LOG_FILE    = path.join(STORAGE_DIR, 'change_log.json');
@@ -124,6 +125,21 @@ async function run() {
       byId.set(entry.id, entry);
       needCharges.push(entry);
       continue;
+    }
+
+    // Listed again after we marked them released: undo the release, but keep
+    // a record of it in releaseReversals instead of erasing it.
+    if (existing.status === 'released') {
+      console.log(`  REAPPEARED: ${existing.name} (${existing.cfn}), release at ${existing.releasedAt} undone`);
+      existing.releaseReversals = [
+        ...(existing.releaseReversals || []),
+        {
+          releasedAt: existing.releasedAt,
+          releaseSource: existing.releaseSource,
+          releaseStatus: existing.releaseStatus,
+          reversedAt: now
+        }
+      ];
     }
 
     // Still in custody: refresh fields that change during a stay.
