@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:55:18",
+  "generatedAt": "2026-12-02T16:55:18",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1512,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-02",
-      "booked": 14,
+      "booked": 15,
       "released": 10
     }
   ],
@@ -253,7 +253,7 @@
     },
     {
       "name": "MALICIOUS MISCHIEF-3",
-      "count": 76,
+      "count": 77,
       "pct": 1.1
     },
     {
@@ -333,20 +333,20 @@
     },
     {
       "name": "S9",
-      "count": 811,
-      "pct": 14.1,
+      "count": 834,
+      "pct": 14.5,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S3",
-      "count": 727,
-      "pct": 12.7,
+      "count": 709,
+      "pct": 12.3,
       "label": "Superior Court (S3)"
     },
     {
       "name": "S12",
-      "count": 629,
-      "pct": 11,
+      "count": 626,
+      "pct": 10.9,
       "label": "Superior Court (S12)"
     },
     {
@@ -401,20 +401,20 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3031,
+      "count": 3032,
       "pct": 45.2,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1517,
+      "count": 1516,
       "pct": 22.6,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 982,
-      "pct": 14.6,
+      "count": 983,
+      "pct": 14.7,
       "label": "Class B Felony"
     },
     {
@@ -425,7 +425,7 @@
     },
     {
       "name": "FA",
-      "count": 358,
+      "count": 357,
       "pct": 5.3,
       "label": "Class A Felony"
     },
@@ -564,7 +564,7 @@
         "count": 80
       }
     ],
-    "currentMedianDaysHeld": 51.5,
+    "currentMedianDaysHeld": 50.6,
     "currentLongestDaysHeld": 1083.7
   },
   "bond": {
