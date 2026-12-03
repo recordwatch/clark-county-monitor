@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:55:19",
+  "generatedAt": "2026-12-03T11:55:25",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1532,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 8,
+      "booked": 10,
       "released": 3
     }
   ],
@@ -451,8 +451,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 15,
-      "pct": 3.3
+      "count": 14,
+      "pct": 3.1
     },
     {
       "name": "B",
@@ -496,8 +496,8 @@
     },
     {
       "name": "M",
-      "count": 9,
-      "pct": 2
+      "count": 10,
+      "pct": 2.2
     },
     {
       "name": "SKAMANIA",
