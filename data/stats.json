@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-02T23:55:23",
+  "generatedAt": "2026-12-03T00:55:21",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1522,
-    "bookingsObserved": 1053,
+    "bookingsTracked": 1524,
+    "bookingsObserved": 1055,
     "releasesObserved": 1054,
-    "inCustody": 468,
-    "uniquePeople": 1461
+    "inCustody": 470,
+    "uniquePeople": 1463
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-03",
-      "booked": 18,
-      "released": 24
-    },
     {
       "date": "2026-11-04",
       "booked": 23,
@@ -158,6 +153,11 @@
       "date": "2026-12-02",
       "booked": 25,
       "released": 28
+    },
+    {
+      "date": "2026-12-03",
+      "booked": 1,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -173,13 +173,13 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 283,
+      "count": 285,
       "pct": 4.2
     },
     {
       "name": "THEFT-3",
       "count": 226,
-      "pct": 3.4
+      "pct": 3.3
     },
     {
       "name": "PROTECTION ORDER VIOL PREV CONVICTI",
@@ -233,7 +233,7 @@
     },
     {
       "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
-      "count": 96,
+      "count": 97,
       "pct": 1.4
     },
     {
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 777,
+      "count": 778,
       "pct": 51.4,
       "label": "SO6"
     },
     {
       "name": "VPD",
       "count": 376,
-      "pct": 24.9,
+      "pct": 24.8,
       "label": "Vancouver Police"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1012,
+      "count": 1014,
       "pct": 17.6,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3039,
+      "count": 3042,
       "pct": 45.2,
       "label": "Gross Misdemeanor"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 669,
+      "count": 671,
       "pct": 10,
       "label": "Misdemeanor"
     },
@@ -472,7 +472,7 @@
     {
       "name": "E",
       "count": 100,
-      "pct": 22.3
+      "pct": 22.2
     },
     {
       "name": "F",
@@ -482,7 +482,7 @@
     {
       "name": "G",
       "count": 100,
-      "pct": 22.3
+      "pct": 22.2
     },
     {
       "name": "H",
@@ -496,8 +496,8 @@
     },
     {
       "name": "M",
-      "count": 8,
-      "pct": 1.8
+      "count": 9,
+      "pct": 2
     },
     {
       "name": "SKAMANIA",
@@ -515,18 +515,18 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3525,
-      "pct": 52.4
+      "count": 3526,
+      "pct": 52.3
     },
     {
       "name": "COMBINED",
-      "count": 1970,
+      "count": 1972,
       "pct": 29.3
     },
     {
       "name": "BAIL BOND",
-      "count": 1235,
-      "pct": 18.3
+      "count": 1237,
+      "pct": 18.4
     },
     {
       "name": "APPEAL BOND",
@@ -564,15 +564,15 @@
         "count": 80
       }
     ],
-    "currentMedianDaysHeld": 53.2,
+    "currentMedianDaysHeld": 52.5,
     "currentLongestDaysHeld": 1084
   },
   "bond": {
-    "withBond": 337,
+    "withBond": 339,
     "noBond": 131,
-    "medianBond": 25250,
+    "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 61341125
+    "totalBond": 61345125
   },
   "chargesPerBooking": 4.4
 }
