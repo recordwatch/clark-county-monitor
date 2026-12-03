@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T03:55:21",
+  "generatedAt": "2026-12-03T04:55:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1527,
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 285,
+      "count": 286,
       "pct": 4.2
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "CLS",
-      "count": 174,
-      "pct": 11.5,
+      "count": 173,
+      "pct": 11.4,
       "label": "CLS"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3042,
+      "count": 3043,
       "pct": 45.2,
       "label": "Gross Misdemeanor"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 671,
+      "count": 670,
       "pct": 10,
       "label": "Misdemeanor"
     },
@@ -564,7 +564,7 @@
         "count": 80
       }
     ],
-    "currentMedianDaysHeld": 52,
+    "currentMedianDaysHeld": 51.9,
     "currentLongestDaysHeld": 1084.2
   },
   "bond": {
