@@ -155,3 +155,84 @@ test('bookings that never reappear have no releaseReversals field', async () => 
   assert.equal(byCfn(people[1].cfn).releaseReversals, undefined);
   assert.equal(byCfn(people[0].cfn).releaseReversals, undefined);
 });
+
+// ── Safety check, official-release matching ─────────────────────────────────
+
+const many = (n, from = 1) => Array.from({ length: n }, (_, i) => person(from + i));
+
+function runEnv(roster, releases, env) {
+  fs.writeFileSync(path.join(dir, 'roster.html'), roster);
+  fs.writeFileSync(path.join(dir, 'releases.html'), releases ?? releasesPage([]));
+  return new Promise(resolve => {
+    execFile(process.execPath, [path.join(ROOT, 'scrape.js')], {
+      env: {
+        ...process.env,
+        DATA_DIR: path.join(dir, 'data'),
+        ROSTER_HTML_FILE: path.join(dir, 'roster.html'),
+        RELEASES_HTML_FILE: path.join(dir, 'releases.html'),
+        SKIP_CHARGES: '1',
+        ALLOW_LARGE_DROP: '',
+        ...env
+      }
+    }, (err, stdout, stderr) => resolve({ code: err ? err.code : 0, out: stdout + stderr }));
+  });
+}
+
+test('drop of more than 10% and more than 5 people: run fails, nobody released', async () => {
+  assert.equal((await run(rosterPage(many(100)))).code, 0);
+  const before = fs.readFileSync(path.join(dir, 'data', 'change_log.json'), 'utf8');
+  const r = await run(rosterPage(many(89)));          // 11 gone = 11%
+  assert.equal(r.code, 1, r.out);
+  assert.match(r.out, /skipping diff to avoid false releases.*allow_large_drop/);
+  assert.equal(fs.readFileSync(path.join(dir, 'data', 'change_log.json'), 'utf8'), before);
+});
+
+test('drop of exactly 10% is allowed', async () => {
+  assert.equal((await run(rosterPage(many(100)))).code, 0);
+  const r = await run(rosterPage(many(90)));          // 10 gone = 10%
+  assert.equal(r.code, 0, r.out);
+  assert.equal(log().filter(e => e.status === 'released').length, 10);
+});
+
+test('small population: losing 5 of 12 (42%) is allowed, losing 6 is not', async () => {
+  assert.equal((await run(rosterPage(many(12)))).code, 0);
+  assert.equal((await run(rosterPage(many(7)))).code, 0, '5 people never trips');
+  // Start over with 12 and drop 6.
+  fs.rmSync(path.join(dir, 'data'), { recursive: true });
+  assert.equal((await run(rosterPage(many(12)))).code, 0);
+  assert.equal((await run(rosterPage(many(6)))).code, 1);
+});
+
+test('ALLOW_LARGE_DROP=1 lets a large real drop through; empty roster still fails', async () => {
+  assert.equal((await run(rosterPage(many(100)))).code, 0);
+  const r = await runEnv(rosterPage(many(50)), null, { ALLOW_LARGE_DROP: '1' });
+  assert.equal(r.code, 0, r.out);
+  assert.match(r.out, /ALLOW_LARGE_DROP: accepting a drop of 50 \(100 -> 50\)/);
+  assert.equal(log().filter(e => e.status === 'released').length, 50);
+  const empty = await runEnv(rosterPage([]), null, { ALLOW_LARGE_DROP: '1' });
+  assert.equal(empty.code, 1, 'an empty roster is never accepted');
+});
+
+test('release time that does not parse: labeled observed, not official', async () => {
+  const people = many(3);
+  assert.equal((await run(rosterPage(people))).code, 0);
+  const rel = releasesPage([{ cfn: people[2].cfn, name: 'X', releasedAt: 'PENDING' }]);
+  assert.equal((await run(rosterPage(people.slice(0, 2)), rel)).code, 0);
+  const e = byCfn(people[2].cfn);
+  assert.equal(e.releaseSource, 'observed');
+  assert.match(e.releasedAt, /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}$/, 'observed time is our parsed scrape time');
+  const blank = releasesPage([{ cfn: people[1].cfn, name: 'Y', releasedAt: '' }]);
+  assert.equal((await run(rosterPage(people.slice(0, 1)), blank)).code, 0);
+  assert.equal(byCfn(people[1].cfn).releaseSource, 'observed', 'blank release time is not official');
+});
+
+test('undated booking: an older release of the same person does not match', async () => {
+  const people = [person(1), person(2), person(3, { bookDate: '' })];
+  assert.equal((await run(rosterPage(people))).code, 0);
+  const undated = byCfn(people[2].cfn);
+  assert.equal(undated.bookedAt, null);
+  // Recent Releases lists this person's earlier release (before we first saw them).
+  const rel = releasesPage([{ cfn: people[2].cfn, name: 'X', releasedAt: '1/5/2020 3:00 PM' }]);
+  assert.equal((await run(rosterPage(people.slice(0, 2)), rel)).code, 0);
+  assert.equal(byCfn(people[2].cfn).releaseSource, 'observed');
+});

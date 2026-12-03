@@ -1,5 +1,30 @@
 # Clark Jail Roster — Project Context
 
+## Standing rules (every session, before any work)
+1. Always paste the full, real diff (`git diff` output). Never a summary.
+2. Never commit until the user replies "commit".
+3. A release labeled `official` must have a release time that actually
+   parses. Otherwise it's `observed` (our scrape time).
+4. Test edge cases and list the actual cases run: blank, unparseable, small
+   populations, reappearance (a released booking listed again), rebuild/error
+   pages.
+5. Flag anything uncertain and ask, instead of deciding silently.
+6. `git pull` before auditing, so the checkout matches deployed `main`.
+
+## Pending verification
+Built and merged but not yet seen in production. Remove an item once it's
+confirmed, noting the date and evidence.
+1. **Reappearance** (added 2026-12-02): the first real `REAPPEARED` line in a
+   run log. Check that booking keeps its earlier release in
+   `releaseReversals` and has no duplicate record.
+
+## Audit status
+Audited 2026-12-02 (source map, guards, data quality): the live roster (471),
+Recent Releases and charges pages matched the parser column for column; stored
+data had 0 unparseable release times, 0 releases before booking, 0 duplicate
+ids. Fixed the same day: reappearance history, header checks, the 10% safety
+check, official-only-when-parsed, and undated-booking release matching.
+
 ## What it is
 A public jail roster monitor for Clark County, WA, built from the same
 template as `recordwatch/lewis-county-monitor` and
@@ -43,9 +68,16 @@ serves a static site.
   M = misdemeanor. Courts: `S*` Superior, `D*` District. Only VPD and WSP
   agency codes are named; SO6, CLS, etc. show as-is until confirmed.
 - Release: `releaseSource: 'official'` when found on Recent Releases (with
-  `releaseStatus`), else `'observed'` (scrape time) and retried for two days.
-- Safety: if the roster comes back empty or < 50% of the previous in-custody
-  count, the run exits non-zero without marking anyone released.
+  `releaseStatus`) with a release time that parses, on or after the booking
+  date (or, with no book date, the day we first saw them, so an older release
+  of the same CFN can't match); else `'observed'` (scrape time) and retried
+  for two days.
+- Safety: if the roster comes back empty, or drops by more than 10% **and**
+  more than 5 people from the previous in-custody count, the run exits
+  non-zero without marking anyone released (was 50% until 2026-12-02;
+  backtest of 811 runs 2026-11-02..12-02: largest drop 2.3%). For a real
+  large drop, run the workflow by hand with `allow_large_drop` checked
+  (`ALLOW_LARGE_DROP=1`). An empty roster is never accepted.
 - Column headers are checked before any table is read (`checkHeaders()` in
   `scrapers/clark.js`, added 2026-12-02), because columns are read by
   position. A changed roster header fails the run with nothing written. A
