@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T00:55:21",
+  "generatedAt": "2026-12-03T01:55:20",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1524,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 1,
+      "booked": 2,
       "released": 0
     }
   ],
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 23,
-      "pct": 5.1
+      "count": 20,
+      "pct": 4.4
     },
     {
       "name": "C",
@@ -466,18 +466,18 @@
     },
     {
       "name": "D",
-      "count": 33,
-      "pct": 7.3
+      "count": 34,
+      "pct": 7.5
     },
     {
       "name": "E",
-      "count": 100,
-      "pct": 22.2
+      "count": 101,
+      "pct": 22.4
     },
     {
       "name": "F",
-      "count": 102,
-      "pct": 22.7
+      "count": 104,
+      "pct": 23.1
     },
     {
       "name": "G",
@@ -487,7 +487,7 @@
     {
       "name": "H",
       "count": 16,
-      "pct": 3.6
+      "pct": 3.5
     },
     {
       "name": "JDH",
@@ -564,8 +564,8 @@
         "count": 80
       }
     ],
-    "currentMedianDaysHeld": 52.5,
-    "currentLongestDaysHeld": 1084
+    "currentMedianDaysHeld": 52.2,
+    "currentLongestDaysHeld": 1084.1
   },
   "bond": {
     "withBond": 339,
