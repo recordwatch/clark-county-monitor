@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-03T08:55:18",
+  "generatedAt": "2026-12-03T09:55:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1529,
-    "bookingsObserved": 1060,
+    "bookingsTracked": 1530,
+    "bookingsObserved": 1061,
     "releasesObserved": 1057,
-    "inCustody": 472,
+    "inCustody": 473,
     "uniquePeople": 1468
   },
   "bookingsByDay": [
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1016,
+      "count": 1015,
       "pct": 17.6,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 874,
-      "pct": 15.1,
+      "count": 877,
+      "pct": 15.2,
       "label": "Superior Court (S9)"
     },
     {
@@ -345,8 +345,8 @@
     },
     {
       "name": "S12",
-      "count": 599,
-      "pct": 10.4,
+      "count": 597,
+      "pct": 10.3,
       "label": "Superior Court (S12)"
     },
     {
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 22,
-      "pct": 4.9
+      "count": 23,
+      "pct": 5.1
     },
     {
       "name": "C",
@@ -472,17 +472,17 @@
     {
       "name": "E",
       "count": 101,
-      "pct": 22.3
+      "pct": 22.2
     },
     {
       "name": "F",
       "count": 104,
-      "pct": 23
+      "pct": 22.9
     },
     {
       "name": "G",
       "count": 99,
-      "pct": 21.9
+      "pct": 21.8
     },
     {
       "name": "H",
@@ -564,12 +564,12 @@
         "count": 81
       }
     ],
-    "currentMedianDaysHeld": 51.2,
+    "currentMedianDaysHeld": 51.3,
     "currentLongestDaysHeld": 1084.4
   },
   "bond": {
     "withBond": 341,
-    "noBond": 131,
+    "noBond": 132,
     "medianBond": 25000,
     "maxBond": 10005000,
     "totalBond": 61346625
