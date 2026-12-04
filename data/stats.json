@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T01:55:19",
+  "generatedAt": "2026-12-04T02:55:19",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1544,
-    "bookingsObserved": 1075,
+    "bookingsTracked": 1545,
+    "bookingsObserved": 1076,
     "releasesObserved": 1072,
-    "inCustody": 472,
-    "uniquePeople": 1481
+    "inCustody": 473,
+    "uniquePeople": 1482
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-04",
-      "booked": 2,
+      "booked": 3,
       "released": 0
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 289,
+      "count": 290,
       "pct": 4.2
     },
     {
@@ -283,7 +283,7 @@
     },
     {
       "name": "WSP",
-      "count": 56,
+      "count": 57,
       "pct": 3.7,
       "label": "Washington State Patrol"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1022,
+      "count": 1023,
       "pct": 17.5,
       "label": "District Court (DARR)"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 676,
+      "count": 677,
       "pct": 9.9,
       "label": "Misdemeanor"
     },
@@ -456,13 +456,13 @@
     },
     {
       "name": "B",
-      "count": 22,
-      "pct": 4.9
+      "count": 21,
+      "pct": 4.6
     },
     {
       "name": "C",
       "count": 41,
-      "pct": 9.1
+      "pct": 9
     },
     {
       "name": "D",
@@ -476,13 +476,13 @@
     },
     {
       "name": "F",
-      "count": 102,
-      "pct": 22.5
+      "count": 103,
+      "pct": 22.7
     },
     {
       "name": "G",
-      "count": 100,
-      "pct": 22.1
+      "count": 101,
+      "pct": 22.2
     },
     {
       "name": "H",
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3571,
+      "count": 3572,
       "pct": 52.3
     },
     {
@@ -569,7 +569,7 @@
   },
   "bond": {
     "withBond": 344,
-    "noBond": 128,
+    "noBond": 129,
     "medianBond": 25000,
     "maxBond": 10005000,
     "totalBond": 63229625
