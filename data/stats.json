@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T03:55:20",
+  "generatedAt": "2026-12-04T04:55:18",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1545,
@@ -168,8 +168,8 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 367,
-      "pct": 5.4
+      "count": 366,
+      "pct": 5.3
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
@@ -333,7 +333,7 @@
     },
     {
       "name": "S9",
-      "count": 893,
+      "count": 895,
       "pct": 15.3,
       "label": "Superior Court (S9)"
     },
@@ -401,13 +401,13 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3079,
-      "pct": 45.2,
+      "count": 3078,
+      "pct": 45.1,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1548,
+      "count": 1549,
       "pct": 22.7,
       "label": "Class C Felony"
     },
