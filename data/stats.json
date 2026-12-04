@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T09:55:17",
+  "generatedAt": "2026-12-04T10:55:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1546,
-    "bookingsObserved": 1077,
+    "bookingsTracked": 1547,
+    "bookingsObserved": 1078,
     "releasesObserved": 1081,
-    "inCustody": 465,
-    "uniquePeople": 1483
+    "inCustody": 466,
+    "uniquePeople": 1484
   },
   "bookingsByDay": [
     {
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 291,
+      "count": 292,
       "pct": 4.3
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "SO6",
       "count": 786,
-      "pct": 51.2,
+      "pct": 51.1,
       "label": "SO6"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "WSP",
-      "count": 57,
-      "pct": 3.7,
+      "count": 58,
+      "pct": 3.8,
       "label": "Washington State Patrol"
     },
     {
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1023,
+      "count": 1025,
       "pct": 17.5,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 900,
-      "pct": 15.4,
+      "count": 908,
+      "pct": 15.5,
       "label": "Superior Court (S9)"
     },
     {
@@ -345,8 +345,8 @@
     },
     {
       "name": "S10",
-      "count": 610,
-      "pct": 10.4,
+      "count": 604,
+      "pct": 10.3,
       "label": "Superior Court (S10)"
     },
     {
@@ -369,8 +369,8 @@
     },
     {
       "name": "D3",
-      "count": 197,
-      "pct": 3.4,
+      "count": 195,
+      "pct": 3.3,
       "label": "District Court (D3)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3079,
+      "count": 3080,
       "pct": 45.1,
       "label": "Gross Misdemeanor"
     },
@@ -413,7 +413,7 @@
     },
     {
       "name": "FB",
-      "count": 997,
+      "count": 998,
       "pct": 14.6,
       "label": "Class B Felony"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 23,
-      "pct": 5.2
+      "count": 24,
+      "pct": 5.4
     },
     {
       "name": "C",
@@ -472,12 +472,12 @@
     {
       "name": "E",
       "count": 102,
-      "pct": 22.9
+      "pct": 22.8
     },
     {
       "name": "F",
       "count": 99,
-      "pct": 22.2
+      "pct": 22.1
     },
     {
       "name": "G",
@@ -520,7 +520,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3574,
+      "count": 3576,
       "pct": 52.3
     },
     {
@@ -570,11 +570,11 @@
       }
     ],
     "currentMedianDaysHeld": 50.8,
-    "currentLongestDaysHeld": 1085.4
+    "currentLongestDaysHeld": 1085.5
   },
   "bond": {
     "withBond": 339,
-    "noBond": 126,
+    "noBond": 127,
     "medianBond": 26000,
     "maxBond": 10005000,
     "totalBond": 63222875
