@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T22:55:17",
+  "generatedAt": "2026-12-03T23:55:19",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1542,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 18,
+      "booked": 20,
       "released": 18
     }
   ],
@@ -243,7 +243,7 @@
     },
     {
       "name": "MALICIOUS MISCHIEF-3 - DV",
-      "count": 89,
+      "count": 90,
       "pct": 1.3
     },
     {
@@ -258,21 +258,21 @@
     },
     {
       "name": "MALICIOUS MISCHIEF-3",
-      "count": 77,
+      "count": 76,
       "pct": 1.1
     }
   ],
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 784,
-      "pct": 51.2,
+      "count": 786,
+      "pct": 51.3,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 378,
-      "pct": 24.7,
+      "count": 376,
+      "pct": 24.5,
       "label": "Vancouver Police"
     },
     {
@@ -333,14 +333,14 @@
     },
     {
       "name": "S9",
-      "count": 905,
-      "pct": 15.5,
+      "count": 887,
+      "pct": 15.2,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S3",
-      "count": 715,
-      "pct": 12.3,
+      "count": 728,
+      "pct": 12.5,
       "label": "Superior Court (S3)"
     },
     {
@@ -351,7 +351,7 @@
     },
     {
       "name": "S12",
-      "count": 594,
+      "count": 597,
       "pct": 10.2,
       "label": "Superior Court (S12)"
     },
@@ -451,8 +451,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 15,
-      "pct": 3.3
+      "count": 16,
+      "pct": 3.5
     },
     {
       "name": "B",
@@ -467,17 +467,17 @@
     {
       "name": "D",
       "count": 34,
-      "pct": 7.6
+      "pct": 7.5
     },
     {
       "name": "E",
       "count": 102,
-      "pct": 22.7
+      "pct": 22.6
     },
     {
       "name": "F",
       "count": 102,
-      "pct": 22.7
+      "pct": 22.6
     },
     {
       "name": "G",
@@ -515,17 +515,17 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3571,
-      "pct": 52.4
+      "count": 3566,
+      "pct": 52.3
     },
     {
       "name": "COMBINED",
-      "count": 1998,
+      "count": 2001,
       "pct": 29.3
     },
     {
       "name": "BAIL BOND",
-      "count": 1249,
+      "count": 1251,
       "pct": 18.3
     },
     {
@@ -564,15 +564,15 @@
         "count": 83
       }
     ],
-    "currentMedianDaysHeld": 52.4,
+    "currentMedianDaysHeld": 51.3,
     "currentLongestDaysHeld": 1085
   },
   "bond": {
-    "withBond": 341,
-    "noBond": 129,
+    "withBond": 343,
+    "noBond": 127,
     "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 63167125
+    "totalBond": 63227125
   },
   "chargesPerBooking": 4.4
 }
