@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-03T20:55:16",
+  "generatedAt": "2026-12-03T21:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1539,
     "bookingsObserved": 1070,
-    "releasesObserved": 1067,
-    "inCustody": 472,
+    "releasesObserved": 1072,
+    "inCustody": 467,
     "uniquePeople": 1476
   },
   "bookingsByDay": [
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 16,
-      "released": 13
+      "booked": 17,
+      "released": 18
     }
   ],
   "topCharges": [
@@ -333,14 +333,14 @@
     },
     {
       "name": "S9",
-      "count": 903,
-      "pct": 15.5,
+      "count": 895,
+      "pct": 15.4,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S3",
-      "count": 709,
-      "pct": 12.2,
+      "count": 715,
+      "pct": 12.3,
       "label": "Superior Court (S3)"
     },
     {
@@ -387,13 +387,13 @@
     },
     {
       "name": "D2",
-      "count": 129,
-      "pct": 2.2,
+      "count": 131,
+      "pct": 2.3,
       "label": "District Court (D2)"
     },
     {
       "name": "D6",
-      "count": 98,
+      "count": 96,
       "pct": 1.7,
       "label": "District Court (D6)"
     }
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3075,
+      "count": 3074,
       "pct": 45.3,
       "label": "Gross Misdemeanor"
     },
@@ -456,38 +456,38 @@
     },
     {
       "name": "B",
-      "count": 20,
-      "pct": 4.4
+      "count": 18,
+      "pct": 4
     },
     {
       "name": "C",
       "count": 41,
-      "pct": 9.1
+      "pct": 9.2
     },
     {
       "name": "D",
       "count": 34,
-      "pct": 7.5
+      "pct": 7.6
     },
     {
       "name": "E",
       "count": 102,
-      "pct": 22.6
+      "pct": 22.8
     },
     {
       "name": "F",
       "count": 102,
-      "pct": 22.6
+      "pct": 22.8
     },
     {
       "name": "G",
       "count": 100,
-      "pct": 22.1
+      "pct": 22.3
     },
     {
       "name": "H",
-      "count": 19,
-      "pct": 4.2
+      "count": 18,
+      "pct": 4
     },
     {
       "name": "JDH",
@@ -496,32 +496,32 @@
     },
     {
       "name": "M",
-      "count": 10,
-      "pct": 2.2
+      "count": 9,
+      "pct": 2
     },
     {
       "name": "SKAMANIA",
       "count": 7,
-      "pct": 1.5
+      "pct": 1.6
     }
   ],
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1051,
+      "count": 1056,
       "pct": 100
     }
   ],
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3567,
-      "pct": 52.5
+      "count": 3563,
+      "pct": 52.4
     },
     {
       "name": "COMBINED",
-      "count": 1985,
-      "pct": 29.2
+      "count": 1989,
+      "pct": 29.3
     },
     {
       "name": "BAIL BOND",
@@ -535,17 +535,17 @@
     }
   ],
   "stay": {
-    "releasedCount": 1066,
-    "medianDays": 2.6,
-    "meanDays": 27.7,
+    "releasedCount": 1071,
+    "medianDays": 2.5,
+    "meanDays": 27.6,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 205
+        "count": 207
       },
       {
         "label": "1–3 days",
-        "count": 385
+        "count": 388
       },
       {
         "label": "3–7 days",
@@ -564,15 +564,15 @@
         "count": 83
       }
     ],
-    "currentMedianDaysHeld": 51.1,
+    "currentMedianDaysHeld": 52.3,
     "currentLongestDaysHeld": 1084.9
   },
   "bond": {
-    "withBond": 341,
-    "noBond": 131,
-    "medianBond": 25250,
+    "withBond": 338,
+    "noBond": 129,
+    "medianBond": 25625,
     "maxBond": 10005000,
-    "totalBond": 63333125
+    "totalBond": 63146125
   },
   "chargesPerBooking": 4.4
 }
