@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:55:19",
+  "generatedAt": "2026-12-04T03:55:20",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1545,
@@ -333,8 +333,8 @@
     },
     {
       "name": "S9",
-      "count": 889,
-      "pct": 15.2,
+      "count": 893,
+      "pct": 15.3,
       "label": "Superior Court (S9)"
     },
     {
@@ -565,7 +565,7 @@
       }
     ],
     "currentMedianDaysHeld": 51.3,
-    "currentLongestDaysHeld": 1085.1
+    "currentLongestDaysHeld": 1085.2
   },
   "bond": {
     "withBond": 344,
