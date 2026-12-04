@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-03T23:55:19",
+  "generatedAt": "2026-12-04T00:50:59",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1542,
-    "bookingsObserved": 1073,
+    "bookingsTracked": 1543,
+    "bookingsObserved": 1074,
     "releasesObserved": 1072,
-    "inCustody": 470,
-    "uniquePeople": 1479
+    "inCustody": 471,
+    "uniquePeople": 1480
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-04",
-      "booked": 23,
-      "released": 29
-    },
     {
       "date": "2026-11-05",
       "booked": 28,
@@ -158,6 +153,11 @@
       "date": "2026-12-03",
       "booked": 20,
       "released": 18
+    },
+    {
+      "date": "2026-12-04",
+      "booked": 1,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -193,7 +193,7 @@
     },
     {
       "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
-      "count": 163,
+      "count": 164,
       "pct": 2.4
     },
     {
@@ -224,11 +224,11 @@
     {
       "name": "RESISTING ARREST",
       "count": 106,
-      "pct": 1.6
+      "pct": 1.5
     },
     {
       "name": "FUGITIVE",
-      "count": 103,
+      "count": 104,
       "pct": 1.5
     },
     {
@@ -271,8 +271,8 @@
     },
     {
       "name": "VPD",
-      "count": 376,
-      "pct": 24.5,
+      "count": 377,
+      "pct": 24.6,
       "label": "Vancouver Police"
     },
     {
@@ -333,8 +333,8 @@
     },
     {
       "name": "S9",
-      "count": 887,
-      "pct": 15.2,
+      "count": 891,
+      "pct": 15.3,
       "label": "Superior Court (S9)"
     },
     {
@@ -346,7 +346,7 @@
     {
       "name": "S10",
       "count": 610,
-      "pct": 10.5,
+      "pct": 10.4,
       "label": "Superior Court (S10)"
     },
     {
@@ -407,7 +407,7 @@
     },
     {
       "name": "FC",
-      "count": 1546,
+      "count": 1548,
       "pct": 22.7,
       "label": "Class C Felony"
     },
@@ -431,7 +431,7 @@
     },
     {
       "name": "H",
-      "count": 102,
+      "count": 103,
       "pct": 1.5,
       "label": "H"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 20,
-      "pct": 4.4
+      "count": 21,
+      "pct": 4.6
     },
     {
       "name": "C",
@@ -482,7 +482,7 @@
     {
       "name": "G",
       "count": 100,
-      "pct": 22.2
+      "pct": 22.1
     },
     {
       "name": "H",
@@ -502,7 +502,7 @@
     {
       "name": "SKAMANIA",
       "count": 7,
-      "pct": 1.6
+      "pct": 1.5
     }
   ],
   "releaseStatus": [
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3566,
+      "count": 3571,
       "pct": 52.3
     },
     {
@@ -569,7 +569,7 @@
   },
   "bond": {
     "withBond": 343,
-    "noBond": 127,
+    "noBond": 128,
     "medianBond": 25000,
     "maxBond": 10005000,
     "totalBond": 63227125
