@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T08:55:20",
+  "generatedAt": "2026-12-04T09:40:45",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1545,
-    "bookingsObserved": 1076,
+    "bookingsTracked": 1546,
+    "bookingsObserved": 1077,
     "releasesObserved": 1081,
-    "inCustody": 464,
-    "uniquePeople": 1482
+    "inCustody": 465,
+    "uniquePeople": 1483
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-04",
-      "booked": 3,
+      "booked": 4,
       "released": 9
     }
   ],
@@ -173,8 +173,8 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 290,
-      "pct": 4.2
+      "count": 291,
+      "pct": 4.3
     },
     {
       "name": "THEFT-3",
@@ -277,7 +277,7 @@
     },
     {
       "name": "CLS",
-      "count": 179,
+      "count": 180,
       "pct": 11.7,
       "label": "CLS"
     },
@@ -333,8 +333,8 @@
     },
     {
       "name": "S9",
-      "count": 895,
-      "pct": 15.3,
+      "count": 900,
+      "pct": 15.4,
       "label": "Superior Court (S9)"
     },
     {
@@ -351,7 +351,7 @@
     },
     {
       "name": "S12",
-      "count": 599,
+      "count": 594,
       "pct": 10.2,
       "label": "Superior Court (S12)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3078,
+      "count": 3079,
       "pct": 45.1,
       "label": "Gross Misdemeanor"
     },
@@ -426,7 +426,7 @@
     {
       "name": "FA",
       "count": 358,
-      "pct": 5.3,
+      "pct": 5.2,
       "label": "Class A Felony"
     },
     {
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 22,
-      "pct": 4.9
+      "count": 23,
+      "pct": 5.2
     },
     {
       "name": "C",
@@ -482,7 +482,7 @@
     {
       "name": "G",
       "count": 96,
-      "pct": 21.6
+      "pct": 21.5
     },
     {
       "name": "H",
@@ -520,7 +520,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3573,
+      "count": 3574,
       "pct": 52.3
     },
     {
@@ -531,7 +531,7 @@
     {
       "name": "BAIL BOND",
       "count": 1253,
-      "pct": 18.4
+      "pct": 18.3
     },
     {
       "name": "APPEAL BOND",
@@ -574,7 +574,7 @@
   },
   "bond": {
     "withBond": 339,
-    "noBond": 125,
+    "noBond": 126,
     "medianBond": 26000,
     "maxBond": 10005000,
     "totalBond": 63222875
