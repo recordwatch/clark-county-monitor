@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:55:17",
+  "generatedAt": "2026-12-05T01:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1572,
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 372,
+      "count": 373,
       "pct": 5.4
     },
     {
@@ -193,7 +193,7 @@
     },
     {
       "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
-      "count": 166,
+      "count": 167,
       "pct": 2.4
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "S9",
-      "count": 879,
+      "count": 880,
       "pct": 14.9,
       "label": "Superior Court (S9)"
     },
@@ -345,7 +345,7 @@
     },
     {
       "name": "S10",
-      "count": 653,
+      "count": 655,
       "pct": 11.1,
       "label": "Superior Court (S10)"
     },
@@ -401,20 +401,20 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3115,
+      "count": 3116,
       "pct": 45.2,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1563,
+      "count": 1564,
       "pct": 22.7,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1018,
-      "pct": 14.8,
+      "count": 1017,
+      "pct": 14.7,
       "label": "Class B Felony"
     },
     {
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 22,
-      "pct": 4.9
+      "count": 21,
+      "pct": 4.6
     },
     {
       "name": "C",
@@ -476,8 +476,8 @@
     },
     {
       "name": "F",
-      "count": 95,
-      "pct": 21
+      "count": 96,
+      "pct": 21.2
     },
     {
       "name": "G",
@@ -520,7 +520,7 @@
     },
     {
       "name": "COMBINED",
-      "count": 2019,
+      "count": 2020,
       "pct": 29.2
     },
     {
@@ -565,7 +565,7 @@
       }
     ],
     "currentMedianDaysHeld": 49.4,
-    "currentLongestDaysHeld": 1086
+    "currentLongestDaysHeld": 1086.1
   },
   "bond": {
     "withBond": 337,
