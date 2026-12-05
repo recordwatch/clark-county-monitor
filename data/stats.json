@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:55:18",
+  "generatedAt": "2026-12-05T14:55:18",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1584,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 13,
+      "booked": 14,
       "released": 12
     }
   ],
@@ -257,7 +257,7 @@
       "pct": 1.1
     },
     {
-      "name": "ASSAULT-2",
+      "name": "BURGLARY-2",
       "count": 76,
       "pct": 1.1
     }
@@ -413,7 +413,7 @@
     },
     {
       "name": "FB",
-      "count": 1026,
+      "count": 1028,
       "pct": 14.8,
       "label": "Class B Felony"
     },
@@ -456,13 +456,13 @@
     },
     {
       "name": "B",
-      "count": 25,
-      "pct": 5.5
+      "count": 21,
+      "pct": 4.6
     },
     {
       "name": "C",
-      "count": 43,
-      "pct": 9.5
+      "count": 44,
+      "pct": 9.7
     },
     {
       "name": "D",
@@ -471,13 +471,13 @@
     },
     {
       "name": "E",
-      "count": 101,
-      "pct": 22.3
+      "count": 102,
+      "pct": 22.6
     },
     {
       "name": "F",
-      "count": 93,
-      "pct": 20.6
+      "count": 95,
+      "pct": 21
     },
     {
       "name": "G",
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3641,
+      "count": 3642,
       "pct": 52.5
     },
     {
@@ -525,7 +525,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1269,
+      "count": 1270,
       "pct": 18.3
     },
     {
