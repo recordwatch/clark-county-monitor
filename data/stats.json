@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T18:55:17",
+  "generatedAt": "2026-12-04T19:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1565,
-    "bookingsObserved": 1096,
-    "releasesObserved": 1088,
-    "inCustody": 477,
-    "uniquePeople": 1500
+    "bookingsTracked": 1566,
+    "bookingsObserved": 1097,
+    "releasesObserved": 1090,
+    "inCustody": 476,
+    "uniquePeople": 1501
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-04",
-      "booked": 21,
-      "released": 16
+      "booked": 24,
+      "released": 18
     }
   ],
   "topCharges": [
@@ -178,7 +178,7 @@
     },
     {
       "name": "THEFT-3",
-      "count": 228,
+      "count": 229,
       "pct": 3.3
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "SO6",
       "count": 792,
-      "pct": 51,
+      "pct": 50.9,
       "label": "SO6"
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "CLS",
-      "count": 182,
-      "pct": 11.7,
+      "count": 183,
+      "pct": 11.8,
       "label": "CLS"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1022,
-      "pct": 17.4,
+      "count": 1020,
+      "pct": 17.3,
       "label": "District Court (DARR)"
     },
     {
@@ -369,7 +369,7 @@
     },
     {
       "name": "D3",
-      "count": 198,
+      "count": 200,
       "pct": 3.4,
       "label": "District Court (D3)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3102,
+      "count": 3103,
       "pct": 45.2,
       "label": "Gross Misdemeanor"
     },
@@ -413,7 +413,7 @@
     },
     {
       "name": "FB",
-      "count": 1011,
+      "count": 1012,
       "pct": 14.7,
       "label": "Class B Felony"
     },
@@ -456,13 +456,13 @@
     },
     {
       "name": "B",
-      "count": 30,
-      "pct": 6.6
+      "count": 26,
+      "pct": 5.7
     },
     {
       "name": "C",
-      "count": 39,
-      "pct": 8.5
+      "count": 43,
+      "pct": 9.4
     },
     {
       "name": "D",
@@ -471,8 +471,8 @@
     },
     {
       "name": "E",
-      "count": 104,
-      "pct": 22.7
+      "count": 103,
+      "pct": 22.5
     },
     {
       "name": "F",
@@ -508,14 +508,14 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1072,
+      "count": 1074,
       "pct": 100
     }
   ],
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3615,
+      "count": 3617,
       "pct": 52.6
     },
     {
@@ -535,13 +535,13 @@
     }
   ],
   "stay": {
-    "releasedCount": 1087,
+    "releasedCount": 1089,
     "medianDays": 2.6,
     "meanDays": 28.4,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 208
+        "count": 209
       },
       {
         "label": "1–3 days",
@@ -553,7 +553,7 @@
       },
       {
         "label": "1–4 weeks",
-        "count": 123
+        "count": 124
       },
       {
         "label": "1–3 months",
@@ -564,12 +564,12 @@
         "count": 86
       }
     ],
-    "currentMedianDaysHeld": 48.9,
+    "currentMedianDaysHeld": 48.6,
     "currentLongestDaysHeld": 1085.8
   },
   "bond": {
     "withBond": 339,
-    "noBond": 138,
+    "noBond": 137,
     "medianBond": 25250,
     "maxBond": 10005000,
     "totalBond": 63098625
