@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:34:41",
+  "generatedAt": "2026-12-04T16:55:20",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1559,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 622,
+      "count": 624,
       "pct": 9.1
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1027,
+      "count": 1026,
       "pct": 17.5,
       "label": "District Court (DARR)"
     },
@@ -345,7 +345,7 @@
     },
     {
       "name": "S10",
-      "count": 602,
+      "count": 605,
       "pct": 10.3,
       "label": "Superior Court (S10)"
     },
@@ -357,7 +357,7 @@
     },
     {
       "name": "S8",
-      "count": 568,
+      "count": 567,
       "pct": 9.7,
       "label": "Superior Court (S8)"
     },
@@ -369,7 +369,7 @@
     },
     {
       "name": "D3",
-      "count": 194,
+      "count": 196,
       "pct": 3.3,
       "label": "District Court (D3)"
     },
@@ -401,13 +401,13 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3089,
+      "count": 3091,
       "pct": 45.2,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1552,
+      "count": 1553,
       "pct": 22.7,
       "label": "Class C Felony"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 678,
+      "count": 679,
       "pct": 9.9,
       "label": "Misdemeanor"
     },
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3588,
+      "count": 3592,
       "pct": 52.4
     },
     {
