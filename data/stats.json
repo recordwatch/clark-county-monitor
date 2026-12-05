@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:44:23",
+  "generatedAt": "2026-12-05T00:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1572,
@@ -265,20 +265,20 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 795,
-      "pct": 50.9,
+      "count": 797,
+      "pct": 51,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 388,
+      "count": 387,
       "pct": 24.8,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
-      "count": 184,
-      "pct": 11.8,
+      "count": 183,
+      "pct": 11.7,
       "label": "CLS"
     },
     {
@@ -327,13 +327,13 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1021,
+      "count": 1020,
       "pct": 17.3,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 881,
+      "count": 879,
       "pct": 14.9,
       "label": "Superior Court (S9)"
     },
@@ -345,8 +345,8 @@
     },
     {
       "name": "S10",
-      "count": 644,
-      "pct": 10.9,
+      "count": 653,
+      "pct": 11.1,
       "label": "Superior Court (S10)"
     },
     {
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3625,
+      "count": 3623,
       "pct": 52.5
     },
     {
@@ -525,8 +525,8 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1260,
-      "pct": 18.2
+      "count": 1262,
+      "pct": 18.3
     },
     {
       "name": "APPEAL BOND",
@@ -564,15 +564,15 @@
         "count": 86
       }
     ],
-    "currentMedianDaysHeld": 50.2,
+    "currentMedianDaysHeld": 49.4,
     "currentLongestDaysHeld": 1086
   },
   "bond": {
-    "withBond": 336,
-    "noBond": 135,
-    "medianBond": 27750,
+    "withBond": 337,
+    "noBond": 134,
+    "medianBond": 28000,
     "maxBond": 10005000,
-    "totalBond": 63134625
+    "totalBond": 63169625
   },
   "chargesPerBooking": 4.4
 }
