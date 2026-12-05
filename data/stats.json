@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-04T23:55:18",
+  "generatedAt": "2026-12-05T00:44:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1570,
-    "bookingsObserved": 1101,
+    "bookingsTracked": 1572,
+    "bookingsObserved": 1103,
     "releasesObserved": 1101,
-    "inCustody": 469,
-    "uniquePeople": 1505
+    "inCustody": 471,
+    "uniquePeople": 1507
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-05",
-      "booked": 28,
-      "released": 21
-    },
     {
       "date": "2026-11-06",
       "booked": 23,
@@ -158,17 +153,22 @@
       "date": "2026-12-04",
       "booked": 28,
       "released": 29
+    },
+    {
+      "date": "2026-12-05",
+      "booked": 2,
+      "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
       "count": 626,
-      "pct": 9.1
+      "pct": 9
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 371,
+      "count": 372,
       "pct": 5.4
     },
     {
@@ -265,20 +265,20 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 794,
+      "count": 795,
       "pct": 50.9,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 387,
+      "count": 388,
       "pct": 24.8,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
-      "count": 183,
-      "pct": 11.7,
+      "count": 184,
+      "pct": 11.8,
       "label": "CLS"
     },
     {
@@ -327,26 +327,26 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1019,
+      "count": 1021,
       "pct": 17.3,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 878,
+      "count": 881,
       "pct": 14.9,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S3",
-      "count": 728,
-      "pct": 12.3,
+      "count": 733,
+      "pct": 12.4,
       "label": "Superior Court (S3)"
     },
     {
       "name": "S10",
-      "count": 634,
-      "pct": 10.8,
+      "count": 644,
+      "pct": 10.9,
       "label": "Superior Court (S10)"
     },
     {
@@ -357,8 +357,8 @@
     },
     {
       "name": "S8",
-      "count": 579,
-      "pct": 9.8,
+      "count": 571,
+      "pct": 9.7,
       "label": "Superior Court (S8)"
     },
     {
@@ -401,20 +401,20 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3111,
+      "count": 3115,
       "pct": 45.2,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1561,
+      "count": 1563,
       "pct": 22.7,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1012,
-      "pct": 14.7,
+      "count": 1018,
+      "pct": 14.8,
       "label": "Class B Felony"
     },
     {
@@ -452,17 +452,17 @@
     {
       "name": "A",
       "count": 16,
-      "pct": 3.6
+      "pct": 3.5
     },
     {
       "name": "B",
-      "count": 20,
-      "pct": 4.4
+      "count": 22,
+      "pct": 4.9
     },
     {
       "name": "C",
       "count": 43,
-      "pct": 9.6
+      "pct": 9.5
     },
     {
       "name": "D",
@@ -472,17 +472,17 @@
     {
       "name": "E",
       "count": 103,
-      "pct": 22.9
+      "pct": 22.8
     },
     {
       "name": "F",
       "count": 95,
-      "pct": 21.1
+      "pct": 21
     },
     {
       "name": "G",
       "count": 103,
-      "pct": 22.9
+      "pct": 22.8
     },
     {
       "name": "H",
@@ -502,7 +502,7 @@
     {
       "name": "SKAMANIA",
       "count": 7,
-      "pct": 1.6
+      "pct": 1.5
     }
   ],
   "releaseStatus": [
@@ -515,18 +515,18 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3613,
-      "pct": 52.4
+      "count": 3625,
+      "pct": 52.5
     },
     {
       "name": "COMBINED",
       "count": 2019,
-      "pct": 29.3
+      "pct": 29.2
     },
     {
       "name": "BAIL BOND",
       "count": 1260,
-      "pct": 18.3
+      "pct": 18.2
     },
     {
       "name": "APPEAL BOND",
@@ -568,11 +568,11 @@
     "currentLongestDaysHeld": 1086
   },
   "bond": {
-    "withBond": 334,
+    "withBond": 336,
     "noBond": 135,
-    "medianBond": 29000,
+    "medianBond": 27750,
     "maxBond": 10005000,
-    "totalBond": 63125125
+    "totalBond": 63134625
   },
   "chargesPerBooking": 4.4
 }
