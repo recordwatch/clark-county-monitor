@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T00:55:16",
+  "generatedAt": "2026-12-06T01:55:16",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1591,
-    "bookingsObserved": 1122,
+    "bookingsTracked": 1592,
+    "bookingsObserved": 1123,
     "releasesObserved": 1116,
-    "inCustody": 475,
-    "uniquePeople": 1524
+    "inCustody": 476,
+    "uniquePeople": 1525
   },
   "bookingsByDay": [
     {
@@ -228,7 +228,7 @@
     },
     {
       "name": "FUGITIVE",
-      "count": 105,
+      "count": 106,
       "pct": 1.5
     },
     {
@@ -413,7 +413,7 @@
     },
     {
       "name": "FB",
-      "count": 1028,
+      "count": 1029,
       "pct": 14.8,
       "label": "Class B Felony"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 24,
-      "pct": 5.3
+      "count": 23,
+      "pct": 5
     },
     {
       "name": "C",
@@ -472,17 +472,17 @@
     {
       "name": "E",
       "count": 102,
-      "pct": 22.4
+      "pct": 22.3
     },
     {
       "name": "F",
       "count": 98,
-      "pct": 21.5
+      "pct": 21.4
     },
     {
       "name": "G",
-      "count": 101,
-      "pct": 22.1
+      "count": 103,
+      "pct": 22.5
     },
     {
       "name": "H",
@@ -565,11 +565,11 @@
       }
     ],
     "currentMedianDaysHeld": 48.1,
-    "currentLongestDaysHeld": 1087
+    "currentLongestDaysHeld": 1087.1
   },
   "bond": {
     "withBond": 341,
-    "noBond": 134,
+    "noBond": 135,
     "medianBond": 25250,
     "maxBond": 10005000,
     "totalBond": 63165125
