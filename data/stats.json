@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T04:55:18",
+  "generatedAt": "2026-12-06T05:55:18",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1596,
-    "bookingsObserved": 1127,
+    "bookingsTracked": 1597,
+    "bookingsObserved": 1128,
     "releasesObserved": 1118,
-    "inCustody": 478,
-    "uniquePeople": 1529
+    "inCustody": 479,
+    "uniquePeople": 1530
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-06",
-      "booked": 5,
+      "booked": 6,
       "released": 3
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 304,
+      "count": 305,
       "pct": 4.4
     },
     {
@@ -253,7 +253,7 @@
     },
     {
       "name": "IGNITION INTERLOCK VIOL-NOTATION ON DR REC-VERIFY INTERLOCK",
-      "count": 79,
+      "count": 80,
       "pct": 1.1
     },
     {
@@ -271,7 +271,7 @@
     },
     {
       "name": "VPD",
-      "count": 391,
+      "count": 392,
       "pct": 24.7,
       "label": "Vancouver Police"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1038,
+      "count": 1040,
       "pct": 17.4,
       "label": "District Court (DARR)"
     },
@@ -352,7 +352,7 @@
     {
       "name": "S12",
       "count": 600,
-      "pct": 10.1,
+      "pct": 10,
       "label": "Superior Court (S12)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3142,
+      "count": 3144,
       "pct": 45.2,
       "label": "Gross Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 25,
-      "pct": 5.4
+      "count": 26,
+      "pct": 5.7
     },
     {
       "name": "C",
@@ -477,7 +477,7 @@
     {
       "name": "F",
       "count": 98,
-      "pct": 21.4
+      "pct": 21.3
     },
     {
       "name": "G",
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3659,
+      "count": 3661,
       "pct": 52.5
     },
     {
@@ -564,12 +564,12 @@
         "count": 87
       }
     ],
-    "currentMedianDaysHeld": 48.2,
+    "currentMedianDaysHeld": 48,
     "currentLongestDaysHeld": 1087.2
   },
   "bond": {
     "withBond": 341,
-    "noBond": 137,
+    "noBond": 138,
     "medianBond": 25250,
     "maxBond": 10005000,
     "totalBond": 63165625.2
