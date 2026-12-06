@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:08:24",
+  "generatedAt": "2026-12-06T07:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1597,
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 799,
+      "count": 800,
       "pct": 50.4,
       "label": "SO6"
     },
@@ -328,7 +328,7 @@
     {
       "name": "DARR",
       "count": 1042,
-      "pct": 17.5,
+      "pct": 17.4,
       "label": "District Court (DARR)"
     },
     {
@@ -456,18 +456,18 @@
     },
     {
       "name": "B",
-      "count": 25,
-      "pct": 5.4
+      "count": 23,
+      "pct": 5
     },
     {
       "name": "C",
-      "count": 45,
-      "pct": 9.8
+      "count": 46,
+      "pct": 10
     },
     {
       "name": "D",
-      "count": 32,
-      "pct": 7
+      "count": 33,
+      "pct": 7.2
     },
     {
       "name": "E",
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3661,
+      "count": 3662,
       "pct": 52.5
     },
     {
@@ -564,7 +564,7 @@
         "count": 87
       }
     ],
-    "currentMedianDaysHeld": 47.9,
+    "currentMedianDaysHeld": 48,
     "currentLongestDaysHeld": 1087.3
   },
   "bond": {
