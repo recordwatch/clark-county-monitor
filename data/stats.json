@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T16:55:18",
+  "generatedAt": "2026-12-05T17:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1584,
-    "bookingsObserved": 1115,
+    "bookingsTracked": 1585,
+    "bookingsObserved": 1116,
     "releasesObserved": 1114,
-    "inCustody": 470,
-    "uniquePeople": 1517
+    "inCustody": 471,
+    "uniquePeople": 1518
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 14,
+      "booked": 15,
       "released": 13
     }
   ],
@@ -234,7 +234,7 @@
     {
       "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
       "count": 101,
-      "pct": 1.5
+      "pct": 1.4
     },
     {
       "name": "THEFT-2",
@@ -266,19 +266,19 @@
     {
       "name": "SO6",
       "count": 799,
-      "pct": 50.9,
+      "pct": 50.8,
       "label": "SO6"
     },
     {
       "name": "VPD",
       "count": 389,
-      "pct": 24.8,
+      "pct": 24.7,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
-      "count": 186,
-      "pct": 11.8,
+      "count": 187,
+      "pct": 11.9,
       "label": "CLS"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1030,
+      "count": 1028,
       "pct": 17.3,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3129,
+      "count": 3130,
       "pct": 45.1,
       "label": "Gross Misdemeanor"
     },
@@ -456,13 +456,13 @@
     },
     {
       "name": "B",
-      "count": 21,
-      "pct": 4.7
+      "count": 22,
+      "pct": 4.9
     },
     {
       "name": "C",
       "count": 44,
-      "pct": 9.8
+      "pct": 9.7
     },
     {
       "name": "D",
@@ -472,22 +472,22 @@
     {
       "name": "E",
       "count": 101,
-      "pct": 22.4
+      "pct": 22.3
     },
     {
       "name": "F",
       "count": 95,
-      "pct": 21.1
+      "pct": 21
     },
     {
       "name": "G",
       "count": 104,
-      "pct": 23.1
+      "pct": 23
     },
     {
       "name": "H",
       "count": 21,
-      "pct": 4.7
+      "pct": 4.6
     },
     {
       "name": "JDH",
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3644,
+      "count": 3645,
       "pct": 52.5
     },
     {
@@ -569,7 +569,7 @@
   },
   "bond": {
     "withBond": 337,
-    "noBond": 133,
+    "noBond": 134,
     "medianBond": 27500,
     "maxBond": 10005000,
     "totalBond": 63159125
