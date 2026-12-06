@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:55:18",
+  "generatedAt": "2026-12-06T06:55:18",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1597,
@@ -271,14 +271,14 @@
     },
     {
       "name": "VPD",
-      "count": 392,
-      "pct": 24.7,
+      "count": 393,
+      "pct": 24.8,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
-      "count": 193,
-      "pct": 12.2,
+      "count": 192,
+      "pct": 12.1,
       "label": "CLS"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1040,
-      "pct": 17.4,
+      "count": 1042,
+      "pct": 17.5,
       "label": "District Court (DARR)"
     },
     {
@@ -456,13 +456,13 @@
     },
     {
       "name": "B",
-      "count": 26,
-      "pct": 5.7
+      "count": 25,
+      "pct": 5.4
     },
     {
       "name": "C",
-      "count": 44,
-      "pct": 9.6
+      "count": 45,
+      "pct": 9.8
     },
     {
       "name": "D",
@@ -564,15 +564,15 @@
         "count": 87
       }
     ],
-    "currentMedianDaysHeld": 48,
-    "currentLongestDaysHeld": 1087.2
+    "currentMedianDaysHeld": 47.9,
+    "currentLongestDaysHeld": 1087.3
   },
   "bond": {
-    "withBond": 341,
-    "noBond": 138,
-    "medianBond": 25250,
+    "withBond": 342,
+    "noBond": 137,
+    "medianBond": 25125,
     "maxBond": 10005000,
-    "totalBond": 63165625.2
+    "totalBond": 63166625.2
   },
   "chargesPerBooking": 4.4
 }
