@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T20:55:19",
+  "generatedAt": "2026-12-05T21:35:13",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1588,
-    "bookingsObserved": 1119,
+    "bookingsTracked": 1589,
+    "bookingsObserved": 1120,
     "releasesObserved": 1115,
-    "inCustody": 473,
-    "uniquePeople": 1521
+    "inCustody": 474,
+    "uniquePeople": 1522
   },
   "bookingsByDay": [
     {
@@ -233,8 +233,8 @@
     },
     {
       "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
-      "count": 101,
-      "pct": 1.4
+      "count": 103,
+      "pct": 1.5
     },
     {
       "name": "THEFT-2",
@@ -283,7 +283,7 @@
     },
     {
       "name": "WSP",
-      "count": 61,
+      "count": 62,
       "pct": 3.9,
       "label": "Washington State Patrol"
     },
@@ -314,21 +314,21 @@
     {
       "name": "RPD",
       "count": 15,
-      "pct": 1,
+      "pct": 0.9,
       "label": "RPD"
     },
     {
       "name": "TRB",
       "count": 15,
-      "pct": 1,
+      "pct": 0.9,
       "label": "TRB"
     }
   ],
   "courts": [
     {
       "name": "DARR",
-      "count": 1033,
-      "pct": 17.3,
+      "count": 1035,
+      "pct": 17.4,
       "label": "District Court (DARR)"
     },
     {
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 686,
+      "count": 688,
       "pct": 9.9,
       "label": "Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 22,
-      "pct": 4.8
+      "count": 25,
+      "pct": 5.5
     },
     {
       "name": "C",
@@ -472,7 +472,7 @@
     {
       "name": "E",
       "count": 102,
-      "pct": 22.5
+      "pct": 22.4
     },
     {
       "name": "F",
@@ -481,8 +481,8 @@
     },
     {
       "name": "G",
-      "count": 104,
-      "pct": 22.9
+      "count": 102,
+      "pct": 22.4
     },
     {
       "name": "H",
@@ -516,7 +516,7 @@
     {
       "name": "NONE",
       "count": 3656,
-      "pct": 52.6
+      "pct": 52.5
     },
     {
       "name": "COMBINED",
@@ -525,7 +525,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1273,
+      "count": 1275,
       "pct": 18.3
     },
     {
@@ -568,11 +568,11 @@
     "currentLongestDaysHeld": 1086.9
   },
   "bond": {
-    "withBond": 339,
+    "withBond": 340,
     "noBond": 134,
-    "medianBond": 26000,
+    "medianBond": 25625,
     "maxBond": 10005000,
-    "totalBond": 63160625
+    "totalBond": 63161125
   },
   "chargesPerBooking": 4.4
 }
