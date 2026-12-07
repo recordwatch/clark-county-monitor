@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T05:55:18",
+  "generatedAt": "2026-12-07T06:36:51",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1615,
@@ -164,7 +164,7 @@
     {
       "name": "PROTECTION ORDER VIOLATION",
       "count": 629,
-      "pct": 9
+      "pct": 8.9
     },
     {
       "name": "ASSAULT-4 - DV",
@@ -253,7 +253,7 @@
     },
     {
       "name": "IGNITION INTERLOCK VIOL-NOTATION ON DR REC-VERIFY INTERLOCK",
-      "count": 82,
+      "count": 83,
       "pct": 1.2
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "CLS",
-      "count": 201,
-      "pct": 12.5,
+      "count": 202,
+      "pct": 12.6,
       "label": "CLS"
     },
     {
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1058,
+      "count": 1061,
       "pct": 17.6,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
       "count": 881,
-      "pct": 14.7,
+      "pct": 14.6,
       "label": "Superior Court (S9)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3165,
+      "count": 3168,
       "pct": 45.2,
       "label": "Gross Misdemeanor"
     },
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3694,
+      "count": 3696,
       "pct": 52.7
     },
     {
@@ -525,8 +525,8 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1285,
-      "pct": 18.3
+      "count": 1288,
+      "pct": 18.4
     },
     {
       "name": "APPEAL BOND",
@@ -565,14 +565,14 @@
       }
     ],
     "currentMedianDaysHeld": 47.4,
-    "currentLongestDaysHeld": 1088.2
+    "currentLongestDaysHeld": 1088.3
   },
   "bond": {
-    "withBond": 344,
-    "noBond": 147,
+    "withBond": 345,
+    "noBond": 146,
     "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 63189625
+    "totalBond": 63192625
   },
-  "chargesPerBooking": 4.3
+  "chargesPerBooking": 4.4
 }
