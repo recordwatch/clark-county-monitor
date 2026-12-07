@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:55:15",
+  "generatedAt": "2026-12-06T16:55:18",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1600,
@@ -515,18 +515,18 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3670,
+      "count": 3674,
       "pct": 52.6
     },
     {
       "name": "COMBINED",
-      "count": 2028,
-      "pct": 29.1
+      "count": 2027,
+      "pct": 29
     },
     {
       "name": "BAIL BOND",
-      "count": 1282,
-      "pct": 18.4
+      "count": 1279,
+      "pct": 18.3
     },
     {
       "name": "APPEAL BOND",
@@ -564,15 +564,15 @@
         "count": 87
       }
     ],
-    "currentMedianDaysHeld": 48.6,
+    "currentMedianDaysHeld": 48.5,
     "currentLongestDaysHeld": 1087.7
   },
   "bond": {
-    "withBond": 342,
-    "noBond": 136,
-    "medianBond": 25125,
+    "withBond": 341,
+    "noBond": 137,
+    "medianBond": 25250,
     "maxBond": 10005000,
-    "totalBond": 63180625
+    "totalBond": 63165625
   },
   "chargesPerBooking": 4.4
 }
