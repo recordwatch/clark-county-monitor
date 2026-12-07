@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T01:55:18",
+  "generatedAt": "2026-12-07T02:55:19",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1614,
-    "bookingsObserved": 1145,
+    "bookingsTracked": 1615,
+    "bookingsObserved": 1146,
     "releasesObserved": 1124,
-    "inCustody": 490,
-    "uniquePeople": 1544
+    "inCustody": 491,
+    "uniquePeople": 1545
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-07",
-      "booked": 5,
+      "booked": 6,
       "released": 0
     }
   ],
@@ -213,7 +213,7 @@
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
-      "count": 125,
+      "count": 126,
       "pct": 1.8
     },
     {
@@ -271,14 +271,14 @@
     },
     {
       "name": "VPD",
-      "count": 396,
-      "pct": 24.7,
+      "count": 397,
+      "pct": 24.8,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
       "count": 201,
-      "pct": 12.6,
+      "pct": 12.5,
       "label": "CLS"
     },
     {
@@ -401,13 +401,13 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3164,
+      "count": 3165,
       "pct": 45.2,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1586,
+      "count": 1587,
       "pct": 22.7,
       "label": "Class C Felony"
     },
@@ -457,12 +457,12 @@
     {
       "name": "B",
       "count": 29,
-      "pct": 6.2
+      "pct": 6.1
     },
     {
       "name": "C",
       "count": 45,
-      "pct": 9.6
+      "pct": 9.5
     },
     {
       "name": "D",
@@ -476,8 +476,8 @@
     },
     {
       "name": "F",
-      "count": 100,
-      "pct": 21.2
+      "count": 101,
+      "pct": 21.4
     },
     {
       "name": "G",
@@ -525,7 +525,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1283,
+      "count": 1285,
       "pct": 18.3
     },
     {
@@ -568,11 +568,11 @@
     "currentLongestDaysHeld": 1088.1
   },
   "bond": {
-    "withBond": 343,
+    "withBond": 344,
     "noBond": 147,
     "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 63177625
+    "totalBond": 63189625
   },
-  "chargesPerBooking": 4.4
+  "chargesPerBooking": 4.3
 }
