@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:55:20",
+  "generatedAt": "2026-12-07T07:55:19",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1615,
@@ -257,8 +257,8 @@
       "pct": 1.2
     },
     {
-      "name": "ASSAULT-2",
-      "count": 77,
+      "name": "FIREARM POSSESSION UNLAWFUL-2",
+      "count": 78,
       "pct": 1.1
     }
   ],
@@ -266,7 +266,7 @@
     {
       "name": "SO6",
       "count": 801,
-      "pct": 50,
+      "pct": 49.9,
       "label": "SO6"
     },
     {
@@ -300,16 +300,16 @@
       "label": "CMP"
     },
     {
+      "name": "VCA",
+      "count": 17,
+      "pct": 1.1,
+      "label": "VCA"
+    },
+    {
       "name": "WGP",
       "count": 17,
       "pct": 1.1,
       "label": "WGP"
-    },
-    {
-      "name": "VCA",
-      "count": 16,
-      "pct": 1,
-      "label": "VCA"
     },
     {
       "name": "RPD",
@@ -327,13 +327,13 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1061,
+      "count": 1062,
       "pct": 17.6,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 881,
+      "count": 877,
       "pct": 14.6,
       "label": "Superior Court (S9)"
     },
@@ -345,20 +345,20 @@
     },
     {
       "name": "S10",
-      "count": 655,
+      "count": 659,
       "pct": 10.9,
       "label": "Superior Court (S10)"
     },
     {
       "name": "S12",
-      "count": 600,
+      "count": 599,
       "pct": 10,
       "label": "Superior Court (S12)"
     },
     {
       "name": "S8",
-      "count": 571,
-      "pct": 9.5,
+      "count": 576,
+      "pct": 9.6,
       "label": "Superior Court (S8)"
     },
     {
@@ -401,19 +401,19 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3168,
+      "count": 3169,
       "pct": 45.2,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1587,
+      "count": 1588,
       "pct": 22.7,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1037,
+      "count": 1040,
       "pct": 14.8,
       "label": "Class B Felony"
     },
@@ -525,7 +525,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1288,
+      "count": 1293,
       "pct": 18.4
     },
     {
@@ -568,11 +568,11 @@
     "currentLongestDaysHeld": 1088.3
   },
   "bond": {
-    "withBond": 345,
-    "noBond": 146,
+    "withBond": 346,
+    "noBond": 145,
     "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 63192625
+    "totalBond": 63253625
   },
   "chargesPerBooking": 4.4
 }
