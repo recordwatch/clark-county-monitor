@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-06T23:55:16",
+  "generatedAt": "2026-12-07T00:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1611,
-    "bookingsObserved": 1142,
+    "bookingsTracked": 1613,
+    "bookingsObserved": 1144,
     "releasesObserved": 1124,
-    "inCustody": 487,
-    "uniquePeople": 1542
+    "inCustody": 489,
+    "uniquePeople": 1543
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-07",
-      "booked": 20,
-      "released": 8
-    },
     {
       "date": "2026-11-08",
       "booked": 17,
@@ -158,6 +153,11 @@
       "date": "2026-12-06",
       "booked": 17,
       "released": 9
+    },
+    {
+      "date": "2026-12-07",
+      "booked": 4,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -173,8 +173,8 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 305,
-      "pct": 4.3
+      "count": 306,
+      "pct": 4.4
     },
     {
       "name": "THEFT-3",
@@ -223,7 +223,7 @@
     },
     {
       "name": "RESISTING ARREST",
-      "count": 107,
+      "count": 108,
       "pct": 1.5
     },
     {
@@ -253,7 +253,7 @@
     },
     {
       "name": "IGNITION INTERLOCK VIOL-NOTATION ON DR REC-VERIFY INTERLOCK",
-      "count": 81,
+      "count": 82,
       "pct": 1.2
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "WSP",
-      "count": 63,
-      "pct": 3.9,
+      "count": 64,
+      "pct": 4,
       "label": "Washington State Patrol"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1053,
-      "pct": 17.5,
+      "count": 1058,
+      "pct": 17.6,
       "label": "District Court (DARR)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3160,
+      "count": 3164,
       "pct": 45.2,
       "label": "Gross Misdemeanor"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 691,
+      "count": 692,
       "pct": 9.9,
       "label": "Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 26,
-      "pct": 5.6
+      "count": 28,
+      "pct": 6
     },
     {
       "name": "C",
@@ -467,22 +467,22 @@
     {
       "name": "D",
       "count": 34,
-      "pct": 7.3
+      "pct": 7.2
     },
     {
       "name": "E",
       "count": 107,
-      "pct": 22.9
+      "pct": 22.8
     },
     {
       "name": "F",
       "count": 100,
-      "pct": 21.4
+      "pct": 21.3
     },
     {
       "name": "G",
       "count": 99,
-      "pct": 21.2
+      "pct": 21.1
     },
     {
       "name": "H",
@@ -515,13 +515,13 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3687,
+      "count": 3692,
       "pct": 52.7
     },
     {
       "name": "COMBINED",
       "count": 2027,
-      "pct": 29
+      "pct": 28.9
     },
     {
       "name": "BAIL BOND",
@@ -564,12 +564,12 @@
         "count": 87
       }
     ],
-    "currentMedianDaysHeld": 48.1,
+    "currentMedianDaysHeld": 47.6,
     "currentLongestDaysHeld": 1088
   },
   "bond": {
     "withBond": 343,
-    "noBond": 144,
+    "noBond": 146,
     "medianBond": 25000,
     "maxBond": 10005000,
     "totalBond": 63177625
