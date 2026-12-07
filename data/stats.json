@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T09:55:18",
+  "generatedAt": "2026-12-07T10:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1617,
-    "bookingsObserved": 1148,
-    "releasesObserved": 1124,
-    "inCustody": 493,
-    "uniquePeople": 1546
+    "bookingsTracked": 1619,
+    "bookingsObserved": 1150,
+    "releasesObserved": 1129,
+    "inCustody": 490,
+    "uniquePeople": 1548
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-07",
-      "booked": 8,
-      "released": 0
+      "booked": 11,
+      "released": 5
     }
   ],
   "topCharges": [
@@ -213,7 +213,7 @@
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
-      "count": 127,
+      "count": 128,
       "pct": 1.8
     },
     {
@@ -271,8 +271,8 @@
     },
     {
       "name": "VPD",
-      "count": 397,
-      "pct": 24.7,
+      "count": 399,
+      "pct": 24.8,
       "label": "Vancouver Police"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1065,
+      "count": 1066,
       "pct": 17.7,
       "label": "District Court (DARR)"
     },
@@ -345,8 +345,8 @@
     },
     {
       "name": "S10",
-      "count": 669,
-      "pct": 11.1,
+      "count": 673,
+      "pct": 11.2,
       "label": "Superior Court (S10)"
     },
     {
@@ -401,20 +401,20 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3171,
+      "count": 3172,
       "pct": 45.2,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
       "count": 1589,
-      "pct": 22.7,
+      "pct": 22.6,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1041,
-      "pct": 14.8,
+      "count": 1042,
+      "pct": 14.9,
       "label": "Class B Felony"
     },
     {
@@ -456,13 +456,13 @@
     },
     {
       "name": "B",
-      "count": 30,
-      "pct": 6.3
+      "count": 32,
+      "pct": 6.8
     },
     {
       "name": "C",
       "count": 46,
-      "pct": 9.7
+      "pct": 9.8
     },
     {
       "name": "D",
@@ -471,18 +471,18 @@
     },
     {
       "name": "E",
-      "count": 107,
-      "pct": 22.6
+      "count": 103,
+      "pct": 21.9
     },
     {
       "name": "F",
-      "count": 101,
-      "pct": 21.3
+      "count": 100,
+      "pct": 21.2
     },
     {
       "name": "G",
       "count": 99,
-      "pct": 20.9
+      "pct": 21
     },
     {
       "name": "H",
@@ -508,14 +508,14 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1108,
+      "count": 1113,
       "pct": 100
     }
   ],
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3698,
+      "count": 3700,
       "pct": 52.7
     },
     {
@@ -535,9 +535,9 @@
     }
   ],
   "stay": {
-    "releasedCount": 1122,
+    "releasedCount": 1127,
     "medianDays": 2.5,
-    "meanDays": 28.1,
+    "meanDays": 29.1,
     "buckets": [
       {
         "label": "< 1 day",
@@ -553,7 +553,7 @@
       },
       {
         "label": "1–4 weeks",
-        "count": 128
+        "count": 131
       },
       {
         "label": "1–3 months",
@@ -561,18 +561,18 @@
       },
       {
         "label": "3+ months",
-        "count": 87
+        "count": 89
       }
     ],
     "currentMedianDaysHeld": 47.6,
-    "currentLongestDaysHeld": 1088.4
+    "currentLongestDaysHeld": 1088.5
   },
   "bond": {
-    "withBond": 347,
+    "withBond": 344,
     "noBond": 146,
     "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 63265625
+    "totalBond": 62903125
   },
-  "chargesPerBooking": 4.4
+  "chargesPerBooking": 4.3
 }
