@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T14:55:20",
+  "generatedAt": "2026-12-07T15:55:18",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1627,
-    "bookingsObserved": 1158,
+    "bookingsTracked": 1628,
+    "bookingsObserved": 1159,
     "releasesObserved": 1130,
-    "inCustody": 497,
+    "inCustody": 498,
     "uniquePeople": 1553
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-07",
-      "booked": 17,
+      "booked": 20,
       "released": 6
     }
   ],
@@ -271,7 +271,7 @@
     },
     {
       "name": "VPD",
-      "count": 400,
+      "count": 401,
       "pct": 24.8,
       "label": "Vancouver Police"
     },
@@ -339,13 +339,13 @@
     },
     {
       "name": "S10",
-      "count": 743,
+      "count": 739,
       "pct": 12.2,
       "label": "Superior Court (S10)"
     },
     {
       "name": "S3",
-      "count": 732,
+      "count": 736,
       "pct": 12.1,
       "label": "Superior Court (S3)"
     },
@@ -369,7 +369,7 @@
     },
     {
       "name": "D3",
-      "count": 204,
+      "count": 205,
       "pct": 3.4,
       "label": "District Court (D3)"
     },
@@ -407,19 +407,19 @@
     },
     {
       "name": "FC",
-      "count": 1593,
+      "count": 1594,
       "pct": 22.6,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1051,
+      "count": 1050,
       "pct": 14.9,
       "label": "Class B Felony"
     },
     {
       "name": "M",
-      "count": 707,
+      "count": 708,
       "pct": 10,
       "label": "Misdemeanor"
     },
@@ -451,8 +451,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 16,
-      "pct": 3.3
+      "count": 14,
+      "pct": 2.9
     },
     {
       "name": "B",
@@ -471,8 +471,8 @@
     },
     {
       "name": "E",
-      "count": 105,
-      "pct": 22
+      "count": 107,
+      "pct": 22.3
     },
     {
       "name": "F",
@@ -481,8 +481,8 @@
     },
     {
       "name": "G",
-      "count": 98,
-      "pct": 20.5
+      "count": 100,
+      "pct": 20.9
     },
     {
       "name": "H",
@@ -496,8 +496,8 @@
     },
     {
       "name": "M",
-      "count": 10,
-      "pct": 2.1
+      "count": 9,
+      "pct": 1.9
     },
     {
       "name": "SKAMANIA",
@@ -515,17 +515,17 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3728,
+      "count": 3730,
       "pct": 52.8
     },
     {
       "name": "COMBINED",
-      "count": 2032,
+      "count": 2034,
       "pct": 28.8
     },
     {
       "name": "BAIL BOND",
-      "count": 1303,
+      "count": 1300,
       "pct": 18.4
     },
     {
@@ -564,15 +564,15 @@
         "count": 89
       }
     ],
-    "currentMedianDaysHeld": 46.7,
-    "currentLongestDaysHeld": 1088.6
+    "currentMedianDaysHeld": 46.2,
+    "currentLongestDaysHeld": 1088.7
   },
   "bond": {
-    "withBond": 347,
-    "noBond": 150,
+    "withBond": 346,
+    "noBond": 152,
     "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 61488125
+    "totalBond": 61456625
   },
   "chargesPerBooking": 4.4
 }
