@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:55:17",
+  "generatedAt": "2026-12-08T02:55:25",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1635,
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1082,
+      "count": 1081,
       "pct": 17.7,
       "label": "District Court (DARR)"
     },
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3738,
+      "count": 3737,
       "pct": 52.6
     },
     {
@@ -525,7 +525,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1313,
+      "count": 1314,
       "pct": 18.5
     },
     {
@@ -564,15 +564,15 @@
         "count": 90
       }
     ],
-    "currentMedianDaysHeld": 49.6,
+    "currentMedianDaysHeld": 49.7,
     "currentLongestDaysHeld": 1089.1
   },
   "bond": {
-    "withBond": 342,
-    "noBond": 131,
-    "medianBond": 25125,
+    "withBond": 343,
+    "noBond": 130,
+    "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 61929875
+    "totalBond": 61932375
   },
   "chargesPerBooking": 4.4
 }
