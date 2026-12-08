@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:55:18",
+  "generatedAt": "2026-12-08T07:14:55",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1637,
@@ -228,7 +228,7 @@
     },
     {
       "name": "FUGITIVE",
-      "count": 107,
+      "count": 108,
       "pct": 1.5
     },
     {
@@ -333,14 +333,14 @@
     },
     {
       "name": "S9",
-      "count": 885,
-      "pct": 14.5,
+      "count": 875,
+      "pct": 14.3,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S10",
-      "count": 744,
-      "pct": 12.2,
+      "count": 754,
+      "pct": 12.3,
       "label": "Superior Court (S10)"
     },
     {
@@ -357,7 +357,7 @@
     },
     {
       "name": "S8",
-      "count": 575,
+      "count": 576,
       "pct": 9.4,
       "label": "Superior Court (S8)"
     },
@@ -431,7 +431,7 @@
     },
     {
       "name": "H",
-      "count": 104,
+      "count": 105,
       "pct": 1.5,
       "label": "H"
     },
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3712,
+      "count": 3713,
       "pct": 52.1
     },
     {
@@ -526,7 +526,7 @@
     {
       "name": "BAIL BOND",
       "count": 1321,
-      "pct": 18.6
+      "pct": 18.5
     },
     {
       "name": "APPEAL BOND",
