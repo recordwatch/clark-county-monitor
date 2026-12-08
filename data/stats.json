@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:55:18",
+  "generatedAt": "2026-12-07T16:55:19",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1628,
@@ -178,7 +178,7 @@
     },
     {
       "name": "THEFT-3",
-      "count": 236,
+      "count": 237,
       "pct": 3.3
     },
     {
@@ -188,7 +188,7 @@
     },
     {
       "name": "ASSAULT-4",
-      "count": 181,
+      "count": 184,
       "pct": 2.6
     },
     {
@@ -218,7 +218,7 @@
     },
     {
       "name": "ASSAULT-2 -DV",
-      "count": 112,
+      "count": 111,
       "pct": 1.6
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "S9",
-      "count": 843,
+      "count": 847,
       "pct": 13.9,
       "label": "Superior Court (S9)"
     },
@@ -375,14 +375,14 @@
     },
     {
       "name": "D1",
-      "count": 184,
-      "pct": 3,
+      "count": 186,
+      "pct": 3.1,
       "label": "District Court (D1)"
     },
     {
       "name": "D5",
       "count": 167,
-      "pct": 2.8,
+      "pct": 2.7,
       "label": "District Court (D5)"
     },
     {
@@ -401,19 +401,19 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3191,
+      "count": 3195,
       "pct": 45.2,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
       "count": 1594,
-      "pct": 22.6,
+      "pct": 22.5,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1050,
+      "count": 1051,
       "pct": 14.9,
       "label": "Class B Felony"
     },
@@ -425,7 +425,7 @@
     },
     {
       "name": "FA",
-      "count": 359,
+      "count": 360,
       "pct": 5.1,
       "label": "Class A Felony"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 33,
-      "pct": 6.9
+      "count": 31,
+      "pct": 6.5
     },
     {
       "name": "C",
@@ -466,8 +466,8 @@
     },
     {
       "name": "D",
-      "count": 35,
-      "pct": 7.3
+      "count": 36,
+      "pct": 7.5
     },
     {
       "name": "E",
@@ -496,8 +496,8 @@
     },
     {
       "name": "M",
-      "count": 9,
-      "pct": 1.9
+      "count": 10,
+      "pct": 2.1
     },
     {
       "name": "SKAMANIA",
@@ -515,17 +515,17 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3730,
+      "count": 3734,
       "pct": 52.8
     },
     {
       "name": "COMBINED",
-      "count": 2034,
+      "count": 2037,
       "pct": 28.8
     },
     {
       "name": "BAIL BOND",
-      "count": 1300,
+      "count": 1299,
       "pct": 18.4
     },
     {
@@ -564,15 +564,15 @@
         "count": 89
       }
     ],
-    "currentMedianDaysHeld": 46.2,
+    "currentMedianDaysHeld": 46.1,
     "currentLongestDaysHeld": 1088.7
   },
   "bond": {
-    "withBond": 346,
-    "noBond": 152,
+    "withBond": 344,
+    "noBond": 154,
     "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 61456625
+    "totalBond": 61459625
   },
   "chargesPerBooking": 4.4
 }
