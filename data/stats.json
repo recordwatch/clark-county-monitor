@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:55:21",
+  "generatedAt": "2026-12-08T05:55:19",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1637,
@@ -271,14 +271,14 @@
     },
     {
       "name": "VPD",
-      "count": 405,
-      "pct": 24.9,
+      "count": 404,
+      "pct": 24.8,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
-      "count": 194,
-      "pct": 11.9,
+      "count": 195,
+      "pct": 12,
       "label": "CLS"
     },
     {
@@ -564,7 +564,7 @@
         "count": 90
       }
     ],
-    "currentMedianDaysHeld": 49.5,
+    "currentMedianDaysHeld": 49.4,
     "currentLongestDaysHeld": 1089.2
   },
   "bond": {
