@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T12:55:19",
+  "generatedAt": "2026-12-09T13:55:18",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1670,
-    "bookingsObserved": 1201,
+    "bookingsTracked": 1671,
+    "bookingsObserved": 1202,
     "releasesObserved": 1195,
-    "inCustody": 475,
+    "inCustody": 476,
     "uniquePeople": 1587
   },
   "bookingsByDay": [
@@ -198,7 +198,7 @@
     },
     {
       "name": "UNLAWFUL CAMPING",
-      "count": 142,
+      "count": 144,
       "pct": 2
     },
     {
@@ -271,7 +271,7 @@
     },
     {
       "name": "VPD",
-      "count": 416,
+      "count": 417,
       "pct": 25.1,
       "label": "Vancouver Police"
     },
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1113,
+      "count": 1116,
       "pct": 17.9,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 848,
-      "pct": 13.6,
+      "count": 853,
+      "pct": 13.7,
       "label": "Superior Court (S9)"
     },
     {
@@ -357,8 +357,8 @@
     },
     {
       "name": "S12",
-      "count": 601,
-      "pct": 9.7,
+      "count": 596,
+      "pct": 9.6,
       "label": "Superior Court (S12)"
     },
     {
@@ -407,19 +407,19 @@
     },
     {
       "name": "FC",
-      "count": 1619,
+      "count": 1620,
       "pct": 22.4,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1068,
+      "count": 1067,
       "pct": 14.8,
       "label": "Class B Felony"
     },
     {
       "name": "M",
-      "count": 736,
+      "count": 739,
       "pct": 10.2,
       "label": "Misdemeanor"
     },
@@ -452,32 +452,32 @@
     {
       "name": "A",
       "count": 13,
-      "pct": 2.9
+      "pct": 2.8
     },
     {
       "name": "B",
-      "count": 31,
-      "pct": 6.8
+      "count": 25,
+      "pct": 5.5
     },
     {
       "name": "C",
-      "count": 43,
-      "pct": 9.4
+      "count": 45,
+      "pct": 9.8
     },
     {
       "name": "D",
-      "count": 34,
-      "pct": 7.5
+      "count": 35,
+      "pct": 7.7
     },
     {
       "name": "E",
-      "count": 99,
-      "pct": 21.7
+      "count": 102,
+      "pct": 22.3
     },
     {
       "name": "F",
-      "count": 100,
-      "pct": 21.9
+      "count": 101,
+      "pct": 22.1
     },
     {
       "name": "G",
@@ -520,12 +520,12 @@
     },
     {
       "name": "COMBINED",
-      "count": 2096,
+      "count": 2097,
       "pct": 29
     },
     {
       "name": "BAIL BOND",
-      "count": 1361,
+      "count": 1363,
       "pct": 18.8
     },
     {
@@ -565,14 +565,14 @@
       }
     ],
     "currentMedianDaysHeld": 49.2,
-    "currentLongestDaysHeld": 1090.5
+    "currentLongestDaysHeld": 1090.6
   },
   "bond": {
-    "withBond": 349,
+    "withBond": 350,
     "noBond": 126,
     "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 62394975
+    "totalBond": 62395975
   },
   "chargesPerBooking": 4.3
 }
