@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T22:55:20",
+  "generatedAt": "2026-12-08T23:55:20",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1657,
-    "bookingsObserved": 1188,
+    "bookingsTracked": 1658,
+    "bookingsObserved": 1189,
     "releasesObserved": 1189,
-    "inCustody": 468,
-    "uniquePeople": 1577
+    "inCustody": 469,
+    "uniquePeople": 1578
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 22,
+      "booked": 23,
       "released": 32
     }
   ],
@@ -243,7 +243,7 @@
     },
     {
       "name": "MALICIOUS MISCHIEF-3 - DV",
-      "count": 96,
+      "count": 97,
       "pct": 1.3
     },
     {
@@ -265,20 +265,20 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 831,
+      "count": 832,
       "pct": 50.5,
       "label": "SO6"
     },
     {
       "name": "VPD",
       "count": 409,
-      "pct": 24.9,
+      "pct": 24.8,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
       "count": 195,
-      "pct": 11.9,
+      "pct": 11.8,
       "label": "CLS"
     },
     {
@@ -339,13 +339,13 @@
     },
     {
       "name": "S10",
-      "count": 779,
-      "pct": 12.6,
+      "count": 770,
+      "pct": 12.5,
       "label": "Superior Court (S10)"
     },
     {
       "name": "S3",
-      "count": 732,
+      "count": 733,
       "pct": 11.9,
       "label": "Superior Court (S3)"
     },
@@ -357,8 +357,8 @@
     },
     {
       "name": "S12",
-      "count": 591,
-      "pct": 9.6,
+      "count": 599,
+      "pct": 9.7,
       "label": "Superior Court (S12)"
     },
     {
@@ -387,7 +387,7 @@
     },
     {
       "name": "D2",
-      "count": 141,
+      "count": 142,
       "pct": 2.3,
       "label": "District Court (D2)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3253,
+      "count": 3254,
       "pct": 45.3,
       "label": "Gross Misdemeanor"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 717,
+      "count": 718,
       "pct": 10,
       "label": "Misdemeanor"
     },
@@ -525,7 +525,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1336,
+      "count": 1338,
       "pct": 18.6
     },
     {
@@ -564,15 +564,15 @@
         "count": 91
       }
     ],
-    "currentMedianDaysHeld": 50.5,
+    "currentMedianDaysHeld": 50.1,
     "currentLongestDaysHeld": 1090
   },
   "bond": {
-    "withBond": 340,
+    "withBond": 341,
     "noBond": 128,
     "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 62372725
+    "totalBond": 62367725
   },
   "chargesPerBooking": 4.3
 }
