@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:55:18",
+  "generatedAt": "2026-12-09T05:11:53",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1663,
@@ -277,8 +277,8 @@
     },
     {
       "name": "CLS",
-      "count": 195,
-      "pct": 11.8,
+      "count": 196,
+      "pct": 11.9,
       "label": "CLS"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1099,
-      "pct": 17.7,
+      "count": 1100,
+      "pct": 17.8,
       "label": "District Court (DARR)"
     },
     {
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3763,
+      "count": 3764,
       "pct": 52.2
     },
     {
