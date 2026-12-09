@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:55:18",
+  "generatedAt": "2026-12-09T06:55:20",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1663,
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 391,
+      "count": 393,
       "pct": 5.4
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "DARR",
       "count": 1100,
-      "pct": 17.8,
+      "pct": 17.7,
       "label": "District Court (DARR)"
     },
     {
@@ -363,7 +363,7 @@
     },
     {
       "name": "D3",
-      "count": 229,
+      "count": 231,
       "pct": 3.7,
       "label": "District Court (D3)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3263,
+      "count": 3265,
       "pct": 45.3,
       "label": "Gross Misdemeanor"
     },
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3764,
+      "count": 3766,
       "pct": 52.2
     },
     {
@@ -565,7 +565,7 @@
       }
     ],
     "currentMedianDaysHeld": 49.5,
-    "currentLongestDaysHeld": 1090.2
+    "currentLongestDaysHeld": 1090.3
   },
   "bond": {
     "withBond": 346,
