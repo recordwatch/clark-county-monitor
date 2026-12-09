@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T09:55:17",
+  "generatedAt": "2026-12-09T10:55:18",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1667,
-    "bookingsObserved": 1198,
-    "releasesObserved": 1192,
-    "inCustody": 475,
-    "uniquePeople": 1584
+    "bookingsTracked": 1669,
+    "bookingsObserved": 1200,
+    "releasesObserved": 1195,
+    "inCustody": 474,
+    "uniquePeople": 1586
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 9,
-      "released": 3
+      "booked": 11,
+      "released": 6
     }
   ],
   "topCharges": [
@@ -207,19 +207,19 @@
       "pct": 1.9
     },
     {
+      "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
+      "count": 137,
+      "pct": 1.9
+    },
+    {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
       "count": 136,
       "pct": 1.9
     },
     {
-      "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
-      "count": 136,
-      "pct": 1.9
-    },
-    {
       "name": "RESISTING ARREST",
-      "count": 112,
-      "pct": 1.5
+      "count": 113,
+      "pct": 1.6
     },
     {
       "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
@@ -265,13 +265,13 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 834,
+      "count": 835,
       "pct": 50.4,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 414,
+      "count": 415,
       "pct": 25,
       "label": "Vancouver Police"
     },
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1109,
-      "pct": 17.8,
+      "count": 1111,
+      "pct": 17.9,
       "label": "District Court (DARR)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3272,
+      "count": 3273,
       "pct": 45.3,
       "label": "Gross Misdemeanor"
     },
@@ -413,13 +413,13 @@
     },
     {
       "name": "FB",
-      "count": 1067,
+      "count": 1068,
       "pct": 14.8,
       "label": "Class B Felony"
     },
     {
       "name": "M",
-      "count": 735,
+      "count": 736,
       "pct": 10.2,
       "label": "Misdemeanor"
     },
@@ -456,13 +456,13 @@
     },
     {
       "name": "B",
-      "count": 28,
-      "pct": 6.1
+      "count": 30,
+      "pct": 6.6
     },
     {
       "name": "C",
       "count": 43,
-      "pct": 9.4
+      "pct": 9.5
     },
     {
       "name": "D",
@@ -471,23 +471,23 @@
     },
     {
       "name": "E",
-      "count": 100,
-      "pct": 21.9
+      "count": 99,
+      "pct": 21.8
     },
     {
       "name": "F",
-      "count": 101,
-      "pct": 22.1
+      "count": 100,
+      "pct": 22
     },
     {
       "name": "G",
-      "count": 101,
-      "pct": 22.1
+      "count": 100,
+      "pct": 22
     },
     {
       "name": "H",
       "count": 18,
-      "pct": 3.9
+      "pct": 4
     },
     {
       "name": "JDH",
@@ -508,14 +508,14 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1176,
+      "count": 1179,
       "pct": 100
     }
   ],
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3772,
+      "count": 3775,
       "pct": 52.2
     },
     {
@@ -535,9 +535,9 @@
     }
   ],
   "stay": {
-    "releasedCount": 1190,
+    "releasedCount": 1193,
     "medianDays": 2.6,
-    "meanDays": 28.4,
+    "meanDays": 28.5,
     "buckets": [
       {
         "label": "< 1 day",
@@ -553,11 +553,11 @@
       },
       {
         "label": "1–4 weeks",
-        "count": 138
+        "count": 140
       },
       {
         "label": "1–3 months",
-        "count": 121
+        "count": 122
       },
       {
         "label": "3+ months",
@@ -565,14 +565,14 @@
       }
     ],
     "currentMedianDaysHeld": 49.6,
-    "currentLongestDaysHeld": 1090.4
+    "currentLongestDaysHeld": 1090.5
   },
   "bond": {
-    "withBond": 349,
+    "withBond": 348,
     "noBond": 126,
     "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 62463725
+    "totalBond": 62393475
   },
   "chargesPerBooking": 4.3
 }
