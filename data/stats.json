@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T00:55:18",
+  "generatedAt": "2026-12-09T01:55:18",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1659,
-    "bookingsObserved": 1190,
+    "bookingsTracked": 1660,
+    "bookingsObserved": 1191,
     "releasesObserved": 1190,
-    "inCustody": 469,
-    "uniquePeople": 1579
+    "inCustody": 470,
+    "uniquePeople": 1580
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 1,
+      "booked": 2,
       "released": 1
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 392,
+      "count": 391,
       "pct": 5.4
     },
     {
@@ -207,13 +207,13 @@
       "pct": 1.9
     },
     {
-      "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
+      "name": "OBSTRUCT LAW ENFORCEMENT OFC",
       "count": 135,
       "pct": 1.9
     },
     {
-      "name": "OBSTRUCT LAW ENFORCEMENT OFC",
-      "count": 134,
+      "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
+      "count": 135,
       "pct": 1.9
     },
     {
@@ -233,7 +233,7 @@
     },
     {
       "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
-      "count": 106,
+      "count": 108,
       "pct": 1.5
     },
     {
@@ -253,7 +253,7 @@
     },
     {
       "name": "IGNITION INTERLOCK VIOL-NOTATION ON DR REC-VERIFY INTERLOCK",
-      "count": 86,
+      "count": 88,
       "pct": 1.2
     },
     {
@@ -271,7 +271,7 @@
     },
     {
       "name": "VPD",
-      "count": 410,
+      "count": 411,
       "pct": 24.9,
       "label": "Vancouver Police"
     },
@@ -327,20 +327,20 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1082,
-      "pct": 17.5,
+      "count": 1086,
+      "pct": 17.6,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 848,
-      "pct": 13.7,
+      "count": 850,
+      "pct": 13.8,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S10",
-      "count": 770,
-      "pct": 12.5,
+      "count": 763,
+      "pct": 12.3,
       "label": "Superior Court (S10)"
     },
     {
@@ -351,7 +351,7 @@
     },
     {
       "name": "S8",
-      "count": 623,
+      "count": 627,
       "pct": 10.1,
       "label": "Superior Court (S8)"
     },
@@ -401,13 +401,13 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3255,
+      "count": 3257,
       "pct": 45.3,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1615,
+      "count": 1616,
       "pct": 22.5,
       "label": "Class C Felony"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 718,
+      "count": 720,
       "pct": 10,
       "label": "Misdemeanor"
     },
@@ -467,17 +467,17 @@
     {
       "name": "D",
       "count": 34,
-      "pct": 7.6
+      "pct": 7.5
     },
     {
       "name": "E",
-      "count": 98,
-      "pct": 21.8
+      "count": 99,
+      "pct": 22
     },
     {
       "name": "F",
       "count": 98,
-      "pct": 21.8
+      "pct": 21.7
     },
     {
       "name": "G",
@@ -515,17 +515,17 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3762,
+      "count": 3763,
       "pct": 52.3
     },
     {
       "name": "COMBINED",
-      "count": 2086,
+      "count": 2087,
       "pct": 29
     },
     {
       "name": "BAIL BOND",
-      "count": 1338,
+      "count": 1341,
       "pct": 18.6
     },
     {
@@ -565,14 +565,14 @@
       }
     ],
     "currentMedianDaysHeld": 50.1,
-    "currentLongestDaysHeld": 1090
+    "currentLongestDaysHeld": 1090.1
   },
   "bond": {
-    "withBond": 340,
+    "withBond": 341,
     "noBond": 129,
     "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 62321225
+    "totalBond": 62325225
   },
   "chargesPerBooking": 4.3
 }
