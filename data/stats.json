@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T02:55:19",
+  "generatedAt": "2026-12-10T03:55:20",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1689,
     "bookingsObserved": 1220,
-    "releasesObserved": 1215,
-    "inCustody": 474,
+    "releasesObserved": 1216,
+    "inCustody": 473,
     "uniquePeople": 1601
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-10",
       "booked": 2,
-      "released": 0
+      "released": 1
     }
   ],
   "topCharges": [
@@ -178,7 +178,7 @@
     },
     {
       "name": "THEFT-3",
-      "count": 249,
+      "count": 250,
       "pct": 3.4
     },
     {
@@ -193,7 +193,7 @@
     },
     {
       "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
-      "count": 174,
+      "count": 175,
       "pct": 2.4
     },
     {
@@ -207,13 +207,13 @@
       "pct": 1.9
     },
     {
-      "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
+      "name": "OBSTRUCT LAW ENFORCEMENT OFC",
       "count": 137,
       "pct": 1.9
     },
     {
-      "name": "OBSTRUCT LAW ENFORCEMENT OFC",
-      "count": 136,
+      "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
+      "count": 137,
       "pct": 1.9
     },
     {
@@ -327,19 +327,19 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1121,
+      "count": 1124,
       "pct": 17.9,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 884,
+      "count": 886,
       "pct": 14.1,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S10",
-      "count": 774,
+      "count": 777,
       "pct": 12.4,
       "label": "Superior Court (S10)"
     },
@@ -401,13 +401,13 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3303,
+      "count": 3306,
       "pct": 45.4,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1624,
+      "count": 1625,
       "pct": 22.3,
       "label": "Class C Felony"
     },
@@ -420,7 +420,7 @@
     {
       "name": "M",
       "count": 746,
-      "pct": 10.3,
+      "pct": 10.2,
       "label": "Misdemeanor"
     },
     {
@@ -508,14 +508,14 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1199,
+      "count": 1200,
       "pct": 100
     }
   ],
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3818,
+      "count": 3820,
       "pct": 52.4
     },
     {
@@ -525,7 +525,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1368,
+      "count": 1370,
       "pct": 18.8
     },
     {
@@ -535,13 +535,13 @@
     }
   ],
   "stay": {
-    "releasedCount": 1212,
+    "releasedCount": 1213,
     "medianDays": 2.6,
     "meanDays": 28.4,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 235
+        "count": 236
       },
       {
         "label": "1–3 days",
@@ -565,14 +565,14 @@
       }
     ],
     "currentMedianDaysHeld": 49.2,
-    "currentLongestDaysHeld": 1091.1
+    "currentLongestDaysHeld": 1091.2
   },
   "bond": {
     "withBond": 344,
-    "noBond": 130,
+    "noBond": 129,
     "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 62357625
+    "totalBond": 62357725
   },
   "chargesPerBooking": 4.3
 }
