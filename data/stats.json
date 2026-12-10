@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T10:55:18",
+  "generatedAt": "2026-12-10T11:55:19",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1693,
-    "bookingsObserved": 1224,
+    "bookingsTracked": 1694,
+    "bookingsObserved": 1225,
     "releasesObserved": 1224,
-    "inCustody": 469,
-    "uniquePeople": 1604
+    "inCustody": 470,
+    "uniquePeople": 1605
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-10",
-      "booked": 5,
+      "booked": 7,
       "released": 9
     }
   ],
@@ -218,7 +218,7 @@
     },
     {
       "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
-      "count": 115,
+      "count": 116,
       "pct": 1.6
     },
     {
@@ -272,7 +272,7 @@
     {
       "name": "VPD",
       "count": 423,
-      "pct": 25.2,
+      "pct": 25.1,
       "label": "Vancouver Police"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1131,
+      "count": 1130,
       "pct": 18,
       "label": "District Court (DARR)"
     },
@@ -339,8 +339,8 @@
     },
     {
       "name": "S10",
-      "count": 800,
-      "pct": 12.7,
+      "count": 802,
+      "pct": 12.8,
       "label": "Superior Court (S10)"
     },
     {
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 752,
+      "count": 753,
       "pct": 10.3,
       "label": "Misdemeanor"
     },
@@ -456,13 +456,13 @@
     },
     {
       "name": "B",
-      "count": 28,
-      "pct": 6.2
+      "count": 27,
+      "pct": 6
     },
     {
       "name": "C",
       "count": 39,
-      "pct": 8.7
+      "pct": 8.6
     },
     {
       "name": "D",
@@ -471,8 +471,8 @@
     },
     {
       "name": "E",
-      "count": 99,
-      "pct": 22
+      "count": 101,
+      "pct": 22.4
     },
     {
       "name": "F",
@@ -525,8 +525,8 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1376,
-      "pct": 18.8
+      "count": 1377,
+      "pct": 18.9
     },
     {
       "name": "APPEAL BOND",
@@ -564,15 +564,15 @@
         "count": 94
       }
     ],
-    "currentMedianDaysHeld": 50,
+    "currentMedianDaysHeld": 49.5,
     "currentLongestDaysHeld": 1091.5
   },
   "bond": {
-    "withBond": 343,
+    "withBond": 344,
     "noBond": 126,
     "medianBond": 25000,
     "maxBond": 10005000,
-    "totalBond": 61855825
+    "totalBond": 61856825
   },
   "chargesPerBooking": 4.3
 }
