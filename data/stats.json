@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T13:55:25",
+  "generatedAt": "2026-12-10T14:55:20",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1698,
     "bookingsObserved": 1229,
-    "releasesObserved": 1224,
-    "inCustody": 474,
+    "releasesObserved": 1225,
+    "inCustody": 473,
     "uniquePeople": 1607
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-10",
       "booked": 11,
-      "released": 9
+      "released": 10
     }
   ],
   "topCharges": [
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1134,
+      "count": 1135,
       "pct": 18,
       "label": "District Court (DARR)"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 31,
-      "pct": 6.8
+      "count": 28,
+      "pct": 6.2
     },
     {
       "name": "C",
@@ -486,8 +486,8 @@
     },
     {
       "name": "H",
-      "count": 18,
-      "pct": 4
+      "count": 20,
+      "pct": 4.4
     },
     {
       "name": "JDH",
@@ -508,7 +508,7 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1208,
+      "count": 1209,
       "pct": 100
     }
   ],
@@ -535,13 +535,13 @@
     }
   ],
   "stay": {
-    "releasedCount": 1221,
+    "releasedCount": 1222,
     "medianDays": 2.6,
-    "meanDays": 28.4,
+    "meanDays": 28.3,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 236
+        "count": 237
       },
       {
         "label": "1–3 days",
@@ -564,12 +564,12 @@
         "count": 94
       }
     ],
-    "currentMedianDaysHeld": 48.9,
+    "currentMedianDaysHeld": 49,
     "currentLongestDaysHeld": 1091.6
   },
   "bond": {
     "withBond": 346,
-    "noBond": 128,
+    "noBond": 127,
     "medianBond": 25000,
     "maxBond": 10005000,
     "totalBond": 61858825
