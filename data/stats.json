@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:55:19",
+  "generatedAt": "2026-12-10T11:58:56",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1694,
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1130,
-      "pct": 18,
+      "count": 1126,
+      "pct": 17.9,
       "label": "District Court (DARR)"
     },
     {
@@ -414,7 +414,7 @@
     {
       "name": "FB",
       "count": 1076,
-      "pct": 14.8,
+      "pct": 14.7,
       "label": "Class B Felony"
     },
     {
@@ -437,7 +437,7 @@
     },
     {
       "name": "O",
-      "count": 49,
+      "count": 50,
       "pct": 0.7,
       "label": "O"
     },
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3824,
+      "count": 3825,
       "pct": 52.4
     },
     {
@@ -564,7 +564,7 @@
         "count": 94
       }
     ],
-    "currentMedianDaysHeld": 49.5,
+    "currentMedianDaysHeld": 49.3,
     "currentLongestDaysHeld": 1091.5
   },
   "bond": {
