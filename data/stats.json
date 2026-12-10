@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T16:55:21",
+  "generatedAt": "2026-12-09T17:55:18",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1676,
@@ -339,7 +339,7 @@
     },
     {
       "name": "S10",
-      "count": 772,
+      "count": 773,
       "pct": 12.4,
       "label": "Superior Court (S10)"
     },
@@ -387,7 +387,7 @@
     },
     {
       "name": "D2",
-      "count": 142,
+      "count": 143,
       "pct": 2.3,
       "label": "District Court (D2)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3285,
+      "count": 3286,
       "pct": 45.3,
       "label": "Gross Misdemeanor"
     },
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3788,
+      "count": 3789,
       "pct": 52.2
     },
     {
@@ -564,7 +564,7 @@
         "count": 92
       }
     ],
-    "currentMedianDaysHeld": 49,
+    "currentMedianDaysHeld": 48.8,
     "currentLongestDaysHeld": 1090.7
   },
   "bond": {
