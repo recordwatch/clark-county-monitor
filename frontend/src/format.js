@@ -27,6 +27,17 @@ function toDate(ts) {
   return new Date(ts.length === 10 ? `${ts}T00:00:00` : ts)
 }
 
+// "2026-12-09" or a full timestamp -> "Wednesday, December 9", as Mason's
+// roster heads each day; the year is added when it isn't this year.
+export function dayHeading(ts) {
+  if (!ts) return 'Date unknown'
+  const d = toDate(ts.slice(0, 10))
+  if (isNaN(d)) return ts
+  const opts = { weekday: 'long', month: 'long', day: 'numeric' }
+  if (d.getFullYear() !== new Date().getFullYear()) opts.year = 'numeric'
+  return d.toLocaleDateString('en-US', opts)
+}
+
 export function formatMoney(n) {
   if (n == null) return null
   return '$' + Number(n).toLocaleString('en-US')
