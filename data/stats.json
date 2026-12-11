@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:55:20",
+  "generatedAt": "2026-12-11T02:04:06",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1707,
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1122,
-      "pct": 17.8,
+      "count": 1118,
+      "pct": 17.7,
       "label": "District Court (DARR)"
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "name": "S10",
-      "count": 766,
+      "count": 768,
       "pct": 12.2,
       "label": "Superior Court (S10)"
     },
@@ -381,13 +381,13 @@
     },
     {
       "name": "D5",
-      "count": 178,
+      "count": 179,
       "pct": 2.8,
       "label": "District Court (D5)"
     },
     {
       "name": "D2",
-      "count": 155,
+      "count": 158,
       "pct": 2.5,
       "label": "District Court (D2)"
     },
@@ -515,17 +515,17 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3859,
-      "pct": 52.6
+      "count": 3857,
+      "pct": 52.5
     },
     {
       "name": "COMBINED",
-      "count": 2103,
-      "pct": 28.6
+      "count": 2104,
+      "pct": 28.7
     },
     {
       "name": "BAIL BOND",
-      "count": 1380,
+      "count": 1381,
       "pct": 18.8
     },
     {
