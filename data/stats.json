@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T04:55:20",
+  "generatedAt": "2026-12-11T05:55:18",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1710,
@@ -199,7 +199,7 @@
     {
       "name": "UNLAWFUL CAMPING",
       "count": 151,
-      "pct": 2.1
+      "pct": 2
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
@@ -413,7 +413,7 @@
     },
     {
       "name": "FB",
-      "count": 1086,
+      "count": 1087,
       "pct": 14.8,
       "label": "Class B Felony"
     },
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3862,
+      "count": 3863,
       "pct": 52.6
     },
     {
@@ -564,7 +564,7 @@
         "count": 95
       }
     ],
-    "currentMedianDaysHeld": 51.6,
+    "currentMedianDaysHeld": 51.5,
     "currentLongestDaysHeld": 1092.2
   },
   "bond": {
