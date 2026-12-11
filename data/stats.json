@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T15:55:22",
+  "generatedAt": "2026-12-10T16:55:24",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1698,
-    "bookingsObserved": 1229,
+    "bookingsTracked": 1699,
+    "bookingsObserved": 1230,
     "releasesObserved": 1225,
-    "inCustody": 473,
-    "uniquePeople": 1607
+    "inCustody": 474,
+    "uniquePeople": 1608
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-10",
-      "booked": 11,
+      "booked": 12,
       "released": 10
     }
   ],
@@ -258,7 +258,7 @@
     },
     {
       "name": "BURGLARY-2",
-      "count": 85,
+      "count": 86,
       "pct": 1.2
     }
   ],
@@ -277,8 +277,8 @@
     },
     {
       "name": "CLS",
-      "count": 204,
-      "pct": 12.1,
+      "count": 205,
+      "pct": 12.2,
       "label": "CLS"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1135,
+      "count": 1134,
       "pct": 18,
       "label": "District Court (DARR)"
     },
@@ -387,7 +387,7 @@
     },
     {
       "name": "D2",
-      "count": 152,
+      "count": 153,
       "pct": 2.4,
       "label": "District Court (D2)"
     },
@@ -413,7 +413,7 @@
     },
     {
       "name": "FB",
-      "count": 1076,
+      "count": 1077,
       "pct": 14.7,
       "label": "Class B Felony"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 25,
-      "pct": 5.5
+      "count": 26,
+      "pct": 5.7
     },
     {
       "name": "C",
@@ -476,13 +476,13 @@
     },
     {
       "name": "F",
-      "count": 99,
-      "pct": 21.8
+      "count": 100,
+      "pct": 22
     },
     {
       "name": "G",
-      "count": 103,
-      "pct": 22.7
+      "count": 102,
+      "pct": 22.4
     },
     {
       "name": "H",
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3832,
+      "count": 3833,
       "pct": 52.4
     },
     {
@@ -569,7 +569,7 @@
   },
   "bond": {
     "withBond": 346,
-    "noBond": 127,
+    "noBond": 128,
     "medianBond": 25000,
     "maxBond": 10005000,
     "totalBond": 61858825
