@@ -9,13 +9,14 @@ const SUFFIXES = { JR: 'Jr', SR: 'Sr', II: 'II', III: 'III', IV: 'IV' }
 
 export function displayName(name) {
   if (!name) return name
-  // Leave alone anything that already has lowercase letters: someone typed it on purpose.
-  if (name !== name.toUpperCase()) return name
-  return name
+  // Word by word: a word in capitals gets title case; a word that already has
+  // lowercase letters was typed that way on purpose ("Jr", "Farias-Rodriguez")
+  // and is left as it is.
+  return name.replace(/[^\s,]+/g, word => word !== word.toUpperCase() ? word : word
     .toLowerCase()
-    // Every run of letters starts with a capital: covers spaces, hyphens
+    // Every run of letters starts with a capital: covers hyphens
     // (Foley-Solis) and apostrophes (O'Neil), accented letters included.
-    .replace(/\p{L}+/gu, word => SUFFIXES[word.toUpperCase()] ?? word[0].toUpperCase() + word.slice(1))
+    .replace(/\p{L}+/gu, w => SUFFIXES[w.toUpperCase()] ?? w[0].toUpperCase() + w.slice(1))
     // Mc names: McDonald, McClain. (Mac is left alone: Mack, Macy.)
-    .replace(/\bMc(\p{Ll})/gu, (_, c) => 'Mc' + c.toUpperCase())
+    .replace(/\bMc(\p{Ll})/gu, (_, c) => 'Mc' + c.toUpperCase()))
 }
