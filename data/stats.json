@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T05:55:24",
+  "generatedAt": "2026-12-12T06:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1727,
-    "bookingsObserved": 1258,
+    "bookingsTracked": 1728,
+    "bookingsObserved": 1259,
     "releasesObserved": 1286,
-    "inCustody": 441,
-    "uniquePeople": 1632
+    "inCustody": 442,
+    "uniquePeople": 1633
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-12",
-      "booked": 4,
+      "booked": 5,
       "released": 1
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 407,
+      "count": 408,
       "pct": 5.5
     },
     {
@@ -271,8 +271,8 @@
     },
     {
       "name": "VPD",
-      "count": 436,
-      "pct": 25.4,
+      "count": 437,
+      "pct": 25.5,
       "label": "Vancouver Police"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1135,
+      "count": 1137,
       "pct": 17.9,
       "label": "District Court (DARR)"
     },
@@ -401,8 +401,8 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3343,
-      "pct": 45.2,
+      "count": 3345,
+      "pct": 45.3,
       "label": "Gross Misdemeanor"
     },
     {
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 21,
-      "pct": 5
+      "count": 22,
+      "pct": 5.2
     },
     {
       "name": "C",
@@ -467,12 +467,12 @@
     {
       "name": "D",
       "count": 33,
-      "pct": 7.9
+      "pct": 7.8
     },
     {
       "name": "E",
       "count": 97,
-      "pct": 23.1
+      "pct": 23
     },
     {
       "name": "F",
@@ -482,7 +482,7 @@
     {
       "name": "G",
       "count": 97,
-      "pct": 23.1
+      "pct": 23
     },
     {
       "name": "H",
@@ -510,13 +510,13 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3905,
+      "count": 3907,
       "pct": 52.8
     },
     {
       "name": "COMBINED",
       "count": 2105,
-      "pct": 28.5
+      "pct": 28.4
     },
     {
       "name": "BAIL BOND",
@@ -559,12 +559,12 @@
         "count": 101
       }
     ],
-    "currentMedianDaysHeld": 53.6,
-    "currentLongestDaysHeld": 1093.2
+    "currentMedianDaysHeld": 53.4,
+    "currentLongestDaysHeld": 1093.3
   },
   "bond": {
     "withBond": 323,
-    "noBond": 118,
+    "noBond": 119,
     "medianBond": 30000,
     "maxBond": 10005000,
     "totalBond": 61684475
