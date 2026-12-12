@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:55:18",
+  "generatedAt": "2026-12-12T00:55:24",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1723,
@@ -9,11 +9,6 @@
     "uniquePeople": 1628
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-12",
-      "booked": 26,
-      "released": 29
-    },
     {
       "date": "2026-11-13",
       "booked": 22,
@@ -158,6 +153,11 @@
       "date": "2026-12-11",
       "booked": 16,
       "released": 34
+    },
+    {
+      "date": "2026-12-12",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 855,
+      "count": 856,
       "pct": 50,
       "label": "SO6"
     },
@@ -277,7 +277,7 @@
     },
     {
       "name": "CLS",
-      "count": 206,
+      "count": 205,
       "pct": 12,
       "label": "CLS"
     },
@@ -333,20 +333,20 @@
     },
     {
       "name": "S9",
-      "count": 900,
+      "count": 902,
       "pct": 14.2,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S10",
-      "count": 765,
-      "pct": 12.1,
+      "count": 761,
+      "pct": 12,
       "label": "Superior Court (S10)"
     },
     {
       "name": "S3",
-      "count": 747,
-      "pct": 11.8,
+      "count": 751,
+      "pct": 11.9,
       "label": "Superior Court (S3)"
     },
     {
@@ -559,7 +559,7 @@
         "count": 101
       }
     ],
-    "currentMedianDaysHeld": 54,
+    "currentMedianDaysHeld": 53.8,
     "currentLongestDaysHeld": 1093
   },
   "bond": {
