@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T11:14:01",
+  "generatedAt": "2026-12-12T11:55:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1731,
-    "bookingsObserved": 1262,
+    "bookingsTracked": 1732,
+    "bookingsObserved": 1263,
     "releasesObserved": 1286,
-    "inCustody": 445,
-    "uniquePeople": 1636
+    "inCustody": 446,
+    "uniquePeople": 1637
   },
   "bookingsByDay": [
     {
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 24,
-      "pct": 5.7
+      "count": 25,
+      "pct": 5.9
     },
     {
       "name": "C",
@@ -472,7 +472,7 @@
     {
       "name": "E",
       "count": 97,
-      "pct": 22.9
+      "pct": 22.8
     },
     {
       "name": "F",
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 325,
-    "noBond": 120,
+    "noBond": 121,
     "medianBond": 30000,
     "maxBond": 10005000,
     "totalBond": 61690475
