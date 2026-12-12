@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T14:55:20",
+  "generatedAt": "2026-12-12T15:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1733,
-    "bookingsObserved": 1264,
+    "bookingsTracked": 1736,
+    "bookingsObserved": 1267,
     "releasesObserved": 1286,
-    "inCustody": 447,
-    "uniquePeople": 1638
+    "inCustody": 450,
+    "uniquePeople": 1641
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-12",
-      "booked": 10,
+      "booked": 11,
       "released": 1
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 409,
+      "count": 410,
       "pct": 5.5
     },
     {
@@ -277,7 +277,7 @@
     },
     {
       "name": "CLS",
-      "count": 206,
+      "count": 207,
       "pct": 12,
       "label": "CLS"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1141,
+      "count": 1142,
       "pct": 18,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3349,
+      "count": 3350,
       "pct": 45.3,
       "label": "Gross Misdemeanor"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 770,
+      "count": 771,
       "pct": 10.4,
       "label": "Misdemeanor"
     },
@@ -452,42 +452,42 @@
     {
       "name": "A",
       "count": 16,
-      "pct": 3.8
+      "pct": 3.7
     },
     {
       "name": "B",
-      "count": 24,
-      "pct": 5.6
+      "count": 26,
+      "pct": 6.1
     },
     {
       "name": "C",
       "count": 39,
-      "pct": 9.2
+      "pct": 9.1
     },
     {
       "name": "D",
-      "count": 33,
-      "pct": 7.7
+      "count": 34,
+      "pct": 7.9
     },
     {
       "name": "E",
-      "count": 98,
-      "pct": 23
+      "count": 99,
+      "pct": 23.1
     },
     {
       "name": "F",
       "count": 92,
-      "pct": 21.6
+      "pct": 21.5
     },
     {
       "name": "G",
-      "count": 98,
-      "pct": 23
+      "count": 95,
+      "pct": 22.2
     },
     {
       "name": "H",
-      "count": 16,
-      "pct": 3.8
+      "count": 17,
+      "pct": 4
     },
     {
       "name": "JDH",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3910,
+      "count": 3911,
       "pct": 52.8
     },
     {
@@ -559,12 +559,12 @@
         "count": 101
       }
     ],
-    "currentMedianDaysHeld": 52.8,
-    "currentLongestDaysHeld": 1093.6
+    "currentMedianDaysHeld": 52.9,
+    "currentLongestDaysHeld": 1093.7
   },
   "bond": {
     "withBond": 325,
-    "noBond": 122,
+    "noBond": 125,
     "medianBond": 30000,
     "maxBond": 10005000,
     "totalBond": 61690475
