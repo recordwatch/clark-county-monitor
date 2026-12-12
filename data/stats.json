@@ -1,0 +1,573 @@
+{
+  "generatedAt": "2026-12-12T06:55:17",
+  "monitoringSince": "2026-10-10T18:32:10",
+  "totals": {
+    "bookingsTracked": 1728,
+    "bookingsObserved": 1259,
+    "releasesObserved": 1286,
+    "inCustody": 442,
+    "uniquePeople": 1633
+  },
+  "bookingsByDay": [
+    {
+      "date": "2026-11-13",
+      "booked": 22,
+      "released": 32
+    },
+    {
+      "date": "2026-11-14",
+      "booked": 15,
+      "released": 5
+    },
+    {
+      "date": "2026-11-15",
+      "booked": 15,
+      "released": 1
+    },
+    {
+      "date": "2026-11-16",
+      "booked": 21,
+      "released": 32
+    },
+    {
+      "date": "2026-11-17",
+      "booked": 13,
+      "released": 22
+    },
+    {
+      "date": "2026-11-18",
+      "booked": 23,
+      "released": 29
+    },
+    {
+      "date": "2026-11-19",
+      "booked": 25,
+      "released": 23
+    },
+    {
+      "date": "2026-11-20",
+      "booked": 23,
+      "released": 27
+    },
+    {
+      "date": "2026-11-21",
+      "booked": 11,
+      "released": 4
+    },
+    {
+      "date": "2026-11-22",
+      "booked": 11,
+      "released": 3
+    },
+    {
+      "date": "2026-11-23",
+      "booked": 12,
+      "released": 34
+    },
+    {
+      "date": "2026-11-24",
+      "booked": 19,
+      "released": 12
+    },
+    {
+      "date": "2026-11-25",
+      "booked": 22,
+      "released": 26
+    },
+    {
+      "date": "2026-11-26",
+      "booked": 15,
+      "released": 3
+    },
+    {
+      "date": "2026-11-27",
+      "booked": 23,
+      "released": 6
+    },
+    {
+      "date": "2026-11-28",
+      "booked": 15,
+      "released": 1
+    },
+    {
+      "date": "2026-11-29",
+      "booked": 20,
+      "released": 8
+    },
+    {
+      "date": "2026-11-30",
+      "booked": 16,
+      "released": 57
+    },
+    {
+      "date": "2026-12-01",
+      "booked": 21,
+      "released": 27
+    },
+    {
+      "date": "2026-12-02",
+      "booked": 25,
+      "released": 28
+    },
+    {
+      "date": "2026-12-03",
+      "booked": 20,
+      "released": 18
+    },
+    {
+      "date": "2026-12-04",
+      "booked": 28,
+      "released": 29
+    },
+    {
+      "date": "2026-12-05",
+      "booked": 19,
+      "released": 14
+    },
+    {
+      "date": "2026-12-06",
+      "booked": 17,
+      "released": 9
+    },
+    {
+      "date": "2026-12-07",
+      "booked": 26,
+      "released": 33
+    },
+    {
+      "date": "2026-12-08",
+      "booked": 23,
+      "released": 32
+    },
+    {
+      "date": "2026-12-09",
+      "booked": 27,
+      "released": 26
+    },
+    {
+      "date": "2026-12-10",
+      "booked": 19,
+      "released": 36
+    },
+    {
+      "date": "2026-12-11",
+      "booked": 16,
+      "released": 34
+    },
+    {
+      "date": "2026-12-12",
+      "booked": 5,
+      "released": 1
+    }
+  ],
+  "topCharges": [
+    {
+      "name": "PROTECTION ORDER VIOLATION",
+      "count": 649,
+      "pct": 8.8
+    },
+    {
+      "name": "ASSAULT-4 - DV",
+      "count": 408,
+      "pct": 5.5
+    },
+    {
+      "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
+      "count": 321,
+      "pct": 4.3
+    },
+    {
+      "name": "THEFT-3",
+      "count": 253,
+      "pct": 3.4
+    },
+    {
+      "name": "PROTECTION ORDER VIOL PREV CONVICTI",
+      "count": 223,
+      "pct": 3
+    },
+    {
+      "name": "ASSAULT-4",
+      "count": 191,
+      "pct": 2.6
+    },
+    {
+      "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
+      "count": 176,
+      "pct": 2.4
+    },
+    {
+      "name": "UNLAWFUL CAMPING",
+      "count": 151,
+      "pct": 2
+    },
+    {
+      "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
+      "count": 138,
+      "pct": 1.9
+    },
+    {
+      "name": "PROTECTION ORDER VIO RESIDENCE,WORKPLACE, DAYCARE",
+      "count": 138,
+      "pct": 1.9
+    },
+    {
+      "name": "OBSTRUCT LAW ENFORCEMENT OFC",
+      "count": 137,
+      "pct": 1.8
+    },
+    {
+      "name": "ASSAULT-2 -DV",
+      "count": 118,
+      "pct": 1.6
+    },
+    {
+      "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
+      "count": 117,
+      "pct": 1.6
+    },
+    {
+      "name": "RESISTING ARREST",
+      "count": 114,
+      "pct": 1.5
+    },
+    {
+      "name": "FUGITIVE",
+      "count": 112,
+      "pct": 1.5
+    },
+    {
+      "name": "THEFT-2",
+      "count": 100,
+      "pct": 1.3
+    },
+    {
+      "name": "MALICIOUS MISCHIEF-3 - DV",
+      "count": 99,
+      "pct": 1.3
+    },
+    {
+      "name": "ASSAULT-3",
+      "count": 96,
+      "pct": 1.3
+    },
+    {
+      "name": "IGNITION INTERLOCK VIOL-NOTATION ON DR REC-VERIFY INTERLOCK",
+      "count": 90,
+      "pct": 1.2
+    },
+    {
+      "name": "BURGLARY-2",
+      "count": 87,
+      "pct": 1.2
+    }
+  ],
+  "topAgencies": [
+    {
+      "name": "SO6",
+      "count": 856,
+      "pct": 49.9,
+      "label": "SO6"
+    },
+    {
+      "name": "VPD",
+      "count": 437,
+      "pct": 25.5,
+      "label": "Vancouver Police"
+    },
+    {
+      "name": "CLS",
+      "count": 206,
+      "pct": 12,
+      "label": "CLS"
+    },
+    {
+      "name": "WSP",
+      "count": 64,
+      "pct": 3.7,
+      "label": "Washington State Patrol"
+    },
+    {
+      "name": "BGP",
+      "count": 29,
+      "pct": 1.7,
+      "label": "BGP"
+    },
+    {
+      "name": "CMP",
+      "count": 20,
+      "pct": 1.2,
+      "label": "CMP"
+    },
+    {
+      "name": "VCA",
+      "count": 19,
+      "pct": 1.1,
+      "label": "VCA"
+    },
+    {
+      "name": "WGP",
+      "count": 18,
+      "pct": 1,
+      "label": "WGP"
+    },
+    {
+      "name": "TRB",
+      "count": 16,
+      "pct": 0.9,
+      "label": "TRB"
+    },
+    {
+      "name": "RPD",
+      "count": 15,
+      "pct": 0.9,
+      "label": "RPD"
+    }
+  ],
+  "courts": [
+    {
+      "name": "DARR",
+      "count": 1137,
+      "pct": 17.9,
+      "label": "District Court (DARR)"
+    },
+    {
+      "name": "S9",
+      "count": 919,
+      "pct": 14.5,
+      "label": "Superior Court (S9)"
+    },
+    {
+      "name": "S3",
+      "count": 752,
+      "pct": 11.9,
+      "label": "Superior Court (S3)"
+    },
+    {
+      "name": "S10",
+      "count": 745,
+      "pct": 11.7,
+      "label": "Superior Court (S10)"
+    },
+    {
+      "name": "S12",
+      "count": 601,
+      "pct": 9.5,
+      "label": "Superior Court (S12)"
+    },
+    {
+      "name": "S8",
+      "count": 592,
+      "pct": 9.3,
+      "label": "Superior Court (S8)"
+    },
+    {
+      "name": "D4",
+      "count": 233,
+      "pct": 3.7,
+      "label": "District Court (D4)"
+    },
+    {
+      "name": "D3",
+      "count": 231,
+      "pct": 3.6,
+      "label": "District Court (D3)"
+    },
+    {
+      "name": "D1",
+      "count": 195,
+      "pct": 3.1,
+      "label": "District Court (D1)"
+    },
+    {
+      "name": "D5",
+      "count": 179,
+      "pct": 2.8,
+      "label": "District Court (D5)"
+    },
+    {
+      "name": "D2",
+      "count": 163,
+      "pct": 2.6,
+      "label": "District Court (D2)"
+    },
+    {
+      "name": "D6",
+      "count": 113,
+      "pct": 1.8,
+      "label": "District Court (D6)"
+    }
+  ],
+  "chargeClasses": [
+    {
+      "name": "GM",
+      "count": 3345,
+      "pct": 45.3,
+      "label": "Gross Misdemeanor"
+    },
+    {
+      "name": "FC",
+      "count": 1652,
+      "pct": 22.4,
+      "label": "Class C Felony"
+    },
+    {
+      "name": "FB",
+      "count": 1092,
+      "pct": 14.8,
+      "label": "Class B Felony"
+    },
+    {
+      "name": "M",
+      "count": 770,
+      "pct": 10.4,
+      "label": "Misdemeanor"
+    },
+    {
+      "name": "FA",
+      "count": 362,
+      "pct": 4.9,
+      "label": "Class A Felony"
+    },
+    {
+      "name": "H",
+      "count": 109,
+      "pct": 1.5,
+      "label": "H"
+    },
+    {
+      "name": "O",
+      "count": 51,
+      "pct": 0.7,
+      "label": "O"
+    },
+    {
+      "name": "AD",
+      "count": 9,
+      "pct": 0.1,
+      "label": "AD"
+    }
+  ],
+  "housingUnits": [
+    {
+      "name": "A",
+      "count": 16,
+      "pct": 3.8
+    },
+    {
+      "name": "B",
+      "count": 22,
+      "pct": 5.2
+    },
+    {
+      "name": "C",
+      "count": 37,
+      "pct": 8.8
+    },
+    {
+      "name": "D",
+      "count": 33,
+      "pct": 7.8
+    },
+    {
+      "name": "E",
+      "count": 97,
+      "pct": 23
+    },
+    {
+      "name": "F",
+      "count": 93,
+      "pct": 22.1
+    },
+    {
+      "name": "G",
+      "count": 97,
+      "pct": 23
+    },
+    {
+      "name": "H",
+      "count": 16,
+      "pct": 3.8
+    },
+    {
+      "name": "JDH",
+      "count": 2,
+      "pct": 0.5
+    },
+    {
+      "name": "M",
+      "count": 8,
+      "pct": 1.9
+    }
+  ],
+  "releaseStatus": [
+    {
+      "name": "RELEASED",
+      "count": 1269,
+      "pct": 100
+    }
+  ],
+  "bailTypes": [
+    {
+      "name": "NONE",
+      "count": 3907,
+      "pct": 52.8
+    },
+    {
+      "name": "COMBINED",
+      "count": 2105,
+      "pct": 28.4
+    },
+    {
+      "name": "BAIL BOND",
+      "count": 1386,
+      "pct": 18.7
+    },
+    {
+      "name": "APPEAL BOND",
+      "count": 1,
+      "pct": 0
+    }
+  ],
+  "stay": {
+    "releasedCount": 1283,
+    "medianDays": 2.6,
+    "meanDays": 29.8,
+    "buckets": [
+      {
+        "label": "< 1 day",
+        "count": 248
+      },
+      {
+        "label": "1–3 days",
+        "count": 463
+      },
+      {
+        "label": "3–7 days",
+        "count": 184
+      },
+      {
+        "label": "1–4 weeks",
+        "count": 152
+      },
+      {
+        "label": "1–3 months",
+        "count": 135
+      },
+      {
+        "label": "3+ months",
+        "count": 101
+      }
+    ],
+    "currentMedianDaysHeld": 53.4,
+    "currentLongestDaysHeld": 1093.3
+  },
+  "bond": {
+    "withBond": 323,
+    "noBond": 119,
+    "medianBond": 30000,
+    "maxBond": 10005000,
+    "totalBond": 61684475
+  },
+  "chargesPerBooking": 4.3
+}
