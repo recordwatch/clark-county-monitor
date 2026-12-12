@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T16:55:18",
+  "generatedAt": "2026-12-11T17:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1719,
     "bookingsObserved": 1250,
-    "releasesObserved": 1266,
-    "inCustody": 453,
+    "releasesObserved": 1267,
+    "inCustody": 452,
     "uniquePeople": 1624
   },
   "bookingsByDay": [
@@ -157,14 +157,14 @@
     {
       "date": "2026-12-11",
       "booked": 12,
-      "released": 15
+      "released": 16
     }
   ],
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 646,
-      "pct": 8.7
+      "count": 648,
+      "pct": 8.8
     },
     {
       "name": "ASSAULT-4 - DV",
@@ -183,8 +183,8 @@
     },
     {
       "name": "PROTECTION ORDER VIOL PREV CONVICTI",
-      "count": 217,
-      "pct": 2.9
+      "count": 223,
+      "pct": 3
     },
     {
       "name": "ASSAULT-4",
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 851,
+      "count": 852,
       "pct": 49.9,
       "label": "SO6"
     },
@@ -284,7 +284,7 @@
     {
       "name": "WSP",
       "count": 64,
-      "pct": 3.8,
+      "pct": 3.7,
       "label": "Washington State Patrol"
     },
     {
@@ -327,19 +327,19 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1131,
-      "pct": 17.9,
+      "count": 1129,
+      "pct": 17.8,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 892,
+      "count": 895,
       "pct": 14.1,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S10",
-      "count": 780,
+      "count": 777,
       "pct": 12.3,
       "label": "Superior Court (S10)"
     },
@@ -375,8 +375,8 @@
     },
     {
       "name": "D1",
-      "count": 192,
-      "pct": 3,
+      "count": 195,
+      "pct": 3.1,
       "label": "District Court (D1)"
     },
     {
@@ -387,7 +387,7 @@
     },
     {
       "name": "D2",
-      "count": 158,
+      "count": 160,
       "pct": 2.5,
       "label": "District Court (D2)"
     },
@@ -401,25 +401,25 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3330,
-      "pct": 45.3,
+      "count": 3333,
+      "pct": 45.2,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1641,
-      "pct": 22.3,
+      "count": 1648,
+      "pct": 22.4,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1089,
+      "count": 1090,
       "pct": 14.8,
       "label": "Class B Felony"
     },
     {
       "name": "M",
-      "count": 768,
+      "count": 769,
       "pct": 10.4,
       "label": "Misdemeanor"
     },
@@ -503,25 +503,25 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1249,
+      "count": 1250,
       "pct": 100
     }
   ],
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3873,
-      "pct": 52.6
+      "count": 3895,
+      "pct": 52.8
     },
     {
       "name": "COMBINED",
-      "count": 2108,
-      "pct": 28.6
+      "count": 2103,
+      "pct": 28.5
     },
     {
       "name": "BAIL BOND",
-      "count": 1386,
-      "pct": 18.8
+      "count": 1381,
+      "pct": 18.7
     },
     {
       "name": "APPEAL BOND",
@@ -530,13 +530,13 @@
     }
   ],
   "stay": {
-    "releasedCount": 1263,
+    "releasedCount": 1264,
     "medianDays": 2.6,
     "meanDays": 30.1,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 244
+        "count": 245
       },
       {
         "label": "1–3 days",
@@ -559,15 +559,15 @@
         "count": 101
       }
     ],
-    "currentMedianDaysHeld": 51.2,
+    "currentMedianDaysHeld": 51,
     "currentLongestDaysHeld": 1092.7
   },
   "bond": {
-    "withBond": 332,
-    "noBond": 121,
-    "medianBond": 27750,
+    "withBond": 329,
+    "noBond": 123,
+    "medianBond": 30000,
     "maxBond": 10005000,
-    "totalBond": 61747475
+    "totalBond": 61732475
   },
   "chargesPerBooking": 4.3
 }
