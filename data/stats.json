@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T17:55:17",
+  "generatedAt": "2026-12-12T18:55:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1739,
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 322,
+      "count": 323,
       "pct": 4.3
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "CLS",
-      "count": 207,
-      "pct": 12,
+      "count": 208,
+      "pct": 12.1,
       "label": "CLS"
     },
     {
@@ -401,14 +401,14 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3353,
+      "count": 3354,
       "pct": 45.3,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
       "count": 1655,
-      "pct": 22.4,
+      "pct": 22.3,
       "label": "Class C Felony"
     },
     {
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 23,
-      "pct": 5.3
+      "count": 20,
+      "pct": 4.6
     },
     {
       "name": "C",
@@ -476,8 +476,8 @@
     },
     {
       "name": "F",
-      "count": 93,
-      "pct": 21.6
+      "count": 96,
+      "pct": 22.3
     },
     {
       "name": "G",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3911,
+      "count": 3912,
       "pct": 52.8
     },
     {
@@ -559,8 +559,8 @@
         "count": 101
       }
     ],
-    "currentMedianDaysHeld": 52.3,
-    "currentLongestDaysHeld": 1093.7
+    "currentMedianDaysHeld": 52.1,
+    "currentLongestDaysHeld": 1093.8
   },
   "bond": {
     "withBond": 327,
