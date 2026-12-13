@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T15:55:17",
+  "generatedAt": "2026-12-12T16:55:24",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1736,
-    "bookingsObserved": 1267,
-    "releasesObserved": 1286,
+    "bookingsTracked": 1737,
+    "bookingsObserved": 1268,
+    "releasesObserved": 1287,
     "inCustody": 450,
-    "uniquePeople": 1641
+    "uniquePeople": 1642
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-12",
-      "booked": 11,
-      "released": 1
+      "booked": 12,
+      "released": 2
     }
   ],
   "topCharges": [
@@ -253,7 +253,7 @@
     },
     {
       "name": "IGNITION INTERLOCK VIOL-NOTATION ON DR REC-VERIFY INTERLOCK",
-      "count": 90,
+      "count": 91,
       "pct": 1.2
     },
     {
@@ -266,12 +266,12 @@
     {
       "name": "SO6",
       "count": 858,
-      "pct": 49.9,
+      "pct": 49.8,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 438,
+      "count": 439,
       "pct": 25.5,
       "label": "Vancouver Police"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1142,
+      "count": 1143,
       "pct": 18,
       "label": "District Court (DARR)"
     },
@@ -401,13 +401,13 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3350,
+      "count": 3351,
       "pct": 45.3,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1654,
+      "count": 1655,
       "pct": 22.4,
       "label": "Class C Felony"
     },
@@ -456,13 +456,13 @@
     },
     {
       "name": "B",
-      "count": 26,
-      "pct": 6.1
+      "count": 22,
+      "pct": 5.1
     },
     {
       "name": "C",
-      "count": 39,
-      "pct": 9.1
+      "count": 38,
+      "pct": 8.9
     },
     {
       "name": "D",
@@ -471,23 +471,23 @@
     },
     {
       "name": "E",
-      "count": 99,
-      "pct": 23.1
+      "count": 100,
+      "pct": 23.3
     },
     {
       "name": "F",
-      "count": 92,
-      "pct": 21.5
+      "count": 93,
+      "pct": 21.7
     },
     {
       "name": "G",
-      "count": 95,
-      "pct": 22.2
+      "count": 98,
+      "pct": 22.8
     },
     {
       "name": "H",
-      "count": 17,
-      "pct": 4
+      "count": 18,
+      "pct": 4.2
     },
     {
       "name": "JDH",
@@ -503,7 +503,7 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1269,
+      "count": 1270,
       "pct": 100
     }
   ],
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1389,
+      "count": 1390,
       "pct": 18.8
     },
     {
@@ -530,13 +530,13 @@
     }
   ],
   "stay": {
-    "releasedCount": 1283,
+    "releasedCount": 1284,
     "medianDays": 2.6,
-    "meanDays": 29.8,
+    "meanDays": 29.7,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 248
+        "count": 249
       },
       {
         "label": "1–3 days",
@@ -559,7 +559,7 @@
         "count": 101
       }
     ],
-    "currentMedianDaysHeld": 52.9,
+    "currentMedianDaysHeld": 52.3,
     "currentLongestDaysHeld": 1093.7
   },
   "bond": {
@@ -567,7 +567,7 @@
     "noBond": 125,
     "medianBond": 30000,
     "maxBond": 10005000,
-    "totalBond": 61690475
+    "totalBond": 61689975
   },
   "chargesPerBooking": 4.3
 }
