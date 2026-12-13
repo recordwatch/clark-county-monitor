@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T04:55:16",
+  "generatedAt": "2026-12-13T05:55:18",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1748,
@@ -163,18 +163,18 @@
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 651,
-      "pct": 8.7
+      "count": 675,
+      "pct": 9
     },
     {
       "name": "ASSAULT-4 - DV",
       "count": 414,
-      "pct": 5.6
+      "pct": 5.5
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
       "count": 325,
-      "pct": 4.4
+      "pct": 4.3
     },
     {
       "name": "THEFT-3",
@@ -204,12 +204,12 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
       "count": 138,
-      "pct": 1.9
+      "pct": 1.8
     },
     {
       "name": "PROTECTION ORDER VIO RESIDENCE,WORKPLACE, DAYCARE",
       "count": 138,
-      "pct": 1.9
+      "pct": 1.8
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1163,
-      "pct": 18.2,
+      "count": 1187,
+      "pct": 18.5,
       "label": "District Court (DARR)"
     },
     {
@@ -340,13 +340,13 @@
     {
       "name": "S3",
       "count": 752,
-      "pct": 11.8,
+      "pct": 11.7,
       "label": "Superior Court (S3)"
     },
     {
       "name": "S10",
       "count": 745,
-      "pct": 11.7,
+      "pct": 11.6,
       "label": "Superior Court (S10)"
     },
     {
@@ -358,13 +358,13 @@
     {
       "name": "S8",
       "count": 592,
-      "pct": 9.3,
+      "pct": 9.2,
       "label": "Superior Court (S8)"
     },
     {
       "name": "D4",
       "count": 233,
-      "pct": 3.7,
+      "pct": 3.6,
       "label": "District Court (D4)"
     },
     {
@@ -376,7 +376,7 @@
     {
       "name": "D1",
       "count": 195,
-      "pct": 3.1,
+      "pct": 3,
       "label": "District Court (D1)"
     },
     {
@@ -388,7 +388,7 @@
     {
       "name": "D2",
       "count": 163,
-      "pct": 2.6,
+      "pct": 2.5,
       "label": "District Court (D2)"
     },
     {
@@ -401,14 +401,14 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3373,
-      "pct": 45.4,
+      "count": 3397,
+      "pct": 45.6,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
       "count": 1657,
-      "pct": 22.3,
+      "pct": 22.2,
       "label": "Class C Felony"
     },
     {
@@ -510,18 +510,18 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3924,
-      "pct": 52.8
+      "count": 3948,
+      "pct": 52.9
     },
     {
       "name": "COMBINED",
       "count": 2114,
-      "pct": 28.4
+      "pct": 28.3
     },
     {
       "name": "BAIL BOND",
       "count": 1397,
-      "pct": 18.8
+      "pct": 18.7
     },
     {
       "name": "APPEAL BOND",
@@ -559,7 +559,7 @@
         "count": 101
       }
     ],
-    "currentMedianDaysHeld": 51.5,
+    "currentMedianDaysHeld": 51.6,
     "currentLongestDaysHeld": 1094.2
   },
   "bond": {
