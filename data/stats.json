@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T06:55:17",
+  "generatedAt": "2026-12-13T07:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1748,
-    "bookingsObserved": 1279,
+    "bookingsTracked": 1749,
+    "bookingsObserved": 1280,
     "releasesObserved": 1291,
-    "inCustody": 457,
-    "uniquePeople": 1651
+    "inCustody": 458,
+    "uniquePeople": 1652
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-13",
-      "booked": 5,
+      "booked": 6,
       "released": 1
     }
   ],
@@ -217,12 +217,12 @@
       "pct": 1.8
     },
     {
-      "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
-      "count": 118,
+      "name": "ASSAULT-2 -DV",
+      "count": 119,
       "pct": 1.6
     },
     {
-      "name": "ASSAULT-2 -DV",
+      "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
       "count": 118,
       "pct": 1.6
     },
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 859,
+      "count": 860,
       "pct": 49.5,
       "label": "SO6"
     },
@@ -334,7 +334,7 @@
     {
       "name": "S9",
       "count": 919,
-      "pct": 14.4,
+      "pct": 14.3,
       "label": "Superior Court (S9)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3397,
+      "count": 3398,
       "pct": 45.6,
       "label": "Gross Misdemeanor"
     },
@@ -413,7 +413,7 @@
     },
     {
       "name": "FB",
-      "count": 1093,
+      "count": 1095,
       "pct": 14.7,
       "label": "Class B Felony"
     },
@@ -425,7 +425,7 @@
     },
     {
       "name": "FA",
-      "count": 362,
+      "count": 363,
       "pct": 4.9,
       "label": "Class A Felony"
     },
@@ -456,23 +456,23 @@
     },
     {
       "name": "B",
-      "count": 23,
-      "pct": 5.3
+      "count": 22,
+      "pct": 5
     },
     {
       "name": "C",
-      "count": 37,
-      "pct": 8.5
+      "count": 38,
+      "pct": 8.7
     },
     {
       "name": "D",
       "count": 36,
-      "pct": 8.3
+      "pct": 8.2
     },
     {
       "name": "E",
       "count": 101,
-      "pct": 23.2
+      "pct": 23.1
     },
     {
       "name": "F",
@@ -481,13 +481,13 @@
     },
     {
       "name": "G",
-      "count": 97,
-      "pct": 22.2
+      "count": 98,
+      "pct": 22.4
     },
     {
       "name": "H",
       "count": 19,
-      "pct": 4.4
+      "pct": 4.3
     },
     {
       "name": "JDH",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3948,
+      "count": 3952,
       "pct": 52.9
     },
     {
@@ -559,15 +559,15 @@
         "count": 101
       }
     ],
-    "currentMedianDaysHeld": 51.6,
+    "currentMedianDaysHeld": 51.7,
     "currentLongestDaysHeld": 1094.3
   },
   "bond": {
-    "withBond": 328,
+    "withBond": 329,
     "noBond": 129,
-    "medianBond": 27750,
+    "medianBond": 27500,
     "maxBond": 10005000,
-    "totalBond": 61684475
+    "totalBond": 61685475
   },
   "chargesPerBooking": 4.3
 }
