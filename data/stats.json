@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:55:22",
+  "generatedAt": "2026-12-14T09:55:20",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1762,
@@ -339,8 +339,8 @@
     },
     {
       "name": "S3",
-      "count": 755,
-      "pct": 11.7,
+      "count": 762,
+      "pct": 11.8,
       "label": "Superior Court (S3)"
     },
     {
@@ -363,7 +363,7 @@
     },
     {
       "name": "D4",
-      "count": 233,
+      "count": 234,
       "pct": 3.6,
       "label": "District Court (D4)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3412,
+      "count": 3413,
       "pct": 45.6,
       "label": "Gross Misdemeanor"
     },
@@ -461,8 +461,8 @@
     },
     {
       "name": "C",
-      "count": 39,
-      "pct": 8.7
+      "count": 38,
+      "pct": 8.5
     },
     {
       "name": "D",
@@ -471,18 +471,18 @@
     },
     {
       "name": "E",
-      "count": 102,
-      "pct": 22.8
+      "count": 101,
+      "pct": 22.7
     },
     {
       "name": "F",
       "count": 99,
-      "pct": 22.1
+      "pct": 22.2
     },
     {
       "name": "G",
       "count": 99,
-      "pct": 22.1
+      "pct": 22.2
     },
     {
       "name": "H",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3969,
+      "count": 3970,
       "pct": 53
     },
     {
