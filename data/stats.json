@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T21:55:18",
+  "generatedAt": "2026-12-13T22:55:21",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1758,
-    "bookingsObserved": 1289,
+    "bookingsTracked": 1759,
+    "bookingsObserved": 1290,
     "releasesObserved": 1294,
-    "inCustody": 464,
-    "uniquePeople": 1659
+    "inCustody": 465,
+    "uniquePeople": 1660
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-13",
-      "booked": 15,
+      "booked": 16,
       "released": 4
     }
   ],
@@ -193,7 +193,7 @@
     },
     {
       "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
-      "count": 178,
+      "count": 179,
       "pct": 2.4
     },
     {
@@ -272,7 +272,7 @@
     {
       "name": "VPD",
       "count": 448,
-      "pct": 25.7,
+      "pct": 25.6,
       "label": "Vancouver Police"
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "name": "CMP",
-      "count": 21,
-      "pct": 1.2,
+      "count": 22,
+      "pct": 1.3,
       "label": "CMP"
     },
     {
@@ -407,7 +407,7 @@
     },
     {
       "name": "FC",
-      "count": 1659,
+      "count": 1660,
       "pct": 22.2,
       "label": "Class C Felony"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 20,
-      "pct": 4.5
+      "count": 21,
+      "pct": 4.7
     },
     {
       "name": "C",
@@ -472,7 +472,7 @@
     {
       "name": "E",
       "count": 101,
-      "pct": 22.8
+      "pct": 22.7
     },
     {
       "name": "F",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3964,
+      "count": 3965,
       "pct": 53
     },
     {
@@ -559,12 +559,12 @@
         "count": 101
       }
     ],
-    "currentMedianDaysHeld": 51.9,
-    "currentLongestDaysHeld": 1094.9
+    "currentMedianDaysHeld": 51.6,
+    "currentLongestDaysHeld": 1095
   },
   "bond": {
     "withBond": 330,
-    "noBond": 134,
+    "noBond": 135,
     "medianBond": 26250,
     "maxBond": 10005000,
     "totalBond": 61681975
