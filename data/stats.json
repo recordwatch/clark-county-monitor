@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:55:18",
+  "generatedAt": "2026-12-14T16:55:20",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1769,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-14",
-      "booked": 6,
+      "booked": 8,
       "released": 2
     }
   ],
@@ -193,7 +193,7 @@
     },
     {
       "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
-      "count": 179,
+      "count": 180,
       "pct": 2.4
     },
     {
@@ -333,14 +333,14 @@
     },
     {
       "name": "S9",
-      "count": 906,
-      "pct": 14,
+      "count": 886,
+      "pct": 13.7,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S3",
-      "count": 810,
-      "pct": 12.5,
+      "count": 831,
+      "pct": 12.9,
       "label": "Superior Court (S3)"
     },
     {
@@ -357,7 +357,7 @@
     },
     {
       "name": "S8",
-      "count": 580,
+      "count": 579,
       "pct": 9,
       "label": "Superior Court (S8)"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 24,
-      "pct": 5.3
+      "count": 21,
+      "pct": 4.7
     },
     {
       "name": "C",
@@ -471,8 +471,8 @@
     },
     {
       "name": "E",
-      "count": 101,
-      "pct": 22.4
+      "count": 104,
+      "pct": 23.1
     },
     {
       "name": "F",
@@ -488,6 +488,11 @@
       "name": "H",
       "count": 24,
       "pct": 5.3
+    },
+    {
+      "name": "IR",
+      "count": 1,
+      "pct": 0.2
     },
     {
       "name": "JDH",
@@ -559,7 +564,7 @@
         "count": 101
       }
     ],
-    "currentMedianDaysHeld": 51.4,
+    "currentMedianDaysHeld": 50.8,
     "currentLongestDaysHeld": 1095.7
   },
   "bond": {
