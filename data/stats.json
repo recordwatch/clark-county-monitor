@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T08:55:19",
+  "generatedAt": "2026-12-15T09:55:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1777,
-    "bookingsObserved": 1308,
+    "bookingsTracked": 1780,
+    "bookingsObserved": 1311,
     "releasesObserved": 1331,
-    "inCustody": 446,
-    "uniquePeople": 1676
+    "inCustody": 449,
+    "uniquePeople": 1679
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-15",
-      "booked": 5,
+      "booked": 8,
       "released": 8
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "PROTECTION ORDER VIOLATION",
       "count": 704,
-      "pct": 9.3
+      "pct": 9.2
     },
     {
       "name": "ASSAULT-4 - DV",
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 329,
+      "count": 330,
       "pct": 4.3
     },
     {
@@ -198,12 +198,12 @@
     },
     {
       "name": "UNLAWFUL CAMPING",
-      "count": 160,
+      "count": 162,
       "pct": 2.1
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
-      "count": 141,
+      "count": 142,
       "pct": 1.9
     },
     {
@@ -223,7 +223,7 @@
     },
     {
       "name": "RESISTING ARREST",
-      "count": 121,
+      "count": 122,
       "pct": 1.6
     },
     {
@@ -271,7 +271,7 @@
     },
     {
       "name": "VPD",
-      "count": 451,
+      "count": 453,
       "pct": 25.6,
       "label": "Vancouver Police"
     },
@@ -283,8 +283,8 @@
     },
     {
       "name": "WSP",
-      "count": 66,
-      "pct": 3.7,
+      "count": 67,
+      "pct": 3.8,
       "label": "Washington State Patrol"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1194,
-      "pct": 18.3,
+      "count": 1202,
+      "pct": 18.4,
       "label": "District Court (DARR)"
     },
     {
@@ -339,13 +339,13 @@
     },
     {
       "name": "S3",
-      "count": 813,
+      "count": 817,
       "pct": 12.5,
       "label": "Superior Court (S3)"
     },
     {
       "name": "S10",
-      "count": 771,
+      "count": 767,
       "pct": 11.8,
       "label": "Superior Court (S10)"
     },
@@ -401,8 +401,8 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3467,
-      "pct": 45.8,
+      "count": 3470,
+      "pct": 45.7,
       "label": "Gross Misdemeanor"
     },
     {
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 800,
+      "count": 806,
       "pct": 10.6,
       "label": "Misdemeanor"
     },
@@ -451,13 +451,13 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 13,
-      "pct": 3.1
+      "count": 14,
+      "pct": 3.3
     },
     {
       "name": "B",
-      "count": 19,
-      "pct": 4.5
+      "count": 21,
+      "pct": 4.9
     },
     {
       "name": "C",
@@ -467,27 +467,27 @@
     {
       "name": "D",
       "count": 36,
-      "pct": 8.5
+      "pct": 8.4
     },
     {
       "name": "E",
       "count": 104,
-      "pct": 24.5
+      "pct": 24.4
     },
     {
       "name": "F",
       "count": 94,
-      "pct": 22.2
+      "pct": 22
     },
     {
       "name": "G",
       "count": 97,
-      "pct": 22.9
+      "pct": 22.7
     },
     {
       "name": "H",
       "count": 19,
-      "pct": 4.5
+      "pct": 4.4
     },
     {
       "name": "JDH",
@@ -510,17 +510,17 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4004,
-      "pct": 52.8
+      "count": 4005,
+      "pct": 52.7
     },
     {
       "name": "COMBINED",
-      "count": 2158,
-      "pct": 28.4
+      "count": 2163,
+      "pct": 28.5
     },
     {
       "name": "BAIL BOND",
-      "count": 1423,
+      "count": 1426,
       "pct": 18.8
     },
     {
@@ -559,15 +559,15 @@
         "count": 101
       }
     ],
-    "currentMedianDaysHeld": 56,
+    "currentMedianDaysHeld": 55.8,
     "currentLongestDaysHeld": 1096.4
   },
   "bond": {
-    "withBond": 326,
-    "noBond": 120,
+    "withBond": 328,
+    "noBond": 121,
     "medianBond": 30000,
     "maxBond": 10005000,
-    "totalBond": 61829425
+    "totalBond": 61832925
   },
   "chargesPerBooking": 4.3
 }
