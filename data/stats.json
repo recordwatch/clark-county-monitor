@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:55:20",
+  "generatedAt": "2026-12-14T17:55:19",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1769,
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 417,
+      "count": 418,
       "pct": 5.5
     },
     {
@@ -228,7 +228,7 @@
     },
     {
       "name": "RESISTING ARREST",
-      "count": 118,
+      "count": 119,
       "pct": 1.6
     },
     {
@@ -289,7 +289,7 @@
     },
     {
       "name": "BGP",
-      "count": 31,
+      "count": 32,
       "pct": 1.8,
       "label": "BGP"
     },
@@ -306,6 +306,12 @@
       "label": "VCA"
     },
     {
+      "name": "TRB",
+      "count": 17,
+      "pct": 1,
+      "label": "TRB"
+    },
+    {
       "name": "RPD",
       "count": 17,
       "pct": 1,
@@ -316,19 +322,13 @@
       "count": 17,
       "pct": 1,
       "label": "WGP"
-    },
-    {
-      "name": "TRB",
-      "count": 16,
-      "pct": 0.9,
-      "label": "TRB"
     }
   ],
   "courts": [
     {
       "name": "DARR",
-      "count": 1225,
-      "pct": 19,
+      "count": 1215,
+      "pct": 18.8,
       "label": "District Court (DARR)"
     },
     {
@@ -375,8 +375,8 @@
     },
     {
       "name": "D1",
-      "count": 197,
-      "pct": 3,
+      "count": 198,
+      "pct": 3.1,
       "label": "District Court (D1)"
     },
     {
@@ -387,8 +387,8 @@
     },
     {
       "name": "D2",
-      "count": 163,
-      "pct": 2.5,
+      "count": 172,
+      "pct": 2.7,
       "label": "District Court (D2)"
     },
     {
@@ -401,14 +401,14 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3423,
+      "count": 3424,
       "pct": 45.6,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
       "count": 1664,
-      "pct": 22.2,
+      "pct": 22.1,
       "label": "Class C Felony"
     },
     {
@@ -419,8 +419,8 @@
     },
     {
       "name": "M",
-      "count": 792,
-      "pct": 10.5,
+      "count": 793,
+      "pct": 10.6,
       "label": "Misdemeanor"
     },
     {
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 21,
-      "pct": 4.7
+      "count": 19,
+      "pct": 4.2
     },
     {
       "name": "C",
@@ -466,8 +466,8 @@
     },
     {
       "name": "D",
-      "count": 37,
-      "pct": 8.2
+      "count": 38,
+      "pct": 8.4
     },
     {
       "name": "E",
@@ -481,18 +481,13 @@
     },
     {
       "name": "G",
-      "count": 101,
-      "pct": 22.4
+      "count": 102,
+      "pct": 22.6
     },
     {
       "name": "H",
-      "count": 24,
-      "pct": 5.3
-    },
-    {
-      "name": "IR",
-      "count": 1,
-      "pct": 0.2
+      "count": 25,
+      "pct": 5.5
     },
     {
       "name": "JDH",
@@ -515,13 +510,13 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 3986,
+      "count": 3987,
       "pct": 53
     },
     {
       "name": "COMBINED",
-      "count": 2117,
-      "pct": 28.1
+      "count": 2118,
+      "pct": 28.2
     },
     {
       "name": "BAIL BOND",
