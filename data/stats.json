@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T02:55:19",
+  "generatedAt": "2026-12-15T02:57:37",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1772,
@@ -163,8 +163,8 @@
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 680,
-      "pct": 9
+      "count": 704,
+      "pct": 9.3
     },
     {
       "name": "ASSAULT-4 - DV",
@@ -174,7 +174,7 @@
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
       "count": 329,
-      "pct": 4.4
+      "pct": 4.3
     },
     {
       "name": "THEFT-3",
@@ -204,7 +204,7 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
       "count": 140,
-      "pct": 1.9
+      "pct": 1.8
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
@@ -328,7 +328,7 @@
     {
       "name": "DARR",
       "count": 1184,
-      "pct": 18.3,
+      "pct": 18.2,
       "label": "District Court (DARR)"
     },
     {
@@ -339,8 +339,8 @@
     },
     {
       "name": "S3",
-      "count": 825,
-      "pct": 12.8,
+      "count": 813,
+      "pct": 12.5,
       "label": "Superior Court (S3)"
     },
     {
@@ -350,16 +350,16 @@
       "label": "Superior Court (S10)"
     },
     {
+      "name": "S8",
+      "count": 614,
+      "pct": 9.5,
+      "label": "Superior Court (S8)"
+    },
+    {
       "name": "S12",
       "count": 596,
       "pct": 9.2,
       "label": "Superior Court (S12)"
-    },
-    {
-      "name": "S8",
-      "count": 578,
-      "pct": 8.9,
-      "label": "Superior Court (S8)"
     },
     {
       "name": "D4",
@@ -401,14 +401,14 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3436,
-      "pct": 45.6,
+      "count": 3460,
+      "pct": 45.8,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
       "count": 1663,
-      "pct": 22.1,
+      "pct": 22,
       "label": "Class C Felony"
     },
     {
@@ -420,7 +420,7 @@
     {
       "name": "M",
       "count": 796,
-      "pct": 10.6,
+      "pct": 10.5,
       "label": "Misdemeanor"
     },
     {
@@ -511,17 +511,17 @@
     {
       "name": "NONE",
       "count": 3990,
-      "pct": 52.9
+      "pct": 52.8
     },
     {
       "name": "COMBINED",
-      "count": 2129,
-      "pct": 28.2
+      "count": 2153,
+      "pct": 28.5
     },
     {
       "name": "BAIL BOND",
       "count": 1417,
-      "pct": 18.8
+      "pct": 18.7
     },
     {
       "name": "APPEAL BOND",
@@ -567,7 +567,7 @@
     "noBond": 118,
     "medianBond": 30000,
     "maxBond": 10005000,
-    "totalBond": 61809425
+    "totalBond": 61834425
   },
   "chargesPerBooking": 4.3
 }
