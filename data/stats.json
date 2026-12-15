@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T03:55:22",
+  "generatedAt": "2026-12-15T04:55:25",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1773,
@@ -407,13 +407,13 @@
     },
     {
       "name": "FC",
-      "count": 1663,
+      "count": 1664,
       "pct": 22,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1102,
+      "count": 1101,
       "pct": 14.6,
       "label": "Class B Felony"
     },
