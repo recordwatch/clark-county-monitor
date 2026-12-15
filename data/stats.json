@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T13:55:18",
+  "generatedAt": "2026-12-15T14:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1788,
-    "bookingsObserved": 1319,
-    "releasesObserved": 1334,
+    "bookingsTracked": 1789,
+    "bookingsObserved": 1320,
+    "releasesObserved": 1335,
     "inCustody": 454,
-    "uniquePeople": 1685
+    "uniquePeople": 1686
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-15",
-      "booked": 16,
-      "released": 11
+      "booked": 17,
+      "released": 12
     }
   ],
   "topCharges": [
@@ -184,7 +184,7 @@
     {
       "name": "PROTECTION ORDER VIOL PREV CONVICTI",
       "count": 225,
-      "pct": 3
+      "pct": 2.9
     },
     {
       "name": "ASSAULT-4",
@@ -202,14 +202,14 @@
       "pct": 2.1
     },
     {
-      "name": "OBSTRUCT LAW ENFORCEMENT OFC",
+      "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
       "count": 142,
       "pct": 1.9
     },
     {
-      "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
-      "count": 141,
-      "pct": 1.8
+      "name": "OBSTRUCT LAW ENFORCEMENT OFC",
+      "count": 142,
+      "pct": 1.9
     },
     {
       "name": "PROTECTION ORDER VIO RESIDENCE,WORKPLACE, DAYCARE",
@@ -271,13 +271,13 @@
     },
     {
       "name": "VPD",
-      "count": 456,
-      "pct": 25.7,
+      "count": 455,
+      "pct": 25.6,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
-      "count": 216,
+      "count": 217,
       "pct": 12.2,
       "label": "CLS"
     },
@@ -306,16 +306,16 @@
       "label": "VCA"
     },
     {
+      "name": "WGP",
+      "count": 19,
+      "pct": 1.1,
+      "label": "WGP"
+    },
+    {
       "name": "RPD",
       "count": 18,
       "pct": 1,
       "label": "RPD"
-    },
-    {
-      "name": "WGP",
-      "count": 18,
-      "pct": 1,
-      "label": "WGP"
     },
     {
       "name": "TRB",
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3480,
+      "count": 3481,
       "pct": 45.8,
       "label": "Gross Misdemeanor"
     },
@@ -413,14 +413,14 @@
     },
     {
       "name": "FB",
-      "count": 1102,
+      "count": 1105,
       "pct": 14.5,
       "label": "Class B Felony"
     },
     {
       "name": "M",
-      "count": 809,
-      "pct": 10.6,
+      "count": 810,
+      "pct": 10.7,
       "label": "Misdemeanor"
     },
     {
@@ -451,13 +451,13 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 14,
-      "pct": 3.2
+      "count": 15,
+      "pct": 3.5
     },
     {
       "name": "B",
-      "count": 28,
-      "pct": 6.5
+      "count": 24,
+      "pct": 5.6
     },
     {
       "name": "C",
@@ -486,8 +486,8 @@
     },
     {
       "name": "H",
-      "count": 19,
-      "pct": 4.4
+      "count": 22,
+      "pct": 5.1
     },
     {
       "name": "JDH",
@@ -503,15 +503,15 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1316,
+      "count": 1317,
       "pct": 100
     }
   ],
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4011,
-      "pct": 52.7
+      "count": 4016,
+      "pct": 52.8
     },
     {
       "name": "COMBINED",
@@ -530,7 +530,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 1331,
+    "releasedCount": 1332,
     "medianDays": 2.5,
     "meanDays": 28.9,
     "buckets": [
@@ -540,7 +540,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 485
+        "count": 486
       },
       {
         "label": "3–7 days",
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1096.6
   },
   "bond": {
-    "withBond": 329,
-    "noBond": 125,
-    "medianBond": 27500,
+    "withBond": 328,
+    "noBond": 126,
+    "medianBond": 27750,
     "maxBond": 10005000,
-    "totalBond": 61608025
+    "totalBond": 61606525
   },
   "chargesPerBooking": 4.3
 }
