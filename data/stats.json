@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T01:55:21",
+  "generatedAt": "2026-12-16T02:55:18",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1801,
-    "bookingsObserved": 1332,
+    "bookingsTracked": 1802,
+    "bookingsObserved": 1333,
     "releasesObserved": 1347,
-    "inCustody": 454,
+    "inCustody": 455,
     "uniquePeople": 1696
   },
   "bookingsByDay": [
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-16",
-      "booked": 4,
+      "booked": 5,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 705,
+      "count": 703,
       "pct": 9.2
     },
     {
@@ -183,8 +183,8 @@
     },
     {
       "name": "PROTECTION ORDER VIOL PREV CONVICTI",
-      "count": 226,
-      "pct": 2.9
+      "count": 230,
+      "pct": 3
     },
     {
       "name": "ASSAULT-4",
@@ -198,8 +198,8 @@
     },
     {
       "name": "UNLAWFUL CAMPING",
-      "count": 164,
-      "pct": 2.1
+      "count": 166,
+      "pct": 2.2
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
@@ -271,7 +271,7 @@
     },
     {
       "name": "VPD",
-      "count": 461,
+      "count": 462,
       "pct": 25.8,
       "label": "Vancouver Police"
     },
@@ -327,13 +327,13 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1216,
+      "count": 1219,
       "pct": 18.5,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 918,
+      "count": 919,
       "pct": 14,
       "label": "Superior Court (S9)"
     },
@@ -394,20 +394,20 @@
     {
       "name": "D6",
       "count": 115,
-      "pct": 1.8,
+      "pct": 1.7,
       "label": "District Court (D6)"
     }
   ],
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3502,
+      "count": 3500,
       "pct": 45.8,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1671,
+      "count": 1675,
       "pct": 21.9,
       "label": "Class C Felony"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 817,
+      "count": 820,
       "pct": 10.7,
       "label": "Misdemeanor"
     },
@@ -451,8 +451,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 14,
-      "pct": 3.2
+      "count": 15,
+      "pct": 3.5
     },
     {
       "name": "B",
@@ -461,8 +461,8 @@
     },
     {
       "name": "C",
-      "count": 30,
-      "pct": 6.9
+      "count": 31,
+      "pct": 7.2
     },
     {
       "name": "D",
@@ -472,7 +472,7 @@
     {
       "name": "E",
       "count": 101,
-      "pct": 23.4
+      "pct": 23.3
     },
     {
       "name": "F",
@@ -486,8 +486,8 @@
     },
     {
       "name": "H",
-      "count": 22,
-      "pct": 5.1
+      "count": 21,
+      "pct": 4.8
     },
     {
       "name": "JDH",
@@ -510,17 +510,17 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4051,
+      "count": 4053,
       "pct": 53
     },
     {
       "name": "COMBINED",
-      "count": 2161,
+      "count": 2162,
       "pct": 28.3
     },
     {
       "name": "BAIL BOND",
-      "count": 1435,
+      "count": 1437,
       "pct": 18.8
     },
     {
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1097.1
   },
   "bond": {
-    "withBond": 322,
+    "withBond": 323,
     "noBond": 132,
-    "medianBond": 29000,
+    "medianBond": 28000,
     "maxBond": 10005000,
-    "totalBond": 61490775
+    "totalBond": 61491775
   },
   "chargesPerBooking": 4.3
 }
