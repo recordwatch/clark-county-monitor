@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:55:18",
+  "generatedAt": "2026-12-16T03:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1802,
@@ -193,8 +193,8 @@
     },
     {
       "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
-      "count": 180,
-      "pct": 2.3
+      "count": 181,
+      "pct": 2.4
     },
     {
       "name": "UNLAWFUL CAMPING",
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 874,
+      "count": 875,
       "pct": 48.9,
       "label": "SO6"
     },
@@ -277,8 +277,8 @@
     },
     {
       "name": "CLS",
-      "count": 220,
-      "pct": 12.3,
+      "count": 219,
+      "pct": 12.2,
       "label": "CLS"
     },
     {
@@ -339,8 +339,8 @@
     },
     {
       "name": "S3",
-      "count": 787,
-      "pct": 12,
+      "count": 793,
+      "pct": 12.1,
       "label": "Superior Court (S3)"
     },
     {
@@ -401,13 +401,13 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3500,
+      "count": 3499,
       "pct": 45.8,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1675,
+      "count": 1677,
       "pct": 21.9,
       "label": "Class C Felony"
     },
@@ -456,13 +456,13 @@
     },
     {
       "name": "B",
-      "count": 22,
-      "pct": 5.1
+      "count": 20,
+      "pct": 4.6
     },
     {
       "name": "C",
-      "count": 31,
-      "pct": 7.2
+      "count": 32,
+      "pct": 7.4
     },
     {
       "name": "D",
@@ -476,8 +476,8 @@
     },
     {
       "name": "F",
-      "count": 96,
-      "pct": 22.2
+      "count": 97,
+      "pct": 22.4
     },
     {
       "name": "G",
@@ -515,7 +515,7 @@
     },
     {
       "name": "COMBINED",
-      "count": 2162,
+      "count": 2163,
       "pct": 28.3
     },
     {
@@ -560,7 +560,7 @@
       }
     ],
     "currentMedianDaysHeld": 54.3,
-    "currentLongestDaysHeld": 1097.1
+    "currentLongestDaysHeld": 1097.2
   },
   "bond": {
     "withBond": 323,
