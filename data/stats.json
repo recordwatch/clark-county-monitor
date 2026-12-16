@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T00:55:25",
+  "generatedAt": "2026-12-16T01:55:21",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1800,
-    "bookingsObserved": 1331,
+    "bookingsTracked": 1801,
+    "bookingsObserved": 1332,
     "releasesObserved": 1347,
-    "inCustody": 453,
-    "uniquePeople": 1695
+    "inCustody": 454,
+    "uniquePeople": 1696
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-16",
-      "booked": 3,
+      "booked": 4,
       "released": 0
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 423,
+      "count": 424,
       "pct": 5.5
     },
     {
@@ -277,7 +277,7 @@
     },
     {
       "name": "CLS",
-      "count": 219,
+      "count": 220,
       "pct": 12.3,
       "label": "CLS"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1214,
+      "count": 1216,
       "pct": 18.5,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3500,
+      "count": 3502,
       "pct": 45.8,
       "label": "Gross Misdemeanor"
     },
@@ -456,18 +456,18 @@
     },
     {
       "name": "B",
-      "count": 21,
-      "pct": 4.9
+      "count": 22,
+      "pct": 5.1
     },
     {
       "name": "C",
       "count": 30,
-      "pct": 7
+      "pct": 6.9
     },
     {
       "name": "D",
       "count": 36,
-      "pct": 8.4
+      "pct": 8.3
     },
     {
       "name": "E",
@@ -477,12 +477,12 @@
     {
       "name": "F",
       "count": 96,
-      "pct": 22.3
+      "pct": 22.2
     },
     {
       "name": "G",
       "count": 100,
-      "pct": 23.2
+      "pct": 23.1
     },
     {
       "name": "H",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4049,
+      "count": 4051,
       "pct": 53
     },
     {
@@ -559,12 +559,12 @@
         "count": 101
       }
     ],
-    "currentMedianDaysHeld": 54.5,
-    "currentLongestDaysHeld": 1097
+    "currentMedianDaysHeld": 54.3,
+    "currentLongestDaysHeld": 1097.1
   },
   "bond": {
     "withBond": 322,
-    "noBond": 131,
+    "noBond": 132,
     "medianBond": 29000,
     "maxBond": 10005000,
     "totalBond": 61490775
