@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T10:55:19",
+  "generatedAt": "2026-12-16T11:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1807,
-    "bookingsObserved": 1338,
-    "releasesObserved": 1355,
+    "bookingsTracked": 1808,
+    "bookingsObserved": 1339,
+    "releasesObserved": 1356,
     "inCustody": 452,
     "uniquePeople": 1700
   },
@@ -157,19 +157,19 @@
     {
       "date": "2026-12-16",
       "booked": 10,
-      "released": 8
+      "released": 9
     }
   ],
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 704,
+      "count": 705,
       "pct": 9.2
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 426,
-      "pct": 5.5
+      "count": 427,
+      "pct": 5.6
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
@@ -334,7 +334,7 @@
     {
       "name": "S9",
       "count": 919,
-      "pct": 14,
+      "pct": 13.9,
       "label": "Superior Court (S9)"
     },
     {
@@ -352,7 +352,7 @@
     {
       "name": "S8",
       "count": 616,
-      "pct": 9.4,
+      "pct": 9.3,
       "label": "Superior Court (S8)"
     },
     {
@@ -393,7 +393,7 @@
     },
     {
       "name": "D6",
-      "count": 116,
+      "count": 119,
       "pct": 1.8,
       "label": "District Court (D6)"
     }
@@ -401,13 +401,13 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3510,
+      "count": 3513,
       "pct": 45.8,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1678,
+      "count": 1680,
       "pct": 21.9,
       "label": "Class C Felony"
     },
@@ -456,38 +456,38 @@
     },
     {
       "name": "B",
-      "count": 22,
-      "pct": 5.1
+      "count": 23,
+      "pct": 5.4
     },
     {
       "name": "C",
       "count": 31,
-      "pct": 7.2
+      "pct": 7.3
     },
     {
       "name": "D",
-      "count": 36,
-      "pct": 8.4
+      "count": 35,
+      "pct": 8.2
     },
     {
       "name": "E",
       "count": 98,
-      "pct": 22.9
+      "pct": 23
     },
     {
       "name": "F",
       "count": 98,
-      "pct": 22.9
+      "pct": 23
     },
     {
       "name": "G",
       "count": 99,
-      "pct": 23.1
+      "pct": 23.2
     },
     {
       "name": "H",
-      "count": 19,
-      "pct": 4.4
+      "count": 18,
+      "pct": 4.2
     },
     {
       "name": "JDH",
@@ -503,14 +503,14 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1337,
+      "count": 1338,
       "pct": 100
     }
   ],
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4062,
+      "count": 4065,
       "pct": 53
     },
     {
@@ -530,13 +530,13 @@
     }
   ],
   "stay": {
-    "releasedCount": 1352,
+    "releasedCount": 1353,
     "medianDays": 2.6,
     "meanDays": 29,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 258
+        "count": 259
       },
       {
         "label": "1–3 days",
@@ -559,7 +559,7 @@
         "count": 103
       }
     ],
-    "currentMedianDaysHeld": 54.5,
+    "currentMedianDaysHeld": 54.6,
     "currentLongestDaysHeld": 1097.5
   },
   "bond": {
