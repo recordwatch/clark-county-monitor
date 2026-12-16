@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:55:23",
+  "generatedAt": "2026-12-16T06:55:21",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1802,
@@ -393,15 +393,15 @@
     },
     {
       "name": "D6",
-      "count": 115,
-      "pct": 1.7,
+      "count": 116,
+      "pct": 1.8,
       "label": "District Court (D6)"
     }
   ],
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3499,
+      "count": 3500,
       "pct": 45.8,
       "label": "Gross Misdemeanor"
     },
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4053,
+      "count": 4054,
       "pct": 53
     },
     {
@@ -559,8 +559,8 @@
         "count": 101
       }
     ],
-    "currentMedianDaysHeld": 54.3,
-    "currentLongestDaysHeld": 1097.2
+    "currentMedianDaysHeld": 54.4,
+    "currentLongestDaysHeld": 1097.3
   },
   "bond": {
     "withBond": 323,
