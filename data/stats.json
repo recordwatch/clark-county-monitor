@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T03:55:17",
+  "generatedAt": "2026-12-17T04:55:19",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1819,
-    "bookingsObserved": 1350,
+    "bookingsTracked": 1820,
+    "bookingsObserved": 1351,
     "releasesObserved": 1374,
-    "inCustody": 445,
-    "uniquePeople": 1708
+    "inCustody": 446,
+    "uniquePeople": 1709
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-17",
-      "booked": 3,
+      "booked": 4,
       "released": 0
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 338,
+      "count": 339,
       "pct": 4.4
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "WSP",
-      "count": 69,
-      "pct": 3.8,
+      "count": 70,
+      "pct": 3.9,
       "label": "Washington State Patrol"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1233,
+      "count": 1235,
       "pct": 18.6,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3540,
+      "count": 3542,
       "pct": 45.9,
       "label": "Gross Misdemeanor"
     },
@@ -452,12 +452,12 @@
     {
       "name": "A",
       "count": 15,
-      "pct": 3.6
+      "pct": 3.5
     },
     {
       "name": "B",
-      "count": 18,
-      "pct": 4.3
+      "count": 19,
+      "pct": 4.5
     },
     {
       "name": "C",
@@ -467,12 +467,12 @@
     {
       "name": "D",
       "count": 34,
-      "pct": 8.1
+      "pct": 8
     },
     {
       "name": "E",
       "count": 102,
-      "pct": 24.2
+      "pct": 24.1
     },
     {
       "name": "F",
@@ -482,12 +482,12 @@
     {
       "name": "G",
       "count": 100,
-      "pct": 23.7
+      "pct": 23.6
     },
     {
       "name": "H",
       "count": 15,
-      "pct": 3.6
+      "pct": 3.5
     },
     {
       "name": "JDH",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4105,
+      "count": 4107,
       "pct": 53.2
     },
     {
@@ -559,15 +559,15 @@
         "count": 103
       }
     ],
-    "currentMedianDaysHeld": 56.2,
+    "currentMedianDaysHeld": 55.7,
     "currentLongestDaysHeld": 1098.2
   },
   "bond": {
     "withBond": 317,
-    "noBond": 128,
+    "noBond": 129,
     "medianBond": 28000,
     "maxBond": 10005000,
     "totalBond": 61066025
   },
-  "chargesPerBooking": 4.3
+  "chargesPerBooking": 4.2
 }
