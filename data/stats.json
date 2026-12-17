@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:55:17",
+  "generatedAt": "2026-12-16T18:58:15",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1812,
@@ -253,7 +253,7 @@
     },
     {
       "name": "IGNITION INTERLOCK VIOL-NOTATION ON DR REC-VERIFY INTERLOCK",
-      "count": 95,
+      "count": 96,
       "pct": 1.2
     },
     {
@@ -265,13 +265,13 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 876,
+      "count": 877,
       "pct": 48.7,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 468,
+      "count": 467,
       "pct": 26,
       "label": "Vancouver Police"
     },
@@ -327,25 +327,25 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1235,
-      "pct": 18.7,
+      "count": 1232,
+      "pct": 18.6,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 903,
-      "pct": 13.7,
+      "count": 899,
+      "pct": 13.6,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S3",
-      "count": 830,
-      "pct": 12.6,
+      "count": 829,
+      "pct": 12.5,
       "label": "Superior Court (S3)"
     },
     {
       "name": "S10",
-      "count": 748,
+      "count": 749,
       "pct": 11.3,
       "label": "Superior Court (S10)"
     },
@@ -357,8 +357,8 @@
     },
     {
       "name": "S12",
-      "count": 598,
-      "pct": 9,
+      "count": 602,
+      "pct": 9.1,
       "label": "Superior Court (S12)"
     },
     {
@@ -375,7 +375,7 @@
     },
     {
       "name": "D1",
-      "count": 204,
+      "count": 206,
       "pct": 3.1,
       "label": "District Court (D1)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3529,
+      "count": 3531,
       "pct": 45.9,
       "label": "Gross Misdemeanor"
     },
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4087,
+      "count": 4089,
       "pct": 53.1
     },
     {
