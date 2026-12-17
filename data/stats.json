@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T17:55:24",
+  "generatedAt": "2026-12-16T18:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1812,
     "bookingsObserved": 1343,
-    "releasesObserved": 1358,
-    "inCustody": 454,
+    "releasesObserved": 1362,
+    "inCustody": 450,
     "uniquePeople": 1703
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-16",
       "booked": 14,
-      "released": 11
+      "released": 15
     }
   ],
   "topCharges": [
@@ -169,11 +169,11 @@
     {
       "name": "ASSAULT-4 - DV",
       "count": 428,
-      "pct": 5.6
+      "pct": 5.5
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 337,
+      "count": 338,
       "pct": 4.4
     },
     {
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 875,
-      "pct": 48.6,
+      "count": 876,
+      "pct": 48.7,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 469,
-      "pct": 26.1,
+      "count": 468,
+      "pct": 26,
       "label": "Vancouver Police"
     },
     {
@@ -327,20 +327,20 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1237,
+      "count": 1235,
       "pct": 18.7,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 918,
-      "pct": 13.9,
+      "count": 903,
+      "pct": 13.7,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S3",
-      "count": 815,
-      "pct": 12.3,
+      "count": 830,
+      "pct": 12.6,
       "label": "Superior Court (S3)"
     },
     {
@@ -375,7 +375,7 @@
     },
     {
       "name": "D1",
-      "count": 202,
+      "count": 204,
       "pct": 3.1,
       "label": "District Court (D1)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3527,
+      "count": 3529,
       "pct": 45.9,
       "label": "Gross Misdemeanor"
     },
@@ -451,8 +451,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 16,
-      "pct": 3.7
+      "count": 15,
+      "pct": 3.5
     },
     {
       "name": "B",
@@ -462,32 +462,32 @@
     {
       "name": "C",
       "count": 34,
-      "pct": 7.9
+      "pct": 8
     },
     {
       "name": "D",
       "count": 35,
-      "pct": 8.1
+      "pct": 8.2
     },
     {
       "name": "E",
       "count": 102,
-      "pct": 23.7
+      "pct": 23.9
     },
     {
       "name": "F",
-      "count": 97,
-      "pct": 22.5
+      "count": 98,
+      "pct": 23
     },
     {
       "name": "G",
       "count": 101,
-      "pct": 23.4
+      "pct": 23.7
     },
     {
       "name": "H",
-      "count": 19,
-      "pct": 4.4
+      "count": 15,
+      "pct": 3.5
     },
     {
       "name": "JDH",
@@ -503,7 +503,7 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1340,
+      "count": 1344,
       "pct": 100
     }
   ],
@@ -515,12 +515,12 @@
     },
     {
       "name": "COMBINED",
-      "count": 2162,
+      "count": 2163,
       "pct": 28.1
     },
     {
       "name": "BAIL BOND",
-      "count": 1445,
+      "count": 1446,
       "pct": 18.8
     },
     {
@@ -530,9 +530,9 @@
     }
   ],
   "stay": {
-    "releasedCount": 1355,
-    "medianDays": 2.6,
-    "meanDays": 29,
+    "releasedCount": 1359,
+    "medianDays": 2.5,
+    "meanDays": 28.9,
     "buckets": [
       {
         "label": "< 1 day",
@@ -540,7 +540,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 489
+        "count": 493
       },
       {
         "label": "3–7 days",
@@ -559,15 +559,15 @@
         "count": 103
       }
     ],
-    "currentMedianDaysHeld": 54.4,
-    "currentLongestDaysHeld": 1097.7
+    "currentMedianDaysHeld": 55,
+    "currentLongestDaysHeld": 1097.8
   },
   "bond": {
-    "withBond": 321,
-    "noBond": 133,
-    "medianBond": 28000,
+    "withBond": 320,
+    "noBond": 130,
+    "medianBond": 30000,
     "maxBond": 10005000,
-    "totalBond": 61404375
+    "totalBond": 61474775
   },
   "chargesPerBooking": 4.3
 }
