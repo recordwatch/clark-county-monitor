@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T15:45:16",
+  "generatedAt": "2026-12-17T15:55:19",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1834,
-    "bookingsObserved": 1365,
-    "releasesObserved": 1384,
-    "inCustody": 450,
-    "uniquePeople": 1723
+    "bookingsTracked": 1835,
+    "bookingsObserved": 1366,
+    "releasesObserved": 1386,
+    "inCustody": 449,
+    "uniquePeople": 1724
   },
   "bookingsByDay": [
     {
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-17",
       "booked": 17,
-      "released": 10
+      "released": 12
     }
   ],
   "topCharges": [
@@ -222,14 +222,14 @@
       "pct": 1.7
     },
     {
-      "name": "RESISTING ARREST",
+      "name": "ASSAULT-2 -DV",
       "count": 122,
       "pct": 1.6
     },
     {
-      "name": "ASSAULT-2 -DV",
-      "count": 121,
-      "pct": 1.5
+      "name": "RESISTING ARREST",
+      "count": 122,
+      "pct": 1.6
     },
     {
       "name": "FUGITIVE",
@@ -271,8 +271,8 @@
     },
     {
       "name": "VPD",
-      "count": 473,
-      "pct": 26,
+      "count": 474,
+      "pct": 26.1,
       "label": "Vancouver Police"
     },
     {
@@ -339,14 +339,14 @@
     },
     {
       "name": "S3",
-      "count": 857,
-      "pct": 12.7,
+      "count": 863,
+      "pct": 12.8,
       "label": "Superior Court (S3)"
     },
     {
       "name": "S10",
-      "count": 745,
-      "pct": 11.1,
+      "count": 739,
+      "pct": 11,
       "label": "Superior Court (S10)"
     },
     {
@@ -363,8 +363,8 @@
     },
     {
       "name": "D4",
-      "count": 246,
-      "pct": 3.7,
+      "count": 244,
+      "pct": 3.6,
       "label": "District Court (D4)"
     },
     {
@@ -413,8 +413,8 @@
     },
     {
       "name": "FB",
-      "count": 1113,
-      "pct": 14.2,
+      "count": 1114,
+      "pct": 14.3,
       "label": "Class B Felony"
     },
     {
@@ -472,17 +472,17 @@
     {
       "name": "E",
       "count": 100,
-      "pct": 23.4
+      "pct": 23.5
     },
     {
       "name": "F",
-      "count": 97,
-      "pct": 22.7
+      "count": 96,
+      "pct": 22.5
     },
     {
       "name": "G",
       "count": 100,
-      "pct": 23.4
+      "pct": 23.5
     },
     {
       "name": "H",
@@ -503,14 +503,14 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1366,
+      "count": 1367,
       "pct": 100
     }
   ],
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4191,
+      "count": 4192,
       "pct": 53.6
     },
     {
@@ -530,17 +530,17 @@
     }
   ],
   "stay": {
-    "releasedCount": 1381,
+    "releasedCount": 1383,
     "medianDays": 2.5,
     "meanDays": 28.5,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 266
+        "count": 267
       },
       {
         "label": "1–3 days",
-        "count": 501
+        "count": 502
       },
       {
         "label": "3–7 days",
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 318,
-    "noBond": 132,
+    "noBond": 131,
     "medianBond": 27750,
     "maxBond": 10005000,
     "totalBond": 61042525
