@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T13:55:17",
+  "generatedAt": "2026-12-17T14:55:24",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1830,
-    "bookingsObserved": 1361,
+    "bookingsTracked": 1832,
+    "bookingsObserved": 1363,
     "releasesObserved": 1384,
-    "inCustody": 446,
-    "uniquePeople": 1719
+    "inCustody": 448,
+    "uniquePeople": 1721
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-17",
-      "booked": 11,
+      "booked": 15,
       "released": 10
     }
   ],
@@ -183,7 +183,7 @@
     },
     {
       "name": "PROTECTION ORDER VIOL PREV CONVICTI",
-      "count": 235,
+      "count": 236,
       "pct": 3
     },
     {
@@ -218,8 +218,8 @@
     },
     {
       "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
-      "count": 129,
-      "pct": 1.6
+      "count": 130,
+      "pct": 1.7
     },
     {
       "name": "RESISTING ARREST",
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 880,
+      "count": 881,
       "pct": 48.6,
       "label": "SO6"
     },
@@ -294,16 +294,16 @@
       "label": "BGP"
     },
     {
+      "name": "VCA",
+      "count": 22,
+      "pct": 1.2,
+      "label": "VCA"
+    },
+    {
       "name": "CMP",
       "count": 22,
       "pct": 1.2,
       "label": "CMP"
-    },
-    {
-      "name": "VCA",
-      "count": 21,
-      "pct": 1.2,
-      "label": "VCA"
     },
     {
       "name": "RPD",
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1311,
+      "count": 1312,
       "pct": 19.5,
       "label": "District Court (DARR)"
     },
@@ -339,13 +339,13 @@
     },
     {
       "name": "S3",
-      "count": 854,
+      "count": 856,
       "pct": 12.7,
       "label": "Superior Court (S3)"
     },
     {
       "name": "S10",
-      "count": 747,
+      "count": 745,
       "pct": 11.1,
       "label": "Superior Court (S10)"
     },
@@ -407,7 +407,7 @@
     },
     {
       "name": "FC",
-      "count": 1694,
+      "count": 1696,
       "pct": 21.7,
       "label": "Class C Felony"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 837,
+      "count": 839,
       "pct": 10.7,
       "label": "Misdemeanor"
     },
@@ -451,13 +451,13 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 16,
-      "pct": 3.8
+      "count": 15,
+      "pct": 3.5
     },
     {
       "name": "B",
-      "count": 22,
-      "pct": 5.2
+      "count": 23,
+      "pct": 5.4
     },
     {
       "name": "C",
@@ -472,17 +472,17 @@
     {
       "name": "E",
       "count": 100,
-      "pct": 23.6
+      "pct": 23.5
     },
     {
       "name": "F",
-      "count": 97,
-      "pct": 22.9
+      "count": 98,
+      "pct": 23.1
     },
     {
       "name": "G",
-      "count": 99,
-      "pct": 23.4
+      "count": 100,
+      "pct": 23.5
     },
     {
       "name": "H",
@@ -510,18 +510,18 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4188,
+      "count": 4189,
       "pct": 53.6
     },
     {
       "name": "COMBINED",
-      "count": 2162,
+      "count": 2163,
       "pct": 27.7
     },
     {
       "name": "BAIL BOND",
-      "count": 1456,
-      "pct": 18.6
+      "count": 1458,
+      "pct": 18.7
     },
     {
       "name": "APPEAL BOND",
@@ -559,15 +559,15 @@
         "count": 104
       }
     ],
-    "currentMedianDaysHeld": 56,
+    "currentMedianDaysHeld": 55.9,
     "currentLongestDaysHeld": 1098.6
   },
   "bond": {
-    "withBond": 316,
-    "noBond": 130,
-    "medianBond": 29000,
+    "withBond": 317,
+    "noBond": 131,
+    "medianBond": 28000,
     "maxBond": 10005000,
-    "totalBond": 61034025
+    "totalBond": 61040525
   },
   "chargesPerBooking": 4.3
 }
