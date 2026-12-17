@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:55:18",
+  "generatedAt": "2026-12-17T01:26:44",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1816,
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1232,
+      "count": 1230,
       "pct": 18.6,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 894,
-      "pct": 13.5,
+      "count": 888,
+      "pct": 13.4,
       "label": "Superior Court (S9)"
     },
     {
@@ -345,7 +345,7 @@
     },
     {
       "name": "S10",
-      "count": 745,
+      "count": 751,
       "pct": 11.3,
       "label": "Superior Court (S10)"
     },
@@ -381,7 +381,7 @@
     },
     {
       "name": "D2",
-      "count": 196,
+      "count": 198,
       "pct": 3,
       "label": "District Court (D2)"
     },
@@ -560,7 +560,7 @@
       }
     ],
     "currentMedianDaysHeld": 56.3,
-    "currentLongestDaysHeld": 1098
+    "currentLongestDaysHeld": 1098.1
   },
   "bond": {
     "withBond": 316,
