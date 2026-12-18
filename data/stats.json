@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T04:55:18",
+  "generatedAt": "2026-12-18T05:55:18",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1846,
@@ -266,13 +266,13 @@
     {
       "name": "SO6",
       "count": 886,
-      "pct": 48.4,
+      "pct": 48.3,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 479,
-      "pct": 26.1,
+      "count": 480,
+      "pct": 26.2,
       "label": "Vancouver Police"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1329,
+      "count": 1331,
       "pct": 19.6,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3649,
+      "count": 3650,
       "pct": 46.4,
       "label": "Gross Misdemeanor"
     },
@@ -419,8 +419,8 @@
     },
     {
       "name": "M",
-      "count": 846,
-      "pct": 10.8,
+      "count": 845,
+      "pct": 10.7,
       "label": "Misdemeanor"
     },
     {
@@ -471,13 +471,13 @@
     },
     {
       "name": "E",
-      "count": 101,
-      "pct": 23.9
+      "count": 100,
+      "pct": 23.6
     },
     {
       "name": "F",
-      "count": 94,
-      "pct": 22.2
+      "count": 95,
+      "pct": 22.5
     },
     {
       "name": "G",
@@ -511,7 +511,7 @@
     {
       "name": "NONE",
       "count": 4216,
-      "pct": 53.6
+      "pct": 53.5
     },
     {
       "name": "COMBINED",
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1466,
+      "count": 1468,
       "pct": 18.6
     },
     {
@@ -567,7 +567,7 @@
     "noBond": 133,
     "medianBond": 30000,
     "maxBond": 10005000,
-    "totalBond": 61042325
+    "totalBond": 61043325
   },
   "chargesPerBooking": 4.3
 }
