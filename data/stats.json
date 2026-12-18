@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:55:22",
+  "generatedAt": "2026-12-18T03:55:26",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1846,
@@ -339,7 +339,7 @@
     },
     {
       "name": "S3",
-      "count": 828,
+      "count": 829,
       "pct": 12.2,
       "label": "Superior Court (S3)"
     },
@@ -560,7 +560,7 @@
       }
     ],
     "currentMedianDaysHeld": 56.5,
-    "currentLongestDaysHeld": 1099.1
+    "currentLongestDaysHeld": 1099.2
   },
   "bond": {
     "withBond": 313,
