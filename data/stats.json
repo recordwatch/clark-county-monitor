@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:55:22",
+  "generatedAt": "2026-12-18T02:17:12",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1844,
@@ -183,7 +183,7 @@
     },
     {
       "name": "PROTECTION ORDER VIOL PREV CONVICTI",
-      "count": 236,
+      "count": 237,
       "pct": 3
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "S9",
-      "count": 913,
+      "count": 914,
       "pct": 13.5,
       "label": "Superior Court (S9)"
     },
@@ -345,8 +345,8 @@
     },
     {
       "name": "S10",
-      "count": 761,
-      "pct": 11.2,
+      "count": 764,
+      "pct": 11.3,
       "label": "Superior Court (S10)"
     },
     {
@@ -407,7 +407,7 @@
     },
     {
       "name": "FC",
-      "count": 1702,
+      "count": 1703,
       "pct": 21.7,
       "label": "Class C Felony"
     },
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1465,
+      "count": 1466,
       "pct": 18.6
     },
     {
@@ -559,7 +559,7 @@
         "count": 104
       }
     ],
-    "currentMedianDaysHeld": 56.6,
+    "currentMedianDaysHeld": 56.5,
     "currentLongestDaysHeld": 1099.1
   },
   "bond": {
