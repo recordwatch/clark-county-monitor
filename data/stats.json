@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:55:22",
+  "generatedAt": "2026-12-17T22:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1839,
@@ -265,13 +265,13 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 884,
-      "pct": 48.4,
+      "count": 885,
+      "pct": 48.5,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 477,
+      "count": 476,
       "pct": 26.1,
       "label": "Vancouver Police"
     },
@@ -333,20 +333,20 @@
     },
     {
       "name": "S9",
-      "count": 900,
+      "count": 902,
       "pct": 13.3,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S3",
-      "count": 841,
+      "count": 835,
       "pct": 12.4,
       "label": "Superior Court (S3)"
     },
     {
       "name": "S10",
-      "count": 753,
-      "pct": 11.1,
+      "count": 761,
+      "pct": 11.3,
       "label": "Superior Court (S10)"
     },
     {
@@ -413,8 +413,8 @@
     },
     {
       "name": "FB",
-      "count": 1117,
-      "pct": 14.2,
+      "count": 1118,
+      "pct": 14.3,
       "label": "Class B Felony"
     },
     {
@@ -425,7 +425,7 @@
     },
     {
       "name": "FA",
-      "count": 372,
+      "count": 371,
       "pct": 4.7,
       "label": "Class A Felony"
     },
@@ -510,17 +510,17 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4210,
+      "count": 4208,
       "pct": 53.6
     },
     {
       "name": "COMBINED",
-      "count": 2181,
+      "count": 2182,
       "pct": 27.8
     },
     {
       "name": "BAIL BOND",
-      "count": 1462,
+      "count": 1463,
       "pct": 18.6
     },
     {
@@ -560,14 +560,14 @@
       }
     ],
     "currentMedianDaysHeld": 57.5,
-    "currentLongestDaysHeld": 1098.9
+    "currentLongestDaysHeld": 1099
   },
   "bond": {
-    "withBond": 309,
-    "noBond": 130,
+    "withBond": 310,
+    "noBond": 129,
     "medianBond": 30000,
     "maxBond": 10005000,
-    "totalBond": 61026825
+    "totalBond": 61031825
   },
   "chargesPerBooking": 4.3
 }
