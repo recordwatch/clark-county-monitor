@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:55:35",
+  "generatedAt": "2026-12-17T17:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1837,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-17",
-      "booked": 19,
+      "booked": 20,
       "released": 12
     }
   ],
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 25,
-      "pct": 5.8
+      "count": 24,
+      "pct": 5.6
     },
     {
       "name": "C",
@@ -466,8 +466,8 @@
     },
     {
       "name": "D",
-      "count": 32,
-      "pct": 7.5
+      "count": 33,
+      "pct": 7.7
     },
     {
       "name": "E",
@@ -559,7 +559,7 @@
         "count": 104
       }
     ],
-    "currentMedianDaysHeld": 55.8,
+    "currentMedianDaysHeld": 55.7,
     "currentLongestDaysHeld": 1098.7
   },
   "bond": {
