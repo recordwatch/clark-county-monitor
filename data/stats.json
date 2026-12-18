@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T12:42:51",
+  "generatedAt": "2026-12-18T12:55:39",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1855,
-    "bookingsObserved": 1386,
+    "bookingsTracked": 1856,
+    "bookingsObserved": 1387,
     "releasesObserved": 1409,
-    "inCustody": 446,
-    "uniquePeople": 1739
+    "inCustody": 447,
+    "uniquePeople": 1740
   },
   "bookingsByDay": [
     {
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 346,
+      "count": 347,
       "pct": 4.4
     },
     {
@@ -283,7 +283,7 @@
     },
     {
       "name": "WSP",
-      "count": 71,
+      "count": 72,
       "pct": 3.9,
       "label": "Washington State Patrol"
     },
@@ -339,7 +339,7 @@
     },
     {
       "name": "S3",
-      "count": 872,
+      "count": 873,
       "pct": 12.8,
       "label": "Superior Court (S3)"
     },
@@ -351,7 +351,7 @@
     },
     {
       "name": "S12",
-      "count": 619,
+      "count": 618,
       "pct": 9.1,
       "label": "Superior Court (S12)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3669,
+      "count": 3670,
       "pct": 46.4,
       "label": "Gross Misdemeanor"
     },
@@ -456,13 +456,13 @@
     },
     {
       "name": "B",
-      "count": 26,
-      "pct": 6.1
+      "count": 27,
+      "pct": 6.4
     },
     {
       "name": "C",
       "count": 32,
-      "pct": 7.6
+      "pct": 7.5
     },
     {
       "name": "D",
@@ -472,7 +472,7 @@
     {
       "name": "E",
       "count": 99,
-      "pct": 23.4
+      "pct": 23.3
     },
     {
       "name": "F",
@@ -482,7 +482,7 @@
     {
       "name": "G",
       "count": 98,
-      "pct": 23.2
+      "pct": 23.1
     },
     {
       "name": "H",
@@ -510,13 +510,13 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4240,
+      "count": 4241,
       "pct": 53.6
     },
     {
       "name": "COMBINED",
       "count": 2196,
-      "pct": 27.8
+      "pct": 27.7
     },
     {
       "name": "BAIL BOND",
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 317,
-    "noBond": 129,
+    "noBond": 130,
     "medianBond": 27500,
     "maxBond": 10005000,
     "totalBond": 61019825
