@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T06:55:27",
+  "generatedAt": "2026-12-18T07:55:25",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1846,
     "bookingsObserved": 1377,
-    "releasesObserved": 1400,
-    "inCustody": 446,
+    "releasesObserved": 1401,
+    "inCustody": 445,
     "uniquePeople": 1732
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-18",
       "booked": 6,
-      "released": 0
+      "released": 1
     }
   ],
   "topCharges": [
@@ -169,12 +169,12 @@
     {
       "name": "ASSAULT-4 - DV",
       "count": 438,
-      "pct": 5.6
+      "pct": 5.5
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 343,
-      "pct": 4.3
+      "count": 344,
+      "pct": 4.4
     },
     {
       "name": "THEFT-3",
@@ -393,7 +393,7 @@
     },
     {
       "name": "D6",
-      "count": 119,
+      "count": 121,
       "pct": 1.8,
       "label": "District Court (D6)"
     }
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3650,
+      "count": 3652,
       "pct": 46.4,
       "label": "Gross Misdemeanor"
     },
@@ -414,7 +414,7 @@
     {
       "name": "FB",
       "count": 1121,
-      "pct": 14.3,
+      "pct": 14.2,
       "label": "Class B Felony"
     },
     {
@@ -471,18 +471,18 @@
     },
     {
       "name": "E",
-      "count": 100,
-      "pct": 23.6
+      "count": 99,
+      "pct": 23.5
     },
     {
       "name": "F",
-      "count": 95,
-      "pct": 22.5
+      "count": 93,
+      "pct": 22.1
     },
     {
       "name": "G",
-      "count": 102,
-      "pct": 24.1
+      "count": 103,
+      "pct": 24.5
     },
     {
       "name": "H",
@@ -503,14 +503,14 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1381,
+      "count": 1382,
       "pct": 100
     }
   ],
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4216,
+      "count": 4218,
       "pct": 53.5
     },
     {
@@ -530,7 +530,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 1397,
+    "releasedCount": 1398,
     "medianDays": 2.5,
     "meanDays": 28.3,
     "buckets": [
@@ -544,7 +544,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 201
+        "count": 202
       },
       {
         "label": "1–4 weeks",
@@ -559,12 +559,12 @@
         "count": 104
       }
     ],
-    "currentMedianDaysHeld": 56.6,
+    "currentMedianDaysHeld": 56.7,
     "currentLongestDaysHeld": 1099.3
   },
   "bond": {
     "withBond": 313,
-    "noBond": 133,
+    "noBond": 132,
     "medianBond": 30000,
     "maxBond": 10005000,
     "totalBond": 61043325
