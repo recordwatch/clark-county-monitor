@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T22:55:17",
+  "generatedAt": "2026-12-17T23:55:16",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1839,
-    "bookingsObserved": 1370,
+    "bookingsTracked": 1842,
+    "bookingsObserved": 1373,
     "releasesObserved": 1400,
-    "inCustody": 439,
-    "uniquePeople": 1727
+    "inCustody": 442,
+    "uniquePeople": 1729
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-17",
-      "booked": 22,
+      "booked": 23,
       "released": 26
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 341,
+      "count": 342,
       "pct": 4.3
     },
     {
@@ -188,7 +188,7 @@
     },
     {
       "name": "ASSAULT-4",
-      "count": 199,
+      "count": 200,
       "pct": 2.5
     },
     {
@@ -218,7 +218,7 @@
     },
     {
       "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
-      "count": 130,
+      "count": 131,
       "pct": 1.7
     },
     {
@@ -229,7 +229,7 @@
     {
       "name": "RESISTING ARREST",
       "count": 122,
-      "pct": 1.6
+      "pct": 1.5
     },
     {
       "name": "FUGITIVE",
@@ -266,19 +266,19 @@
     {
       "name": "SO6",
       "count": 885,
-      "pct": 48.5,
+      "pct": 48.4,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 476,
+      "count": 477,
       "pct": 26.1,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
-      "count": 223,
-      "pct": 12.2,
+      "count": 224,
+      "pct": 12.3,
       "label": "CLS"
     },
     {
@@ -327,20 +327,20 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1322,
+      "count": 1323,
       "pct": 19.6,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 902,
-      "pct": 13.3,
+      "count": 905,
+      "pct": 13.4,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S3",
-      "count": 835,
-      "pct": 12.4,
+      "count": 832,
+      "pct": 12.3,
       "label": "Superior Court (S3)"
     },
     {
@@ -401,26 +401,26 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3638,
+      "count": 3642,
       "pct": 46.4,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1701,
+      "count": 1702,
       "pct": 21.7,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
       "count": 1118,
-      "pct": 14.3,
+      "pct": 14.2,
       "label": "Class B Felony"
     },
     {
       "name": "M",
-      "count": 843,
-      "pct": 10.7,
+      "count": 845,
+      "pct": 10.8,
       "label": "Misdemeanor"
     },
     {
@@ -452,37 +452,37 @@
     {
       "name": "A",
       "count": 14,
-      "pct": 3.4
+      "pct": 3.3
     },
     {
       "name": "B",
-      "count": 13,
-      "pct": 3.1
+      "count": 15,
+      "pct": 3.6
     },
     {
       "name": "C",
       "count": 31,
-      "pct": 7.5
+      "pct": 7.4
     },
     {
       "name": "D",
       "count": 34,
-      "pct": 8.2
+      "pct": 8.1
     },
     {
       "name": "E",
       "count": 101,
-      "pct": 24.3
+      "pct": 24.2
     },
     {
       "name": "F",
       "count": 94,
-      "pct": 22.6
+      "pct": 22.5
     },
     {
       "name": "G",
       "count": 101,
-      "pct": 24.3
+      "pct": 24.2
     },
     {
       "name": "H",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4208,
+      "count": 4214,
       "pct": 53.6
     },
     {
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1463,
+      "count": 1462,
       "pct": 18.6
     },
     {
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1099
   },
   "bond": {
-    "withBond": 310,
-    "noBond": 129,
+    "withBond": 311,
+    "noBond": 131,
     "medianBond": 30000,
     "maxBond": 10005000,
-    "totalBond": 61031825
+    "totalBond": 61027825
   },
   "chargesPerBooking": 4.3
 }
