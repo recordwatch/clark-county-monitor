@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T12:55:39",
+  "generatedAt": "2026-12-18T13:55:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1856,
-    "bookingsObserved": 1387,
+    "bookingsTracked": 1857,
+    "bookingsObserved": 1388,
     "releasesObserved": 1409,
-    "inCustody": 447,
-    "uniquePeople": 1740
+    "inCustody": 448,
+    "uniquePeople": 1741
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-18",
-      "booked": 15,
+      "booked": 17,
       "released": 9
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 347,
+      "count": 349,
       "pct": 4.4
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "CLS",
-      "count": 227,
-      "pct": 12.3,
+      "count": 228,
+      "pct": 12.4,
       "label": "CLS"
     },
     {
@@ -327,20 +327,20 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1346,
+      "count": 1351,
       "pct": 19.8,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 915,
-      "pct": 13.4,
+      "count": 908,
+      "pct": 13.3,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S3",
-      "count": 873,
-      "pct": 12.8,
+      "count": 878,
+      "pct": 12.9,
       "label": "Superior Court (S3)"
     },
     {
@@ -351,8 +351,8 @@
     },
     {
       "name": "S12",
-      "count": 618,
-      "pct": 9.1,
+      "count": 628,
+      "pct": 9.2,
       "label": "Superior Court (S12)"
     },
     {
@@ -362,16 +362,16 @@
       "label": "Superior Court (S8)"
     },
     {
-      "name": "D4",
-      "count": 237,
-      "pct": 3.5,
-      "label": "District Court (D4)"
-    },
-    {
       "name": "D3",
       "count": 235,
       "pct": 3.4,
       "label": "District Court (D3)"
+    },
+    {
+      "name": "D4",
+      "count": 235,
+      "pct": 3.4,
+      "label": "District Court (D4)"
     },
     {
       "name": "D1",
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3670,
+      "count": 3673,
       "pct": 46.4,
       "label": "Gross Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 27,
-      "pct": 6.4
+      "count": 28,
+      "pct": 6.6
     },
     {
       "name": "C",
@@ -467,7 +467,7 @@
     {
       "name": "D",
       "count": 35,
-      "pct": 8.3
+      "pct": 8.2
     },
     {
       "name": "E",
@@ -477,7 +477,7 @@
     {
       "name": "F",
       "count": 91,
-      "pct": 21.5
+      "pct": 21.4
     },
     {
       "name": "G",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4241,
+      "count": 4244,
       "pct": 53.6
     },
     {
@@ -521,7 +521,7 @@
     {
       "name": "BAIL BOND",
       "count": 1476,
-      "pct": 18.7
+      "pct": 18.6
     },
     {
       "name": "APPEAL BOND",
@@ -559,12 +559,12 @@
         "count": 105
       }
     ],
-    "currentMedianDaysHeld": 56.6,
-    "currentLongestDaysHeld": 1099.5
+    "currentMedianDaysHeld": 56.5,
+    "currentLongestDaysHeld": 1099.6
   },
   "bond": {
     "withBond": 317,
-    "noBond": 130,
+    "noBond": 131,
     "medianBond": 27500,
     "maxBond": 10005000,
     "totalBond": 61019825
