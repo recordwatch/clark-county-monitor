@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T02:55:22",
+  "generatedAt": "2026-12-19T03:25:40",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1874,
-    "bookingsObserved": 1405,
-    "releasesObserved": 1423,
+    "bookingsTracked": 1875,
+    "bookingsObserved": 1406,
+    "releasesObserved": 1424,
     "inCustody": 451,
     "uniquePeople": 1757
   },
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-19",
       "booked": 7,
-      "released": 0
+      "released": 1
     }
   ],
   "topCharges": [
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 895,
-      "pct": 48.1,
+      "count": 894,
+      "pct": 48,
       "label": "SO6"
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "CLS",
-      "count": 231,
-      "pct": 12.4,
+      "count": 232,
+      "pct": 12.5,
       "label": "CLS"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1277,
+      "count": 1278,
       "pct": 18.8,
       "label": "District Court (DARR)"
     },
@@ -351,14 +351,14 @@
     },
     {
       "name": "S12",
-      "count": 658,
+      "count": 659,
       "pct": 9.7,
       "label": "Superior Court (S12)"
     },
     {
       "name": "S8",
       "count": 621,
-      "pct": 9.2,
+      "pct": 9.1,
       "label": "Superior Court (S8)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3695,
+      "count": 3696,
       "pct": 46.5,
       "label": "Gross Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 29,
-      "pct": 6.8
+      "count": 30,
+      "pct": 7
     },
     {
       "name": "C",
@@ -503,14 +503,14 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1405,
+      "count": 1406,
       "pct": 100
     }
   ],
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4257,
+      "count": 4258,
       "pct": 53.5
     },
     {
@@ -530,13 +530,13 @@
     }
   ],
   "stay": {
-    "releasedCount": 1420,
+    "releasedCount": 1421,
     "medianDays": 2.5,
     "meanDays": 28.1,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 275
+        "count": 276
       },
       {
         "label": "1–3 days",
@@ -559,15 +559,15 @@
         "count": 105
       }
     ],
-    "currentMedianDaysHeld": 56.4,
+    "currentMedianDaysHeld": 56.3,
     "currentLongestDaysHeld": 1100.1
   },
   "bond": {
-    "withBond": 318,
-    "noBond": 133,
-    "medianBond": 29000,
+    "withBond": 317,
+    "noBond": 134,
+    "medianBond": 30000,
     "maxBond": 10005000,
-    "totalBond": 61217975
+    "totalBond": 61192975
   },
   "chargesPerBooking": 4.3
 }
