@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T11:40:43",
+  "generatedAt": "2026-12-19T11:55:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1877,
-    "bookingsObserved": 1408,
+    "bookingsTracked": 1878,
+    "bookingsObserved": 1409,
     "releasesObserved": 1424,
-    "inCustody": 453,
-    "uniquePeople": 1759
+    "inCustody": 454,
+    "uniquePeople": 1760
   },
   "bookingsByDay": [
     {
@@ -407,7 +407,7 @@
     },
     {
       "name": "FC",
-      "count": 1717,
+      "count": 1718,
       "pct": 21.6,
       "label": "Class C Felony"
     },
@@ -564,10 +564,10 @@
   },
   "bond": {
     "withBond": 318,
-    "noBond": 135,
+    "noBond": 136,
     "medianBond": 29000,
     "maxBond": 10005000,
     "totalBond": 61205475
   },
-  "chargesPerBooking": 4.3
+  "chargesPerBooking": 4.2
 }
