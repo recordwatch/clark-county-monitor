@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:55:22",
+  "generatedAt": "2026-12-19T04:55:24",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1876,
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4259,
+      "count": 4260,
       "pct": 53.5
     },
     {
