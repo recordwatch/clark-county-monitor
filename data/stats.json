@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:55:22",
+  "generatedAt": "2026-12-19T12:55:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1878,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-19",
-      "booked": 10,
+      "booked": 11,
       "released": 1
     }
   ],
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 32,
-      "pct": 7.4
+      "count": 33,
+      "pct": 7.7
     },
     {
       "name": "C",
@@ -477,17 +477,17 @@
     {
       "name": "F",
       "count": 94,
-      "pct": 21.9
+      "pct": 21.8
     },
     {
       "name": "G",
-      "count": 97,
-      "pct": 22.6
+      "count": 96,
+      "pct": 22.3
     },
     {
       "name": "H",
       "count": 17,
-      "pct": 4
+      "pct": 3.9
     },
     {
       "name": "JDH",
@@ -496,8 +496,8 @@
     },
     {
       "name": "M",
-      "count": 8,
-      "pct": 1.9
+      "count": 9,
+      "pct": 2.1
     }
   ],
   "releaseStatus": [
@@ -559,7 +559,7 @@
         "count": 105
       }
     ],
-    "currentMedianDaysHeld": 56.5,
+    "currentMedianDaysHeld": 56.4,
     "currentLongestDaysHeld": 1100.5
   },
   "bond": {
