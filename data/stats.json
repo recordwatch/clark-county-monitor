@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:04:09",
+  "generatedAt": "2026-12-18T16:55:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1860,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-18",
-      "booked": 19,
+      "booked": 20,
       "released": 9
     }
   ],
@@ -327,13 +327,13 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1346,
+      "count": 1343,
       "pct": 19.7,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 906,
+      "count": 905,
       "pct": 13.3,
       "label": "Superior Court (S9)"
     },
@@ -345,13 +345,13 @@
     },
     {
       "name": "S10",
-      "count": 763,
+      "count": 764,
       "pct": 11.2,
       "label": "Superior Court (S10)"
     },
     {
       "name": "S12",
-      "count": 633,
+      "count": 634,
       "pct": 9.3,
       "label": "Superior Court (S12)"
     },
@@ -387,7 +387,7 @@
     },
     {
       "name": "D5",
-      "count": 183,
+      "count": 186,
       "pct": 2.7,
       "label": "District Court (D5)"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 29,
-      "pct": 6.8
+      "count": 28,
+      "pct": 6.5
     },
     {
       "name": "C",
@@ -471,8 +471,8 @@
     },
     {
       "name": "E",
-      "count": 100,
-      "pct": 23.4
+      "count": 101,
+      "pct": 23.6
     },
     {
       "name": "F",
