@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:55:21",
+  "generatedAt": "2026-12-19T06:55:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1876,
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1279,
-      "pct": 18.8,
+      "count": 1284,
+      "pct": 18.9,
       "label": "District Court (DARR)"
     },
     {
@@ -559,15 +559,15 @@
         "count": 105
       }
     ],
-    "currentMedianDaysHeld": 56.3,
-    "currentLongestDaysHeld": 1100.2
+    "currentMedianDaysHeld": 56.4,
+    "currentLongestDaysHeld": 1100.3
   },
   "bond": {
     "withBond": 317,
     "noBond": 135,
     "medianBond": 30000,
     "maxBond": 10005000,
-    "totalBond": 61190975
+    "totalBond": 61197975
   },
   "chargesPerBooking": 4.2
 }
