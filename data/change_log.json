@@ -1,5 +1,38 @@
 [
   {
+    "id": "255803-20261218",
+    "cfn": "255803",
+    "name": "MILLER, JUNIOR R",
+    "bookedAt": "2026-12-18",
+    "location": "B",
+    "scheduledRelease": null,
+    "topCharge": "THEFT-1",
+    "charges": [
+      {
+        "description": "THEFT-1",
+        "rcw": "9A.56.030(2)",
+        "chargeNumber": "1",
+        "class": "FB",
+        "agency": "LAP",
+        "court": "SARR",
+        "courtDate": "2026-12-21T13:30:00",
+        "caseNumber": "NEWCHARGE",
+        "bailType": "NONE",
+        "bailAmount": null,
+        "releaseType": null
+      }
+    ],
+    "bondTotal": null,
+    "arrestingAgency": "LAP",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T23:55:23",
+    "releasedAt": null,
+    "releaseStatus": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "238017-20261218",
     "cfn": "238017",
     "name": "BENITES-JAKEZ, JOSE G",
@@ -241,7 +274,7 @@
     ],
     "bondTotal": null,
     "arrestingAgency": "WSP",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-18T17:55:24",
     "releasedAt": null,
@@ -504,7 +537,7 @@
     ],
     "bondTotal": 2000,
     "arrestingAgency": "VPD",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-18T12:42:51",
     "releasedAt": null,
@@ -1163,7 +1196,7 @@
         "chargeNumber": "3",
         "class": "FC",
         "agency": "VPD",
-        "court": "SARR",
+        "court": "S12",
         "courtDate": "2026-12-21T13:30:00",
         "caseNumber": "NEWCHARGE",
         "bailType": "NONE",
@@ -1173,7 +1206,7 @@
     ],
     "bondTotal": null,
     "arrestingAgency": "VPD",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-18T00:55:24",
     "releasedAt": null,
@@ -3239,7 +3272,7 @@
     ],
     "bondTotal": 12500,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-16T07:51:13",
     "releasedAt": null,
@@ -3482,7 +3515,7 @@
     ],
     "bondTotal": 8000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-16T00:55:25",
     "releasedAt": null,
@@ -3699,7 +3732,7 @@
     ],
     "bondTotal": null,
     "arrestingAgency": "WSP",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-15T18:55:19",
     "releasedAt": null,
@@ -5225,7 +5258,7 @@
     ],
     "bondTotal": null,
     "arrestingAgency": "VPD",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-14T15:55:18",
     "releasedAt": null,
@@ -5271,7 +5304,7 @@
     ],
     "bondTotal": null,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-14T15:55:18",
     "releasedAt": null,
@@ -6930,7 +6963,7 @@
     ],
     "bondTotal": null,
     "arrestingAgency": "VPD",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-12T17:55:17",
     "releasedAt": null,
@@ -9616,7 +9649,7 @@
     ],
     "bondTotal": 31000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-09T20:55:20",
     "releasedAt": null,
@@ -10120,7 +10153,7 @@
     ],
     "bondTotal": 50000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-09T14:55:18",
     "releasedAt": null,
@@ -16146,7 +16179,7 @@
     ],
     "bondTotal": 70000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-05T07:55:16",
     "releasedAt": null,
@@ -16526,7 +16559,7 @@
     ],
     "bondTotal": 5500,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-05T00:44:23",
     "releasedAt": null,
@@ -16894,7 +16927,7 @@
     ],
     "bondTotal": 600000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-04T18:55:17",
     "releasedAt": null,
@@ -17221,7 +17254,7 @@
     ],
     "bondTotal": null,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-04T15:55:15",
     "releasedAt": null,
@@ -19806,7 +19839,7 @@
     ],
     "bondTotal": null,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-02T15:55:18",
     "releasedAt": null,
@@ -20271,7 +20304,7 @@
         "courtDate": "2026-12-29T13:00:00",
         "caseNumber": "T01077142",
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "PTR"
       },
       {
@@ -20284,7 +20317,7 @@
         "courtDate": "2026-12-29T13:00:00",
         "caseNumber": "T01077142",
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "PTR"
       },
       {
@@ -20297,7 +20330,7 @@
         "courtDate": "2026-12-29T13:00:00",
         "caseNumber": "T01077142",
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "PTR"
       },
       {
@@ -20310,7 +20343,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20323,7 +20356,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20336,7 +20369,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20349,7 +20382,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20362,7 +20395,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20375,7 +20408,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20388,7 +20421,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20401,7 +20434,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20414,7 +20447,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20427,7 +20460,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20440,7 +20473,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20453,7 +20486,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20466,7 +20499,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20479,7 +20512,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20492,7 +20525,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20505,7 +20538,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20518,7 +20551,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20531,7 +20564,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20544,7 +20577,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20557,7 +20590,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20570,7 +20603,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20583,7 +20616,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20596,7 +20629,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20609,7 +20642,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20622,7 +20655,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20635,7 +20668,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20648,7 +20681,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20661,7 +20694,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20674,7 +20707,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20687,7 +20720,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20700,7 +20733,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20713,7 +20746,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20726,7 +20759,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20739,7 +20772,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20752,7 +20785,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20765,7 +20798,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20778,7 +20811,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20791,7 +20824,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20804,7 +20837,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20817,7 +20850,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20830,7 +20863,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20843,7 +20876,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20856,7 +20889,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20869,7 +20902,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20882,7 +20915,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20895,7 +20928,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20908,7 +20941,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20921,7 +20954,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20934,7 +20967,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20947,7 +20980,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20960,7 +20993,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20973,7 +21006,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20986,7 +21019,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -20999,7 +21032,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -21012,7 +21045,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -21025,7 +21058,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -21038,7 +21071,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -21051,7 +21084,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -21064,7 +21097,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -21077,7 +21110,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -21090,7 +21123,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -21103,7 +21136,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -21116,7 +21149,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -21129,7 +21162,7 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       },
       {
@@ -21142,13 +21175,13 @@
         "courtDate": null,
         "caseNumber": null,
         "bailType": "NONE",
-        "bailAmount": 1000,
+        "bailAmount": null,
         "releaseType": "NF"
       }
     ],
-    "bondTotal": 68000,
+    "bondTotal": null,
     "arrestingAgency": "TRB",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-02T09:55:22",
     "releasedAt": null,
@@ -21214,7 +21247,7 @@
     ],
     "bondTotal": null,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-02T09:55:22",
     "releasedAt": null,
@@ -21417,14 +21450,14 @@
         "court": "DARR",
         "courtDate": "2026-12-18T13:00:00",
         "caseNumber": "27429V",
-        "bailType": "BAIL BOND",
-        "bailAmount": 500,
-        "releaseType": null
+        "bailType": "NONE",
+        "bailAmount": null,
+        "releaseType": "TS"
       }
     ],
-    "bondTotal": 500,
+    "bondTotal": null,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-02T00:55:19",
     "releasedAt": null,
@@ -21549,7 +21582,7 @@
     ],
     "bondTotal": null,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-01T19:55:16",
     "releasedAt": null,
@@ -21765,7 +21798,7 @@
     ],
     "bondTotal": 20000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-12-01T15:55:17",
     "releasedAt": null,
@@ -34297,7 +34330,7 @@
     ],
     "bondTotal": 30000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-11-20T08:55:18",
     "releasedAt": null,
@@ -34487,7 +34520,7 @@
     ],
     "bondTotal": 5000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-11-20T07:55:17",
     "releasedAt": null,
@@ -34835,7 +34868,7 @@
     ],
     "bondTotal": 75000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-11-19T21:55:18",
     "releasedAt": null,
@@ -71366,7 +71399,7 @@
     ],
     "bondTotal": 7500,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-22T15:55:16",
     "releasedAt": null,
@@ -71830,7 +71863,7 @@
     ],
     "bondTotal": 150500,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-22T11:55:16",
     "releasedAt": null,
@@ -72465,7 +72498,7 @@
     ],
     "bondTotal": 500000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-21T22:55:16",
     "releasedAt": null,
@@ -72806,7 +72839,7 @@
     ],
     "bondTotal": null,
     "arrestingAgency": "DOC",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-21T11:55:17",
     "releasedAt": null,
@@ -73276,7 +73309,7 @@
     ],
     "bondTotal": 750000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-21T08:55:17",
     "releasedAt": null,
@@ -74191,7 +74224,7 @@
     ],
     "bondTotal": 250000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-20T18:55:18",
     "releasedAt": null,
@@ -74900,7 +74933,7 @@
     ],
     "bondTotal": 50000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-20T09:55:18",
     "releasedAt": null,
@@ -75430,7 +75463,7 @@
     ],
     "bondTotal": 65000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-19T23:55:17",
     "releasedAt": null,
@@ -75492,11 +75525,11 @@
         "chargeNumber": "4",
         "class": "FB",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "BAIL BOND",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -75505,11 +75538,11 @@
         "chargeNumber": "5",
         "class": "FB",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -75518,11 +75551,11 @@
         "chargeNumber": "6",
         "class": "FC",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -75531,11 +75564,11 @@
         "chargeNumber": "7",
         "class": "FC",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -75544,11 +75577,11 @@
         "chargeNumber": "8",
         "class": "FC",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -75557,11 +75590,11 @@
         "chargeNumber": "9",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -75596,11 +75629,11 @@
         "chargeNumber": "12",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -75609,11 +75642,11 @@
         "chargeNumber": "13",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -75622,11 +75655,11 @@
         "chargeNumber": "14",
         "class": "M",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -75635,11 +75668,11 @@
         "chargeNumber": "15",
         "class": "FB",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -75648,11 +75681,11 @@
         "chargeNumber": "16",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -75661,11 +75694,11 @@
         "chargeNumber": "17",
         "class": "FB",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -75986,11 +76019,11 @@
         "chargeNumber": "42",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -75999,11 +76032,11 @@
         "chargeNumber": "43",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76012,11 +76045,11 @@
         "chargeNumber": "44",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76025,11 +76058,11 @@
         "chargeNumber": "45",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76038,11 +76071,11 @@
         "chargeNumber": "46",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76051,11 +76084,11 @@
         "chargeNumber": "47",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76064,11 +76097,11 @@
         "chargeNumber": "48",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76077,11 +76110,11 @@
         "chargeNumber": "49",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76090,11 +76123,11 @@
         "chargeNumber": "50",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76103,11 +76136,11 @@
         "chargeNumber": "51",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76116,11 +76149,11 @@
         "chargeNumber": "52",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76129,11 +76162,11 @@
         "chargeNumber": "53",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76142,11 +76175,11 @@
         "chargeNumber": "54",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76155,11 +76188,11 @@
         "chargeNumber": "55",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76168,11 +76201,11 @@
         "chargeNumber": "56",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76181,11 +76214,11 @@
         "chargeNumber": "57",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76194,11 +76227,11 @@
         "chargeNumber": "58",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76207,11 +76240,11 @@
         "chargeNumber": "59",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76220,11 +76253,11 @@
         "chargeNumber": "60",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76233,11 +76266,11 @@
         "chargeNumber": "61",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76246,11 +76279,11 @@
         "chargeNumber": "62",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76259,11 +76292,11 @@
         "chargeNumber": "63",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76272,11 +76305,11 @@
         "chargeNumber": "64",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76285,11 +76318,11 @@
         "chargeNumber": "65",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
         "caseNumber": "26-1-01930-06",
         "bailType": "COMBINED",
-        "bailAmount": 100000,
+        "bailAmount": 110000,
         "releaseType": null
       },
       {
@@ -76297,18 +76330,18 @@
         "rcw": "9A.72.120(2)",
         "chargeNumber": "66",
         "class": "FC",
-        "agency": "CLS",
-        "court": "S3",
-        "courtDate": "2026-12-18T13:30:00",
-        "caseNumber": "NEWCHARGE",
-        "bailType": "NONE",
-        "bailAmount": null,
+        "agency": "SO6",
+        "court": "S8",
+        "courtDate": "2026-12-23T09:00:00",
+        "caseNumber": "26-1-01930-06",
+        "bailType": "COMBINED",
+        "bailAmount": 110000,
         "releaseType": null
       }
     ],
-    "bondTotal": 100000,
+    "bondTotal": 110000,
     "arrestingAgency": "CLS",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-19T20:55:17",
     "releasedAt": null,
@@ -77461,7 +77494,7 @@
     ],
     "bondTotal": 20000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-19T00:55:15",
     "releasedAt": null,
@@ -77839,7 +77872,7 @@
     ],
     "bondTotal": 116000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-18T22:39:34",
     "releasedAt": null,
@@ -90601,8 +90634,8 @@
         "chargeNumber": "1",
         "class": "FB",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T09:00:00",
+        "court": "S12",
+        "courtDate": "2026-12-21T09:00:00",
         "caseNumber": "26-1-02378-06",
         "bailType": "BAIL BOND",
         "bailAmount": 15000,
@@ -90614,8 +90647,8 @@
         "chargeNumber": "2",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T09:00:00",
+        "court": "S12",
+        "courtDate": "2026-12-21T09:00:00",
         "caseNumber": "26-1-02378-06",
         "bailType": "COMBINED",
         "bailAmount": 15000,
@@ -90627,8 +90660,8 @@
         "chargeNumber": "3",
         "class": "GM",
         "agency": "SO6",
-        "court": "S3",
-        "courtDate": "2026-12-18T09:00:00",
+        "court": "S12",
+        "courtDate": "2026-12-21T09:00:00",
         "caseNumber": "26-1-02378-06",
         "bailType": "COMBINED",
         "bailAmount": 15000,
@@ -90637,7 +90670,7 @@
     ],
     "bondTotal": 15000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -90794,7 +90827,7 @@
     ],
     "bondTotal": 2000,
     "arrestingAgency": "VPD",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -91423,7 +91456,7 @@
     ],
     "bondTotal": 40000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -91495,7 +91528,7 @@
     ],
     "bondTotal": null,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -91764,7 +91797,7 @@
     ],
     "bondTotal": 600000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -92196,7 +92229,7 @@
     ],
     "bondTotal": 200000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -92504,7 +92537,7 @@
     ],
     "bondTotal": null,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T17:55:24",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -107035,7 +107068,7 @@
     ],
     "bondTotal": null,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -107133,7 +107166,7 @@
     ],
     "bondTotal": 1000000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -107257,7 +107290,7 @@
     ],
     "bondTotal": null,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -107355,7 +107388,7 @@
     ],
     "bondTotal": null,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -107388,7 +107421,7 @@
     ],
     "bondTotal": null,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -107486,7 +107519,7 @@
     ],
     "bondTotal": null,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -121651,7 +121684,7 @@
     ],
     "bondTotal": 120000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -121697,7 +121730,7 @@
     ],
     "bondTotal": 1000000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -121933,7 +121966,7 @@
     ],
     "bondTotal": null,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -122031,7 +122064,7 @@
     ],
     "bondTotal": 2500,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -122155,7 +122188,7 @@
     ],
     "bondTotal": 20000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -122670,7 +122703,7 @@
     ],
     "bondTotal": 200000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -122716,7 +122749,7 @@
     ],
     "bondTotal": 300000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -134843,7 +134876,7 @@
     ],
     "bondTotal": 500000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -134967,7 +135000,7 @@
     ],
     "bondTotal": 20000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -135293,7 +135326,7 @@
     ],
     "bondTotal": 500000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -135495,7 +135528,7 @@
     ],
     "bondTotal": 500000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -135567,7 +135600,7 @@
     ],
     "bondTotal": 300000,
     "arrestingAgency": "SO6",
-    "chargesCheckedAt": "2026-12-18T16:55:23",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
     "status": "in_custody",
     "firstSeen": "2026-10-10T18:32:10",
     "releasedAt": null,
@@ -139668,6 +139701,65 @@
     "releaseStatus": null,
     "releaseSource": null,
     "baseline": true
+  },
+  {
+    "id": "252237-seen20261218",
+    "cfn": "252237",
+    "name": "MANN, CHELSEA CATHLEEN",
+    "bookedAt": null,
+    "location": "B",
+    "scheduledRelease": null,
+    "topCharge": "VEHICLE PROWLING-2",
+    "charges": [
+      {
+        "description": "VEHICLE PROWLING-2",
+        "rcw": "9A.52.100(2)",
+        "chargeNumber": "1",
+        "class": "GM",
+        "agency": "CLS",
+        "court": "DARR",
+        "courtDate": "2026-12-21T13:00:00",
+        "caseNumber": "5A0869286",
+        "bailType": "BAIL BOND",
+        "bailAmount": 2000,
+        "releaseType": null
+      },
+      {
+        "description": "VEHICLE PROWLING-2",
+        "rcw": "9A.52.100(2)",
+        "chargeNumber": "2",
+        "class": "M",
+        "agency": "CLS",
+        "court": "DARR",
+        "courtDate": "2026-12-21T13:00:00",
+        "caseNumber": "5A0869286",
+        "bailType": "BAIL BOND",
+        "bailAmount": 2000,
+        "releaseType": null
+      },
+      {
+        "description": "THEFT-3",
+        "rcw": "9A.56.050(2)",
+        "chargeNumber": "3",
+        "class": "GM",
+        "agency": "CLS",
+        "court": "DARR",
+        "courtDate": "2026-12-21T13:00:00",
+        "caseNumber": "5A0869286",
+        "bailType": "BAIL BOND",
+        "bailAmount": 500,
+        "releaseType": null
+      }
+    ],
+    "bondTotal": 4500,
+    "arrestingAgency": "CLS",
+    "chargesCheckedAt": "2026-12-18T23:55:23",
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T23:55:23",
+    "releasedAt": null,
+    "releaseStatus": null,
+    "releaseSource": null,
+    "baseline": false
   },
   {
     "id": "228235-seen20261217",
