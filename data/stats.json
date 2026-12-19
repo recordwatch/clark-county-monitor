@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T13:55:23",
+  "generatedAt": "2026-12-19T14:44:00",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1879,
-    "bookingsObserved": 1410,
+    "bookingsTracked": 1880,
+    "bookingsObserved": 1411,
     "releasesObserved": 1424,
-    "inCustody": 455,
-    "uniquePeople": 1761
+    "inCustody": 456,
+    "uniquePeople": 1762
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-19",
-      "booked": 12,
+      "booked": 13,
       "released": 1
     }
   ],
@@ -173,8 +173,8 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 355,
-      "pct": 4.4
+      "count": 356,
+      "pct": 4.5
     },
     {
       "name": "THEFT-3",
@@ -283,8 +283,8 @@
     },
     {
       "name": "WSP",
-      "count": 75,
-      "pct": 4,
+      "count": 76,
+      "pct": 4.1,
       "label": "Washington State Patrol"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3701,
+      "count": 3702,
       "pct": 46.5,
       "label": "Gross Misdemeanor"
     },
@@ -456,13 +456,13 @@
     },
     {
       "name": "B",
-      "count": 34,
-      "pct": 7.9
+      "count": 28,
+      "pct": 6.5
     },
     {
       "name": "C",
-      "count": 32,
-      "pct": 7.4
+      "count": 33,
+      "pct": 7.6
     },
     {
       "name": "D",
@@ -471,18 +471,18 @@
     },
     {
       "name": "E",
-      "count": 99,
-      "pct": 22.9
+      "count": 103,
+      "pct": 23.8
     },
     {
       "name": "F",
-      "count": 94,
-      "pct": 21.8
+      "count": 95,
+      "pct": 21.9
     },
     {
       "name": "G",
-      "count": 97,
-      "pct": 22.5
+      "count": 98,
+      "pct": 22.6
     },
     {
       "name": "H",
@@ -497,7 +497,7 @@
     {
       "name": "M",
       "count": 8,
-      "pct": 1.9
+      "pct": 1.8
     }
   ],
   "releaseStatus": [
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4263,
+      "count": 4264,
       "pct": 53.5
     },
     {
@@ -559,12 +559,12 @@
         "count": 105
       }
     ],
-    "currentMedianDaysHeld": 56.5,
+    "currentMedianDaysHeld": 56.3,
     "currentLongestDaysHeld": 1100.6
   },
   "bond": {
     "withBond": 319,
-    "noBond": 136,
+    "noBond": 137,
     "medianBond": 28000,
     "maxBond": 10005000,
     "totalBond": 61206475
