@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-19T17:55:23",
+  "generatedAt": "2026-12-19T18:55:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1882,
-    "bookingsObserved": 1413,
+    "bookingsTracked": 1883,
+    "bookingsObserved": 1414,
     "releasesObserved": 1426,
-    "inCustody": 456,
+    "inCustody": 457,
     "uniquePeople": 1764
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-19",
-      "booked": 15,
+      "booked": 16,
       "released": 3
     }
   ],
@@ -183,7 +183,7 @@
     },
     {
       "name": "PROTECTION ORDER VIOL PREV CONVICTI",
-      "count": 237,
+      "count": 238,
       "pct": 3
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "SO6",
       "count": 894,
-      "pct": 47.9,
+      "pct": 47.8,
       "label": "SO6"
     },
     {
@@ -277,7 +277,7 @@
     },
     {
       "name": "CLS",
-      "count": 233,
+      "count": 234,
       "pct": 12.5,
       "label": "CLS"
     },
@@ -407,7 +407,7 @@
     },
     {
       "name": "FC",
-      "count": 1718,
+      "count": 1719,
       "pct": 21.6,
       "label": "Class C Felony"
     },
@@ -456,13 +456,13 @@
     },
     {
       "name": "B",
-      "count": 28,
-      "pct": 6.5
+      "count": 29,
+      "pct": 6.7
     },
     {
       "name": "C",
       "count": 34,
-      "pct": 7.9
+      "pct": 7.8
     },
     {
       "name": "D",
@@ -472,12 +472,12 @@
     {
       "name": "E",
       "count": 102,
-      "pct": 23.6
+      "pct": 23.5
     },
     {
       "name": "F",
       "count": 96,
-      "pct": 22.2
+      "pct": 22.1
     },
     {
       "name": "G",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4266,
+      "count": 4267,
       "pct": 53.6
     },
     {
@@ -560,11 +560,11 @@
       }
     ],
     "currentMedianDaysHeld": 56.2,
-    "currentLongestDaysHeld": 1100.7
+    "currentLongestDaysHeld": 1100.8
   },
   "bond": {
     "withBond": 318,
-    "noBond": 138,
+    "noBond": 139,
     "medianBond": 29000,
     "maxBond": 10005000,
     "totalBond": 61205475
