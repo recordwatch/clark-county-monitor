@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T21:55:23",
+  "generatedAt": "2026-12-19T22:55:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1887,
-    "bookingsObserved": 1418,
+    "bookingsTracked": 1888,
+    "bookingsObserved": 1419,
     "releasesObserved": 1426,
-    "inCustody": 461,
-    "uniquePeople": 1768
+    "inCustody": 462,
+    "uniquePeople": 1769
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-19",
-      "booked": 20,
+      "booked": 21,
       "released": 3
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "PROTECTION ORDER VIOLATION",
       "count": 787,
-      "pct": 9.9
+      "pct": 9.8
     },
     {
       "name": "ASSAULT-4 - DV",
@@ -266,7 +266,7 @@
     {
       "name": "SO6",
       "count": 894,
-      "pct": 47.8,
+      "pct": 47.7,
       "label": "SO6"
     },
     {
@@ -277,7 +277,7 @@
     },
     {
       "name": "CLS",
-      "count": 235,
+      "count": 236,
       "pct": 12.6,
       "label": "CLS"
     },
@@ -328,7 +328,7 @@
     {
       "name": "DARR",
       "count": 1289,
-      "pct": 19,
+      "pct": 18.9,
       "label": "District Court (DARR)"
     },
     {
@@ -407,13 +407,13 @@
     },
     {
       "name": "FC",
-      "count": 1720,
+      "count": 1721,
       "pct": 21.6,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1127,
+      "count": 1128,
       "pct": 14.2,
       "label": "Class B Felony"
     },
@@ -452,12 +452,12 @@
     {
       "name": "A",
       "count": 16,
-      "pct": 3.7
+      "pct": 3.6
     },
     {
       "name": "B",
-      "count": 25,
-      "pct": 5.7
+      "count": 26,
+      "pct": 5.9
     },
     {
       "name": "C",
@@ -472,7 +472,7 @@
     {
       "name": "E",
       "count": 102,
-      "pct": 23.3
+      "pct": 23.2
     },
     {
       "name": "F",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4270,
+      "count": 4272,
       "pct": 53.6
     },
     {
@@ -559,12 +559,12 @@
         "count": 105
       }
     ],
-    "currentMedianDaysHeld": 55.8,
-    "currentLongestDaysHeld": 1100.9
+    "currentMedianDaysHeld": 55.9,
+    "currentLongestDaysHeld": 1101
   },
   "bond": {
     "withBond": 318,
-    "noBond": 143,
+    "noBond": 144,
     "medianBond": 29000,
     "maxBond": 10005000,
     "totalBond": 61205475
