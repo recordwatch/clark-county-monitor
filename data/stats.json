@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T13:55:22",
+  "generatedAt": "2026-12-20T14:05:53",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1897,
-    "bookingsObserved": 1428,
+    "bookingsTracked": 1898,
+    "bookingsObserved": 1429,
     "releasesObserved": 1430,
-    "inCustody": 467,
+    "inCustody": 468,
     "uniquePeople": 1777
   },
   "bookingsByDay": [
@@ -413,7 +413,7 @@
     },
     {
       "name": "FB",
-      "count": 1129,
+      "count": 1131,
       "pct": 14.2,
       "label": "Class B Felony"
     },
@@ -569,7 +569,7 @@
   },
   "bond": {
     "withBond": 319,
-    "noBond": 148,
+    "noBond": 149,
     "medianBond": 28000,
     "maxBond": 10005000,
     "totalBond": 61214475
