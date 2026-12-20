@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T03:55:22",
+  "generatedAt": "2026-12-20T04:55:24",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1894,
-    "bookingsObserved": 1425,
+    "bookingsTracked": 1895,
+    "bookingsObserved": 1426,
     "releasesObserved": 1427,
-    "inCustody": 467,
-    "uniquePeople": 1774
+    "inCustody": 468,
+    "uniquePeople": 1775
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-20",
-      "booked": 5,
+      "booked": 6,
       "released": 0
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 358,
+      "count": 359,
       "pct": 4.5
     },
     {
@@ -272,7 +272,7 @@
     {
       "name": "VPD",
       "count": 497,
-      "pct": 26.5,
+      "pct": 26.4,
       "label": "Vancouver Police"
     },
     {
@@ -283,7 +283,7 @@
     },
     {
       "name": "WSP",
-      "count": 77,
+      "count": 78,
       "pct": 4.1,
       "label": "Washington State Patrol"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1293,
+      "count": 1294,
       "pct": 19,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3708,
+      "count": 3709,
       "pct": 46.5,
       "label": "Gross Misdemeanor"
     },
@@ -451,8 +451,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 16,
-      "pct": 3.6
+      "count": 17,
+      "pct": 3.8
     },
     {
       "name": "B",
@@ -482,7 +482,7 @@
     {
       "name": "G",
       "count": 103,
-      "pct": 23.2
+      "pct": 23.1
     },
     {
       "name": "H",
@@ -492,12 +492,12 @@
     {
       "name": "IR",
       "count": 2,
-      "pct": 0.5
+      "pct": 0.4
     },
     {
       "name": "JDH",
       "count": 2,
-      "pct": 0.5
+      "pct": 0.4
     },
     {
       "name": "M",
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4276,
+      "count": 4277,
       "pct": 53.6
     },
     {
@@ -569,7 +569,7 @@
   },
   "bond": {
     "withBond": 319,
-    "noBond": 148,
+    "noBond": 149,
     "medianBond": 28000,
     "maxBond": 10005000,
     "totalBond": 61219975
