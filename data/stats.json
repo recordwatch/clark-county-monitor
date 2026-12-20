@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-19T23:55:24",
+  "generatedAt": "2026-12-20T00:55:24",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1889,
-    "bookingsObserved": 1420,
+    "bookingsTracked": 1890,
+    "bookingsObserved": 1421,
     "releasesObserved": 1427,
-    "inCustody": 462,
-    "uniquePeople": 1770
+    "inCustody": 463,
+    "uniquePeople": 1771
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-20",
-      "booked": 23,
-      "released": 27
-    },
     {
       "date": "2026-11-21",
       "booked": 11,
@@ -158,6 +153,11 @@
       "date": "2026-12-19",
       "booked": 22,
       "released": 4
+    },
+    {
+      "date": "2026-12-20",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -168,8 +168,8 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 443,
-      "pct": 5.5
+      "count": 444,
+      "pct": 5.6
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
@@ -271,7 +271,7 @@
     },
     {
       "name": "VPD",
-      "count": 493,
+      "count": 494,
       "pct": 26.3,
       "label": "Vancouver Police"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1290,
+      "count": 1291,
       "pct": 19,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3706,
+      "count": 3707,
       "pct": 46.5,
       "label": "Gross Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 27,
-      "pct": 6.2
+      "count": 26,
+      "pct": 5.9
     },
     {
       "name": "C",
@@ -471,18 +471,18 @@
     },
     {
       "name": "E",
-      "count": 102,
-      "pct": 23.2
+      "count": 104,
+      "pct": 23.6
     },
     {
       "name": "F",
       "count": 96,
-      "pct": 21.9
+      "pct": 21.8
     },
     {
       "name": "G",
       "count": 103,
-      "pct": 23.5
+      "pct": 23.4
     },
     {
       "name": "H",
@@ -497,7 +497,7 @@
     {
       "name": "M",
       "count": 9,
-      "pct": 2.1
+      "pct": 2
     }
   ],
   "releaseStatus": [
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4273,
+      "count": 4274,
       "pct": 53.6
     },
     {
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 317,
-    "noBond": 145,
+    "noBond": 146,
     "medianBond": 30000,
     "maxBond": 10005000,
     "totalBond": 61203975
