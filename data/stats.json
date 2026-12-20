@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T19:55:23",
+  "generatedAt": "2026-12-19T20:55:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1885,
-    "bookingsObserved": 1416,
+    "bookingsTracked": 1887,
+    "bookingsObserved": 1418,
     "releasesObserved": 1426,
-    "inCustody": 459,
-    "uniquePeople": 1766
+    "inCustody": 461,
+    "uniquePeople": 1768
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-19",
-      "booked": 16,
+      "booked": 18,
       "released": 3
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 442,
+      "count": 443,
       "pct": 5.5
     },
     {
@@ -248,7 +248,7 @@
     },
     {
       "name": "ASSAULT-3",
-      "count": 98,
+      "count": 99,
       "pct": 1.2
     },
     {
@@ -271,7 +271,7 @@
     },
     {
       "name": "VPD",
-      "count": 492,
+      "count": 493,
       "pct": 26.3,
       "label": "Vancouver Police"
     },
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1288,
-      "pct": 18.9,
+      "count": 1289,
+      "pct": 19,
       "label": "District Court (DARR)"
     },
     {
@@ -401,13 +401,13 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3704,
+      "count": 3705,
       "pct": 46.5,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1719,
+      "count": 1720,
       "pct": 21.6,
       "label": "Class C Felony"
     },
@@ -420,7 +420,7 @@
     {
       "name": "M",
       "count": 856,
-      "pct": 10.8,
+      "pct": 10.7,
       "label": "Misdemeanor"
     },
     {
@@ -451,13 +451,13 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 15,
-      "pct": 3.4
+      "count": 16,
+      "pct": 3.7
     },
     {
       "name": "B",
-      "count": 26,
-      "pct": 6
+      "count": 27,
+      "pct": 6.2
     },
     {
       "name": "C",
@@ -472,17 +472,17 @@
     {
       "name": "E",
       "count": 102,
-      "pct": 23.4
+      "pct": 23.3
     },
     {
       "name": "F",
       "count": 96,
-      "pct": 22
+      "pct": 21.9
     },
     {
       "name": "G",
       "count": 102,
-      "pct": 23.4
+      "pct": 23.3
     },
     {
       "name": "H",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4269,
+      "count": 4270,
       "pct": 53.6
     },
     {
@@ -560,11 +560,11 @@
       }
     ],
     "currentMedianDaysHeld": 55.9,
-    "currentLongestDaysHeld": 1100.8
+    "currentLongestDaysHeld": 1100.9
   },
   "bond": {
     "withBond": 318,
-    "noBond": 141,
+    "noBond": 143,
     "medianBond": 29000,
     "maxBond": 10005000,
     "totalBond": 61205475
