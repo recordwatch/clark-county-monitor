@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T08:55:20",
+  "generatedAt": "2026-12-20T09:55:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1896,
-    "bookingsObserved": 1427,
+    "bookingsTracked": 1897,
+    "bookingsObserved": 1428,
     "releasesObserved": 1428,
-    "inCustody": 468,
-    "uniquePeople": 1776
+    "inCustody": 469,
+    "uniquePeople": 1777
   },
   "bookingsByDay": [
     {
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 444,
+      "count": 445,
       "pct": 5.6
     },
     {
@@ -189,7 +189,7 @@
     {
       "name": "ASSAULT-4",
       "count": 204,
-      "pct": 2.6
+      "pct": 2.5
     },
     {
       "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
@@ -199,12 +199,12 @@
     {
       "name": "UNLAWFUL CAMPING",
       "count": 180,
-      "pct": 2.3
+      "pct": 2.2
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
       "count": 156,
-      "pct": 2
+      "pct": 1.9
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
@@ -214,7 +214,7 @@
     {
       "name": "PROTECTION ORDER VIO RESIDENCE,WORKPLACE, DAYCARE",
       "count": 140,
-      "pct": 1.8
+      "pct": 1.7
     },
     {
       "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
@@ -224,7 +224,7 @@
     {
       "name": "ASSAULT-2 -DV",
       "count": 124,
-      "pct": 1.6
+      "pct": 1.5
     },
     {
       "name": "RESISTING ARREST",
@@ -272,12 +272,12 @@
     {
       "name": "VPD",
       "count": 496,
-      "pct": 26.4,
+      "pct": 26.3,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
-      "count": 237,
+      "count": 238,
       "pct": 12.6,
       "label": "CLS"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1295,
+      "count": 1296,
       "pct": 19,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3709,
+      "count": 3710,
       "pct": 46.5,
       "label": "Gross Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 27,
-      "pct": 6.1
+      "count": 28,
+      "pct": 6.3
     },
     {
       "name": "C",
@@ -472,12 +472,12 @@
     {
       "name": "E",
       "count": 104,
-      "pct": 23.4
+      "pct": 23.3
     },
     {
       "name": "F",
       "count": 96,
-      "pct": 21.6
+      "pct": 21.5
     },
     {
       "name": "G",
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4278,
+      "count": 4279,
       "pct": 53.6
     },
     {
@@ -569,7 +569,7 @@
   },
   "bond": {
     "withBond": 320,
-    "noBond": 148,
+    "noBond": 149,
     "medianBond": 27750,
     "maxBond": 10005000,
     "totalBond": 61220475
