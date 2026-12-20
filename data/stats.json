@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T22:55:23",
+  "generatedAt": "2026-12-19T23:32:14",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1888,
-    "bookingsObserved": 1419,
-    "releasesObserved": 1426,
+    "bookingsTracked": 1889,
+    "bookingsObserved": 1420,
+    "releasesObserved": 1427,
     "inCustody": 462,
-    "uniquePeople": 1769
+    "uniquePeople": 1770
   },
   "bookingsByDay": [
     {
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-19",
       "booked": 21,
-      "released": 3
+      "released": 4
     }
   ],
   "topCharges": [
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 356,
+      "count": 357,
       "pct": 4.5
     },
     {
@@ -307,7 +307,7 @@
     },
     {
       "name": "RPD",
-      "count": 20,
+      "count": 21,
       "pct": 1.1,
       "label": "RPD"
     },
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1289,
-      "pct": 18.9,
+      "count": 1290,
+      "pct": 19,
       "label": "District Court (DARR)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3705,
+      "count": 3706,
       "pct": 46.5,
       "label": "Gross Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 26,
-      "pct": 5.9
+      "count": 27,
+      "pct": 6.2
     },
     {
       "name": "C",
@@ -476,8 +476,8 @@
     },
     {
       "name": "F",
-      "count": 97,
-      "pct": 22.1
+      "count": 96,
+      "pct": 21.9
     },
     {
       "name": "G",
@@ -503,14 +503,14 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1408,
+      "count": 1409,
       "pct": 100
     }
   ],
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4272,
+      "count": 4273,
       "pct": 53.6
     },
     {
@@ -530,7 +530,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 1423,
+    "releasedCount": 1424,
     "medianDays": 2.5,
     "meanDays": 28,
     "buckets": [
@@ -540,7 +540,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 520
+        "count": 521
       },
       {
         "label": "3–7 days",
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1101
   },
   "bond": {
-    "withBond": 318,
-    "noBond": 144,
-    "medianBond": 29000,
+    "withBond": 317,
+    "noBond": 145,
+    "medianBond": 30000,
     "maxBond": 10005000,
-    "totalBond": 61205475
+    "totalBond": 61203975
   },
   "chargesPerBooking": 4.2
 }
