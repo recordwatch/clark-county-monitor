@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T17:55:23",
+  "generatedAt": "2026-12-20T18:55:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1898,
-    "bookingsObserved": 1429,
+    "bookingsTracked": 1899,
+    "bookingsObserved": 1430,
     "releasesObserved": 1431,
-    "inCustody": 467,
+    "inCustody": 468,
     "uniquePeople": 1777
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-20",
-      "booked": 9,
+      "booked": 10,
       "released": 4
     }
   ],
@@ -248,7 +248,7 @@
     },
     {
       "name": "ASSAULT-3",
-      "count": 99,
+      "count": 100,
       "pct": 1.2
     },
     {
@@ -271,8 +271,8 @@
     },
     {
       "name": "VPD",
-      "count": 496,
-      "pct": 26.3,
+      "count": 497,
+      "pct": 26.4,
       "label": "Vancouver Police"
     },
     {
@@ -401,19 +401,19 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3710,
+      "count": 3711,
       "pct": 46.5,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1722,
+      "count": 1723,
       "pct": 21.6,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1131,
+      "count": 1135,
       "pct": 14.2,
       "label": "Class B Felony"
     },
@@ -461,13 +461,13 @@
     },
     {
       "name": "C",
-      "count": 37,
-      "pct": 8.3
+      "count": 38,
+      "pct": 8.5
     },
     {
       "name": "D",
       "count": 34,
-      "pct": 7.7
+      "pct": 7.6
     },
     {
       "name": "E",
@@ -477,7 +477,7 @@
     {
       "name": "F",
       "count": 95,
-      "pct": 21.4
+      "pct": 21.3
     },
     {
       "name": "G",
@@ -487,12 +487,12 @@
     {
       "name": "H",
       "count": 18,
-      "pct": 4.1
+      "pct": 4
     },
     {
       "name": "JDH",
       "count": 2,
-      "pct": 0.5
+      "pct": 0.4
     },
     {
       "name": "M",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4279,
+      "count": 4285,
       "pct": 53.6
     },
     {
@@ -560,11 +560,11 @@
       }
     ],
     "currentMedianDaysHeld": 55.1,
-    "currentLongestDaysHeld": 1101.7
+    "currentLongestDaysHeld": 1101.8
   },
   "bond": {
     "withBond": 319,
-    "noBond": 148,
+    "noBond": 149,
     "medianBond": 28000,
     "maxBond": 10005000,
     "totalBond": 61214475
