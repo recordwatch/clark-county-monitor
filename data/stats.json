@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T19:55:26",
+  "generatedAt": "2026-12-20T20:55:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1900,
-    "bookingsObserved": 1431,
+    "bookingsTracked": 1901,
+    "bookingsObserved": 1432,
     "releasesObserved": 1431,
-    "inCustody": 469,
-    "uniquePeople": 1778
+    "inCustody": 470,
+    "uniquePeople": 1779
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-20",
-      "booked": 11,
+      "booked": 12,
       "released": 4
     }
   ],
@@ -188,8 +188,8 @@
     },
     {
       "name": "ASSAULT-4",
-      "count": 204,
-      "pct": 2.5
+      "count": 205,
+      "pct": 2.6
     },
     {
       "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
@@ -277,8 +277,8 @@
     },
     {
       "name": "CLS",
-      "count": 238,
-      "pct": 12.6,
+      "count": 239,
+      "pct": 12.7,
       "label": "CLS"
     },
     {
@@ -401,13 +401,13 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3712,
+      "count": 3713,
       "pct": 46.5,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1723,
+      "count": 1724,
       "pct": 21.6,
       "label": "Class C Felony"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 25,
-      "pct": 5.6
+      "count": 26,
+      "pct": 5.8
     },
     {
       "name": "C",
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1491,
+      "count": 1493,
       "pct": 18.7
     },
     {
@@ -559,15 +559,15 @@
         "count": 105
       }
     ],
-    "currentMedianDaysHeld": 55,
-    "currentLongestDaysHeld": 1101.8
+    "currentMedianDaysHeld": 54.8,
+    "currentLongestDaysHeld": 1101.9
   },
   "bond": {
-    "withBond": 319,
+    "withBond": 320,
     "noBond": 150,
-    "medianBond": 28000,
+    "medianBond": 27750,
     "maxBond": 10005000,
-    "totalBond": 61214475
+    "totalBond": 61217475
   },
   "chargesPerBooking": 4.2
 }
