@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T18:55:23",
+  "generatedAt": "2026-12-20T19:55:26",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1899,
-    "bookingsObserved": 1430,
+    "bookingsTracked": 1900,
+    "bookingsObserved": 1431,
     "releasesObserved": 1431,
-    "inCustody": 468,
-    "uniquePeople": 1777
+    "inCustody": 469,
+    "uniquePeople": 1778
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-20",
-      "booked": 10,
+      "booked": 11,
       "released": 4
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 359,
+      "count": 360,
       "pct": 4.5
     },
     {
@@ -266,12 +266,12 @@
     {
       "name": "SO6",
       "count": 894,
-      "pct": 47.5,
+      "pct": 47.4,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 497,
+      "count": 498,
       "pct": 26.4,
       "label": "Vancouver Police"
     },
@@ -283,8 +283,8 @@
     },
     {
       "name": "WSP",
-      "count": 78,
-      "pct": 4.1,
+      "count": 79,
+      "pct": 4.2,
       "label": "Washington State Patrol"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1296,
+      "count": 1297,
       "pct": 19,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3711,
+      "count": 3712,
       "pct": 46.5,
       "label": "Gross Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 24,
-      "pct": 5.4
+      "count": 25,
+      "pct": 5.6
     },
     {
       "name": "C",
@@ -472,7 +472,7 @@
     {
       "name": "E",
       "count": 105,
-      "pct": 23.6
+      "pct": 23.5
     },
     {
       "name": "F",
@@ -482,7 +482,7 @@
     {
       "name": "G",
       "count": 105,
-      "pct": 23.6
+      "pct": 23.5
     },
     {
       "name": "H",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4285,
+      "count": 4288,
       "pct": 53.6
     },
     {
@@ -559,12 +559,12 @@
         "count": 105
       }
     ],
-    "currentMedianDaysHeld": 55.1,
+    "currentMedianDaysHeld": 55,
     "currentLongestDaysHeld": 1101.8
   },
   "bond": {
     "withBond": 319,
-    "noBond": 149,
+    "noBond": 150,
     "medianBond": 28000,
     "maxBond": 10005000,
     "totalBond": 61214475
