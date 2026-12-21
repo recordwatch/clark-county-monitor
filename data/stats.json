@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T00:55:23",
+  "generatedAt": "2026-12-21T01:55:27",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1903,
-    "bookingsObserved": 1434,
+    "bookingsTracked": 1904,
+    "bookingsObserved": 1435,
     "releasesObserved": 1431,
-    "inCustody": 472,
-    "uniquePeople": 1781
+    "inCustody": 473,
+    "uniquePeople": 1782
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-21",
-      "booked": 1,
+      "booked": 2,
       "released": 0
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 445,
+      "count": 446,
       "pct": 5.6
     },
     {
@@ -271,7 +271,7 @@
     },
     {
       "name": "VPD",
-      "count": 498,
+      "count": 499,
       "pct": 26.4,
       "label": "Vancouver Police"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1300,
+      "count": 1301,
       "pct": 19,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3716,
+      "count": 3717,
       "pct": 46.5,
       "label": "Gross Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 26,
-      "pct": 5.8
+      "count": 27,
+      "pct": 6
     },
     {
       "name": "C",
@@ -472,17 +472,17 @@
     {
       "name": "E",
       "count": 105,
-      "pct": 23.4
+      "pct": 23.3
     },
     {
       "name": "F",
       "count": 95,
-      "pct": 21.2
+      "pct": 21.1
     },
     {
       "name": "G",
       "count": 105,
-      "pct": 23.4
+      "pct": 23.3
     },
     {
       "name": "H",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4292,
+      "count": 4293,
       "pct": 53.7
     },
     {
@@ -560,11 +560,11 @@
       }
     ],
     "currentMedianDaysHeld": 54.4,
-    "currentLongestDaysHeld": 1102
+    "currentLongestDaysHeld": 1102.1
   },
   "bond": {
     "withBond": 320,
-    "noBond": 152,
+    "noBond": 153,
     "medianBond": 27750,
     "maxBond": 10005000,
     "totalBond": 61217475
