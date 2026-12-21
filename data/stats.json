@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:55:20",
+  "generatedAt": "2026-12-21T07:55:35",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1905,
@@ -351,8 +351,8 @@
     },
     {
       "name": "S12",
-      "count": 659,
-      "pct": 9.6,
+      "count": 667,
+      "pct": 9.8,
       "label": "Superior Court (S12)"
     },
     {
