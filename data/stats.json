@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T13:55:24",
+  "generatedAt": "2026-12-21T14:55:24",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1910,
-    "bookingsObserved": 1441,
+    "bookingsTracked": 1912,
+    "bookingsObserved": 1443,
     "releasesObserved": 1437,
-    "inCustody": 473,
-    "uniquePeople": 1787
+    "inCustody": 475,
+    "uniquePeople": 1789
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-21",
-      "booked": 8,
+      "booked": 9,
       "released": 6
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 448,
+      "count": 449,
       "pct": 5.6
     },
     {
@@ -178,7 +178,7 @@
     },
     {
       "name": "THEFT-3",
-      "count": 272,
+      "count": 273,
       "pct": 3.4
     },
     {
@@ -204,7 +204,7 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
       "count": 157,
-      "pct": 2
+      "pct": 1.9
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
@@ -277,8 +277,8 @@
     },
     {
       "name": "CLS",
-      "count": 239,
-      "pct": 12.6,
+      "count": 241,
+      "pct": 12.7,
       "label": "CLS"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1312,
+      "count": 1314,
       "pct": 19.1,
       "label": "District Court (DARR)"
     },
@@ -339,8 +339,8 @@
     },
     {
       "name": "S3",
-      "count": 813,
-      "pct": 11.8,
+      "count": 815,
+      "pct": 11.9,
       "label": "Superior Court (S3)"
     },
     {
@@ -351,14 +351,14 @@
     },
     {
       "name": "S12",
-      "count": 706,
-      "pct": 10.3,
+      "count": 714,
+      "pct": 10.4,
       "label": "Superior Court (S12)"
     },
     {
       "name": "S8",
       "count": 621,
-      "pct": 9.1,
+      "pct": 9,
       "label": "Superior Court (S8)"
     },
     {
@@ -401,26 +401,26 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3733,
+      "count": 3740,
       "pct": 46.6,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1727,
+      "count": 1730,
       "pct": 21.5,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1139,
+      "count": 1142,
       "pct": 14.2,
       "label": "Class B Felony"
     },
     {
       "name": "M",
       "count": 863,
-      "pct": 10.8,
+      "pct": 10.7,
       "label": "Misdemeanor"
     },
     {
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 30,
-      "pct": 6.7
+      "count": 31,
+      "pct": 6.9
     },
     {
       "name": "C",
@@ -466,23 +466,23 @@
     },
     {
       "name": "D",
-      "count": 33,
-      "pct": 7.3
+      "count": 34,
+      "pct": 7.5
     },
     {
       "name": "E",
       "count": 105,
-      "pct": 23.3
+      "pct": 23.2
     },
     {
       "name": "F",
       "count": 95,
-      "pct": 21.1
+      "pct": 21
     },
     {
       "name": "G",
       "count": 103,
-      "pct": 22.9
+      "pct": 22.8
     },
     {
       "name": "H",
@@ -510,17 +510,17 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4317,
+      "count": 4327,
       "pct": 53.8
     },
     {
       "name": "COMBINED",
-      "count": 2214,
-      "pct": 27.6
+      "count": 2215,
+      "pct": 27.5
     },
     {
       "name": "BAIL BOND",
-      "count": 1497,
+      "count": 1499,
       "pct": 18.6
     },
     {
@@ -559,15 +559,15 @@
         "count": 105
       }
     ],
-    "currentMedianDaysHeld": 54.3,
+    "currentMedianDaysHeld": 54.4,
     "currentLongestDaysHeld": 1102.6
   },
   "bond": {
-    "withBond": 319,
+    "withBond": 321,
     "noBond": 154,
-    "medianBond": 30000,
+    "medianBond": 28000,
     "maxBond": 10005000,
-    "totalBond": 63181475
+    "totalBond": 63183475
   },
   "chargesPerBooking": 4.2
 }
