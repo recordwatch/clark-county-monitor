@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-20T23:55:25",
+  "generatedAt": "2026-12-21T00:55:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1902,
-    "bookingsObserved": 1433,
+    "bookingsTracked": 1903,
+    "bookingsObserved": 1434,
     "releasesObserved": 1431,
-    "inCustody": 471,
-    "uniquePeople": 1780
+    "inCustody": 472,
+    "uniquePeople": 1781
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-21",
-      "booked": 11,
-      "released": 4
-    },
     {
       "date": "2026-11-22",
       "booked": 11,
@@ -158,6 +153,11 @@
       "date": "2026-12-20",
       "booked": 13,
       "released": 4
+    },
+    {
+      "date": "2026-12-21",
+      "booked": 1,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -233,7 +233,7 @@
     },
     {
       "name": "FUGITIVE",
-      "count": 119,
+      "count": 120,
       "pct": 1.5
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "SO6",
       "count": 894,
-      "pct": 47.4,
+      "pct": 47.3,
       "label": "SO6"
     },
     {
@@ -431,7 +431,7 @@
     },
     {
       "name": "H",
-      "count": 116,
+      "count": 117,
       "pct": 1.5,
       "label": "H"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 25,
-      "pct": 5.6
+      "count": 26,
+      "pct": 5.8
     },
     {
       "name": "C",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4291,
+      "count": 4292,
       "pct": 53.7
     },
     {
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 320,
-    "noBond": 151,
+    "noBond": 152,
     "medianBond": 27750,
     "maxBond": 10005000,
     "totalBond": 61217475
