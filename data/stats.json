@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:55:22",
+  "generatedAt": "2026-12-21T15:59:40",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1912,
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 360,
+      "count": 361,
       "pct": 4.5
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1313,
+      "count": 1311,
       "pct": 19.1,
       "label": "District Court (DARR)"
     },
@@ -393,7 +393,7 @@
     },
     {
       "name": "D6",
-      "count": 142,
+      "count": 145,
       "pct": 2.1,
       "label": "District Court (D6)"
     }
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3742,
+      "count": 3743,
       "pct": 46.6,
       "label": "Gross Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 31,
-      "pct": 6.9
+      "count": 30,
+      "pct": 6.6
     },
     {
       "name": "C",
@@ -471,8 +471,8 @@
     },
     {
       "name": "E",
-      "count": 105,
-      "pct": 23.2
+      "count": 106,
+      "pct": 23.5
     },
     {
       "name": "F",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4326,
+      "count": 4327,
       "pct": 53.8
     },
     {
