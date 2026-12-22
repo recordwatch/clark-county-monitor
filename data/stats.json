@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T06:55:25",
+  "generatedAt": "2026-12-22T07:55:26",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1918,
     "bookingsObserved": 1449,
-    "releasesObserved": 1476,
-    "inCustody": 442,
+    "releasesObserved": 1477,
+    "inCustody": 441,
     "uniquePeople": 1795
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-22",
       "booked": 3,
-      "released": 4
+      "released": 5
     }
   ],
   "topCharges": [
@@ -333,7 +333,7 @@
     },
     {
       "name": "S9",
-      "count": 903,
+      "count": 899,
       "pct": 13.1,
       "label": "Superior Court (S9)"
     },
@@ -345,13 +345,13 @@
     },
     {
       "name": "S10",
-      "count": 788,
-      "pct": 11.5,
+      "count": 787,
+      "pct": 11.4,
       "label": "Superior Court (S10)"
     },
     {
       "name": "S12",
-      "count": 685,
+      "count": 690,
       "pct": 10,
       "label": "Superior Court (S12)"
     },
@@ -477,12 +477,12 @@
     {
       "name": "F",
       "count": 91,
-      "pct": 21.7
+      "pct": 21.8
     },
     {
       "name": "G",
-      "count": 96,
-      "pct": 22.9
+      "count": 95,
+      "pct": 22.7
     },
     {
       "name": "H",
@@ -497,13 +497,13 @@
     {
       "name": "M",
       "count": 9,
-      "pct": 2.1
+      "pct": 2.2
     }
   ],
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1458,
+      "count": 1459,
       "pct": 100
     }
   ],
@@ -530,8 +530,8 @@
     }
   ],
   "stay": {
-    "releasedCount": 1473,
-    "medianDays": 2.5,
+    "releasedCount": 1474,
+    "medianDays": 2.6,
     "meanDays": 27.5,
     "buckets": [
       {
@@ -548,7 +548,7 @@
       },
       {
         "label": "1–4 weeks",
-        "count": 177
+        "count": 178
       },
       {
         "label": "1–3 months",
@@ -559,12 +559,12 @@
         "count": 106
       }
     ],
-    "currentMedianDaysHeld": 59.5,
+    "currentMedianDaysHeld": 59.6,
     "currentLongestDaysHeld": 1103.3
   },
   "bond": {
     "withBond": 309,
-    "noBond": 133,
+    "noBond": 132,
     "medianBond": 30000,
     "maxBond": 10005000,
     "totalBond": 61783975
