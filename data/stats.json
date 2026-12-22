@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:59:40",
+  "generatedAt": "2026-12-21T16:55:26",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1912,
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1311,
-      "pct": 19.1,
+      "count": 1304,
+      "pct": 19,
       "label": "District Court (DARR)"
     },
     {
@@ -351,7 +351,7 @@
     },
     {
       "name": "S12",
-      "count": 715,
+      "count": 713,
       "pct": 10.4,
       "label": "Superior Court (S12)"
     },
@@ -363,8 +363,8 @@
     },
     {
       "name": "D3",
-      "count": 236,
-      "pct": 3.4,
+      "count": 239,
+      "pct": 3.5,
       "label": "District Court (D3)"
     },
     {
@@ -375,8 +375,8 @@
     },
     {
       "name": "D1",
-      "count": 222,
-      "pct": 3.2,
+      "count": 225,
+      "pct": 3.3,
       "label": "District Court (D1)"
     },
     {
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 30,
-      "pct": 6.6
+      "count": 27,
+      "pct": 6
     },
     {
       "name": "C",
@@ -476,8 +476,8 @@
     },
     {
       "name": "F",
-      "count": 95,
-      "pct": 21
+      "count": 97,
+      "pct": 21.5
     },
     {
       "name": "G",
@@ -486,8 +486,8 @@
     },
     {
       "name": "H",
-      "count": 20,
-      "pct": 4.4
+      "count": 21,
+      "pct": 4.6
     },
     {
       "name": "JDH",
@@ -510,17 +510,17 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4327,
+      "count": 4330,
       "pct": 53.8
     },
     {
       "name": "COMBINED",
-      "count": 2218,
-      "pct": 27.6
+      "count": 2216,
+      "pct": 27.5
     },
     {
       "name": "BAIL BOND",
-      "count": 1499,
+      "count": 1498,
       "pct": 18.6
     },
     {
@@ -559,7 +559,7 @@
         "count": 105
       }
     ],
-    "currentMedianDaysHeld": 54.4,
+    "currentMedianDaysHeld": 54.5,
     "currentLongestDaysHeld": 1102.7
   },
   "bond": {
@@ -567,7 +567,7 @@
     "noBond": 155,
     "medianBond": 27750,
     "maxBond": 10005000,
-    "totalBond": 61182975
+    "totalBond": 61177975
   },
   "chargesPerBooking": 4.2
 }
