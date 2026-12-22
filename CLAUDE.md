@@ -29,7 +29,7 @@ check, official-only-when-parsed, and undated-booking release matching.
 A public jail roster monitor for Clark County, WA, built from the same
 template as `recordwatch/lewis-county-monitor` and
 `recordwatch/cowlitz-county-monitor` (modeled on the Kitsap monitor).
-Scrapes the jail roster every 30 minutes, tracks bookings and releases, and
+Scrapes the jail roster about every hour, tracks bookings and releases, and
 serves a static site.
 
 ## Sources
@@ -53,7 +53,8 @@ serves a static site.
 ## Key facts / gotchas
 - Charges cost one request per person. Each run fetches new bookings plus
   `REFRESH_PER_RUN` (60) least-recently-checked people, 300 ms apart, so
-  everyone refreshes about every 4 hours. The first run fetches all ~470.
+  with about 470 people and hourly runs everyone refreshes about every 8
+  hours. The first run fetches all ~470.
 - Booking `id` is `<CFN>-<book date digits>`. In-custody people are also
   matched **by CFN**, so a book date the county adds or corrects later
   updates the record instead of logging a false release. Rows with no book
@@ -93,8 +94,8 @@ serves a static site.
 ## Scheduling (important)
 - GitHub's own `schedule:` cron is unreliable for small repos — Kitsap's
   measured gaps were 3–9 hours (median ~5.5 h), not 30 minutes.
-- The real trigger is an external **cron-job.org** job that POSTs every 30
-  minutes to
+- The real trigger is an external **cron-job.org** job that POSTs about
+  every hour (measured 2026-12-21: median gap 1 hour over the last 100 runs) to
   `https://api.github.com/repos/recordwatch/clark-county-monitor/actions/workflows/scrape.yml/dispatches`
   with body `{"ref":"main"}`. The workflow's own `schedule:` stays as a backup.
 - It authenticates with a fine-grained GitHub token (Actions: read & write on
