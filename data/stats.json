@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T14:55:24",
+  "generatedAt": "2026-12-22T15:55:24",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1923,
     "bookingsObserved": 1454,
-    "releasesObserved": 1480,
-    "inCustody": 443,
+    "releasesObserved": 1481,
+    "inCustody": 442,
     "uniquePeople": 1798
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-22",
       "booked": 7,
-      "released": 8
+      "released": 9
     }
   ],
   "topCharges": [
@@ -188,12 +188,12 @@
     },
     {
       "name": "ASSAULT-4",
-      "count": 208,
+      "count": 209,
       "pct": 2.6
     },
     {
       "name": "UNLAWFUL CAMPING",
-      "count": 188,
+      "count": 187,
       "pct": 2.3
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1290,
-      "pct": 18.6,
+      "count": 1292,
+      "pct": 18.7,
       "label": "District Court (DARR)"
     },
     {
@@ -351,7 +351,7 @@
     },
     {
       "name": "S12",
-      "count": 733,
+      "count": 736,
       "pct": 10.6,
       "label": "Superior Court (S12)"
     },
@@ -401,19 +401,19 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3766,
+      "count": 3768,
       "pct": 46.5,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1731,
+      "count": 1732,
       "pct": 21.4,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1165,
+      "count": 1164,
       "pct": 14.4,
       "label": "Class B Felony"
     },
@@ -451,13 +451,13 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 12,
-      "pct": 2.9
+      "count": 13,
+      "pct": 3.1
     },
     {
       "name": "B",
-      "count": 24,
-      "pct": 5.7
+      "count": 20,
+      "pct": 4.8
     },
     {
       "name": "C",
@@ -472,7 +472,7 @@
     {
       "name": "E",
       "count": 105,
-      "pct": 25
+      "pct": 25.1
     },
     {
       "name": "F",
@@ -481,13 +481,13 @@
     },
     {
       "name": "G",
-      "count": 92,
-      "pct": 21.9
+      "count": 94,
+      "pct": 22.4
     },
     {
       "name": "H",
       "count": 17,
-      "pct": 4
+      "pct": 4.1
     },
     {
       "name": "JDH",
@@ -510,17 +510,17 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4384,
+      "count": 4386,
       "pct": 54.1
     },
     {
       "name": "COMBINED",
-      "count": 2212,
+      "count": 2213,
       "pct": 27.3
     },
     {
       "name": "BAIL BOND",
-      "count": 1507,
+      "count": 1506,
       "pct": 18.6
     },
     {
@@ -530,13 +530,13 @@
     }
   ],
   "stay": {
-    "releasedCount": 1477,
+    "releasedCount": 1478,
     "medianDays": 2.6,
     "meanDays": 27.5,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 280
+        "count": 281
       },
       {
         "label": "1–3 days",
@@ -560,14 +560,14 @@
       }
     ],
     "currentMedianDaysHeld": 59.8,
-    "currentLongestDaysHeld": 1103.6
+    "currentLongestDaysHeld": 1103.7
   },
   "bond": {
     "withBond": 309,
-    "noBond": 134,
+    "noBond": 133,
     "medianBond": 30000,
     "maxBond": 10005000,
-    "totalBond": 61705475
+    "totalBond": 61704975
   },
   "chargesPerBooking": 4.2
 }
