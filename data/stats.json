@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T07:55:26",
+  "generatedAt": "2026-12-22T08:55:27",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1918,
     "bookingsObserved": 1449,
-    "releasesObserved": 1477,
-    "inCustody": 441,
+    "releasesObserved": 1478,
+    "inCustody": 440,
     "uniquePeople": 1795
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-22",
       "booked": 3,
-      "released": 5
+      "released": 6
     }
   ],
   "topCharges": [
@@ -339,20 +339,20 @@
     },
     {
       "name": "S3",
-      "count": 820,
+      "count": 816,
       "pct": 11.9,
       "label": "Superior Court (S3)"
     },
     {
       "name": "S10",
-      "count": 787,
-      "pct": 11.4,
+      "count": 788,
+      "pct": 11.5,
       "label": "Superior Court (S10)"
     },
     {
       "name": "S12",
-      "count": 690,
-      "pct": 10,
+      "count": 693,
+      "pct": 10.1,
       "label": "Superior Court (S12)"
     },
     {
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 862,
+      "count": 863,
       "pct": 10.7,
       "label": "Misdemeanor"
     },
@@ -462,7 +462,7 @@
     {
       "name": "C",
       "count": 34,
-      "pct": 8.1
+      "pct": 8.2
     },
     {
       "name": "D",
@@ -472,7 +472,7 @@
     {
       "name": "E",
       "count": 105,
-      "pct": 25.1
+      "pct": 25.2
     },
     {
       "name": "F",
@@ -481,8 +481,8 @@
     },
     {
       "name": "G",
-      "count": 95,
-      "pct": 22.7
+      "count": 94,
+      "pct": 22.5
     },
     {
       "name": "H",
@@ -503,7 +503,7 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1459,
+      "count": 1460,
       "pct": 100
     }
   ],
@@ -530,7 +530,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 1474,
+    "releasedCount": 1475,
     "medianDays": 2.6,
     "meanDays": 27.5,
     "buckets": [
@@ -548,7 +548,7 @@
       },
       {
         "label": "1–4 weeks",
-        "count": 178
+        "count": 179
       },
       {
         "label": "1–3 months",
@@ -559,15 +559,15 @@
         "count": 106
       }
     ],
-    "currentMedianDaysHeld": 59.6,
-    "currentLongestDaysHeld": 1103.3
+    "currentMedianDaysHeld": 60,
+    "currentLongestDaysHeld": 1103.4
   },
   "bond": {
-    "withBond": 309,
+    "withBond": 308,
     "noBond": 132,
-    "medianBond": 30000,
+    "medianBond": 30250,
     "maxBond": 10005000,
-    "totalBond": 61783975
+    "totalBond": 61778975
   },
   "chargesPerBooking": 4.2
 }
