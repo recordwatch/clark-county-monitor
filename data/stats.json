@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T01:55:24",
+  "generatedAt": "2026-12-22T02:55:24",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1915,
-    "bookingsObserved": 1446,
+    "bookingsTracked": 1916,
+    "bookingsObserved": 1447,
     "releasesObserved": 1475,
-    "inCustody": 440,
-    "uniquePeople": 1792
+    "inCustody": 441,
+    "uniquePeople": 1793
   },
   "bookingsByDay": [
     {
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 451,
+      "count": 452,
       "pct": 5.6
     },
     {
@@ -266,13 +266,13 @@
     {
       "name": "SO6",
       "count": 912,
-      "pct": 48,
+      "pct": 47.9,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 497,
-      "pct": 26.1,
+      "count": 498,
+      "pct": 26.2,
       "label": "Vancouver Police"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1283,
+      "count": 1284,
       "pct": 18.7,
       "label": "District Court (DARR)"
     },
@@ -351,7 +351,7 @@
     },
     {
       "name": "S12",
-      "count": 684,
+      "count": 685,
       "pct": 10,
       "label": "Superior Court (S12)"
     },
@@ -401,8 +401,8 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3752,
-      "pct": 46.6,
+      "count": 3753,
+      "pct": 46.7,
       "label": "Gross Misdemeanor"
     },
     {
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4335,
+      "count": 4336,
       "pct": 53.8
     },
     {
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 309,
-    "noBond": 131,
+    "noBond": 132,
     "medianBond": 30000,
     "maxBond": 10005000,
     "totalBond": 61783975
