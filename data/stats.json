@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T11:55:26",
+  "generatedAt": "2026-12-22T12:29:46",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1920,
-    "bookingsObserved": 1451,
+    "bookingsTracked": 1921,
+    "bookingsObserved": 1452,
     "releasesObserved": 1480,
-    "inCustody": 440,
-    "uniquePeople": 1797
+    "inCustody": 441,
+    "uniquePeople": 1798
   },
   "bookingsByDay": [
     {
@@ -193,7 +193,7 @@
     },
     {
       "name": "UNLAWFUL CAMPING",
-      "count": 185,
+      "count": 188,
       "pct": 2.3
     },
     {
@@ -208,7 +208,7 @@
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
-      "count": 146,
+      "count": 147,
       "pct": 1.8
     },
     {
@@ -227,12 +227,12 @@
       "pct": 1.5
     },
     {
-      "name": "FUGITIVE",
-      "count": 122,
+      "name": "RESISTING ARREST",
+      "count": 123,
       "pct": 1.5
     },
     {
-      "name": "RESISTING ARREST",
+      "name": "FUGITIVE",
       "count": 122,
       "pct": 1.5
     },
@@ -271,8 +271,8 @@
     },
     {
       "name": "VPD",
-      "count": 500,
-      "pct": 26.2,
+      "count": 501,
+      "pct": 26.3,
       "label": "Vancouver Police"
     },
     {
@@ -345,7 +345,7 @@
     },
     {
       "name": "S10",
-      "count": 780,
+      "count": 781,
       "pct": 11.3,
       "label": "Superior Court (S10)"
     },
@@ -357,14 +357,14 @@
     },
     {
       "name": "S8",
-      "count": 619,
+      "count": 618,
       "pct": 9,
       "label": "Superior Court (S8)"
     },
     {
       "name": "D3",
-      "count": 243,
-      "pct": 3.5,
+      "count": 246,
+      "pct": 3.6,
       "label": "District Court (D3)"
     },
     {
@@ -375,7 +375,7 @@
     },
     {
       "name": "D1",
-      "count": 236,
+      "count": 233,
       "pct": 3.4,
       "label": "District Court (D1)"
     },
@@ -387,8 +387,8 @@
     },
     {
       "name": "D5",
-      "count": 188,
-      "pct": 2.7,
+      "count": 190,
+      "pct": 2.8,
       "label": "District Court (D5)"
     },
     {
@@ -401,8 +401,8 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3759,
-      "pct": 46.7,
+      "count": 3760,
+      "pct": 46.6,
       "label": "Gross Misdemeanor"
     },
     {
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 868,
+      "count": 872,
       "pct": 10.8,
       "label": "Misdemeanor"
     },
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4345,
+      "count": 4347,
       "pct": 53.9
     },
     {
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1501,
+      "count": 1504,
       "pct": 18.6
     },
     {
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1103.5
   },
   "bond": {
-    "withBond": 307,
+    "withBond": 308,
     "noBond": 133,
     "medianBond": 30000,
     "maxBond": 10005000,
-    "totalBond": 61699975
+    "totalBond": 61701975
   },
   "chargesPerBooking": 4.2
 }
