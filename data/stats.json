@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:55:24",
+  "generatedAt": "2026-12-22T11:55:26",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1920,
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 453,
+      "count": 454,
       "pct": 5.6
     },
     {
@@ -333,8 +333,8 @@
     },
     {
       "name": "S9",
-      "count": 897,
-      "pct": 13,
+      "count": 887,
+      "pct": 12.9,
       "label": "Superior Court (S9)"
     },
     {
@@ -351,8 +351,8 @@
     },
     {
       "name": "S12",
-      "count": 708,
-      "pct": 10.3,
+      "count": 718,
+      "pct": 10.4,
       "label": "Superior Court (S12)"
     },
     {
@@ -387,7 +387,7 @@
     },
     {
       "name": "D5",
-      "count": 187,
+      "count": 188,
       "pct": 2.7,
       "label": "District Court (D5)"
     },
@@ -401,8 +401,8 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3758,
-      "pct": 46.6,
+      "count": 3759,
+      "pct": 46.7,
       "label": "Gross Misdemeanor"
     },
     {
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 20,
-      "pct": 4.8
+      "count": 19,
+      "pct": 4.6
     },
     {
       "name": "C",
@@ -476,8 +476,8 @@
     },
     {
       "name": "F",
-      "count": 90,
-      "pct": 21.6
+      "count": 91,
+      "pct": 21.8
     },
     {
       "name": "G",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4344,
+      "count": 4345,
       "pct": 53.9
     },
     {
@@ -559,7 +559,7 @@
         "count": 106
       }
     ],
-    "currentMedianDaysHeld": 60.4,
+    "currentMedianDaysHeld": 60.1,
     "currentLongestDaysHeld": 1103.5
   },
   "bond": {
