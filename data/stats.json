@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T04:55:24",
+  "generatedAt": "2026-12-23T05:55:35",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1930,
-    "bookingsObserved": 1461,
+    "bookingsTracked": 1931,
+    "bookingsObserved": 1462,
     "releasesObserved": 1496,
-    "inCustody": 434,
-    "uniquePeople": 1804
+    "inCustody": 435,
+    "uniquePeople": 1805
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-23",
-      "booked": 1,
+      "booked": 2,
       "released": 2
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 365,
+      "count": 366,
       "pct": 4.5
     },
     {
@@ -271,7 +271,7 @@
     },
     {
       "name": "VPD",
-      "count": 503,
+      "count": 504,
       "pct": 26.3,
       "label": "Vancouver Police"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1314,
+      "count": 1315,
       "pct": 18.8,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3801,
+      "count": 3802,
       "pct": 46.5,
       "label": "Gross Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 20,
-      "pct": 4.9
+      "count": 21,
+      "pct": 5.1
     },
     {
       "name": "C",
@@ -477,12 +477,12 @@
     {
       "name": "F",
       "count": 90,
-      "pct": 21.9
+      "pct": 21.8
     },
     {
       "name": "G",
       "count": 94,
-      "pct": 22.9
+      "pct": 22.8
     },
     {
       "name": "H",
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1511,
+      "count": 1512,
       "pct": 18.5
     },
     {
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1104.2
   },
   "bond": {
-    "withBond": 306,
+    "withBond": 307,
     "noBond": 128,
-    "medianBond": 30250,
+    "medianBond": 30000,
     "maxBond": 10005000,
-    "totalBond": 64344975
+    "totalBond": 64345975
   },
   "chargesPerBooking": 4.2
 }
