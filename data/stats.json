@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:55:23",
+  "generatedAt": "2026-12-23T00:55:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1930,
@@ -9,11 +9,6 @@
     "uniquePeople": 1804
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-23",
-      "booked": 12,
-      "released": 34
-    },
     {
       "date": "2026-11-24",
       "booked": 19,
@@ -158,6 +153,11 @@
       "date": "2026-12-22",
       "booked": 13,
       "released": 22
+    },
+    {
+      "date": "2026-12-23",
+      "booked": 1,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -351,14 +351,14 @@
     },
     {
       "name": "S12",
-      "count": 700,
-      "pct": 10,
+      "count": 693,
+      "pct": 9.9,
       "label": "Superior Court (S12)"
     },
     {
       "name": "S8",
-      "count": 613,
-      "pct": 8.8,
+      "count": 620,
+      "pct": 8.9,
       "label": "Superior Court (S8)"
     },
     {
@@ -452,12 +452,12 @@
     {
       "name": "A",
       "count": 13,
-      "pct": 3.2
+      "pct": 3.1
     },
     {
       "name": "B",
-      "count": 20,
-      "pct": 4.9
+      "count": 21,
+      "pct": 5.1
     },
     {
       "name": "C",
@@ -467,17 +467,17 @@
     {
       "name": "D",
       "count": 34,
-      "pct": 8.3
+      "pct": 8.2
     },
     {
       "name": "E",
       "count": 103,
-      "pct": 25
+      "pct": 24.9
     },
     {
       "name": "F",
-      "count": 91,
-      "pct": 22.1
+      "count": 90,
+      "pct": 21.8
     },
     {
       "name": "G",
@@ -496,8 +496,8 @@
     },
     {
       "name": "M",
-      "count": 7,
-      "pct": 1.7
+      "count": 8,
+      "pct": 1.9
     }
   ],
   "releaseStatus": [
@@ -559,7 +559,7 @@
         "count": 107
       }
     ],
-    "currentMedianDaysHeld": 61.2,
+    "currentMedianDaysHeld": 61.1,
     "currentLongestDaysHeld": 1104
   },
   "bond": {
