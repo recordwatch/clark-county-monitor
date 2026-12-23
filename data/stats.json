@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T12:25:17",
+  "generatedAt": "2026-12-23T12:55:25",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1934,
-    "bookingsObserved": 1465,
+    "bookingsTracked": 1935,
+    "bookingsObserved": 1466,
     "releasesObserved": 1505,
-    "inCustody": 429,
-    "uniquePeople": 1805
+    "inCustody": 430,
+    "uniquePeople": 1806
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-23",
-      "booked": 4,
+      "booked": 5,
       "released": 11
     }
   ],
@@ -227,13 +227,13 @@
       "pct": 1.6
     },
     {
-      "name": "RESISTING ARREST",
+      "name": "FUGITIVE",
       "count": 123,
       "pct": 1.5
     },
     {
-      "name": "FUGITIVE",
-      "count": 122,
+      "name": "RESISTING ARREST",
+      "count": 123,
       "pct": 1.5
     },
     {
@@ -339,26 +339,26 @@
     },
     {
       "name": "S10",
-      "count": 793,
-      "pct": 11.3,
+      "count": 831,
+      "pct": 11.9,
       "label": "Superior Court (S10)"
     },
     {
       "name": "S3",
-      "count": 783,
+      "count": 782,
       "pct": 11.2,
       "label": "Superior Court (S3)"
     },
     {
       "name": "S12",
-      "count": 751,
-      "pct": 10.7,
+      "count": 752,
+      "pct": 10.8,
       "label": "Superior Court (S12)"
     },
     {
       "name": "S8",
-      "count": 618,
-      "pct": 8.8,
+      "count": 581,
+      "pct": 8.3,
       "label": "Superior Court (S8)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3806,
+      "count": 3807,
       "pct": 46.5,
       "label": "Gross Misdemeanor"
     },
@@ -431,7 +431,7 @@
     },
     {
       "name": "H",
-      "count": 119,
+      "count": 120,
       "pct": 1.5,
       "label": "H"
     },
@@ -466,8 +466,8 @@
     },
     {
       "name": "D",
-      "count": 32,
-      "pct": 7.9
+      "count": 33,
+      "pct": 8.2
     },
     {
       "name": "E",
@@ -496,8 +496,8 @@
     },
     {
       "name": "M",
-      "count": 9,
-      "pct": 2.2
+      "count": 8,
+      "pct": 2
     }
   ],
   "releaseStatus": [
@@ -515,7 +515,7 @@
     },
     {
       "name": "COMBINED",
-      "count": 2217,
+      "count": 2218,
       "pct": 27.1
     },
     {
@@ -559,12 +559,12 @@
         "count": 110
       }
     ],
-    "currentMedianDaysHeld": 61.7,
+    "currentMedianDaysHeld": 61.6,
     "currentLongestDaysHeld": 1104.5
   },
   "bond": {
     "withBond": 305,
-    "noBond": 124,
+    "noBond": 125,
     "medianBond": 30000,
     "maxBond": 10005000,
     "totalBond": 64327975
