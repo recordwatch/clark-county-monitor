@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T16:40:46",
+  "generatedAt": "2026-12-22T16:55:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1924,
-    "bookingsObserved": 1455,
+    "bookingsTracked": 1925,
+    "bookingsObserved": 1456,
     "releasesObserved": 1482,
-    "inCustody": 442,
-    "uniquePeople": 1798
+    "inCustody": 443,
+    "uniquePeople": 1799
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-22",
-      "booked": 7,
+      "booked": 8,
       "released": 10
     }
   ],
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 912,
+      "count": 913,
       "pct": 47.8,
       "label": "SO6"
     },
@@ -407,14 +407,14 @@
     },
     {
       "name": "FC",
-      "count": 1732,
+      "count": 1734,
       "pct": 21.3,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1189,
-      "pct": 14.6,
+      "count": 1192,
+      "pct": 14.7,
       "label": "Class B Felony"
     },
     {
@@ -426,7 +426,7 @@
     {
       "name": "FA",
       "count": 378,
-      "pct": 4.7,
+      "pct": 4.6,
       "label": "Class A Felony"
     },
     {
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 21,
-      "pct": 5
+      "count": 22,
+      "pct": 5.2
     },
     {
       "name": "C",
@@ -472,7 +472,7 @@
     {
       "name": "E",
       "count": 105,
-      "pct": 25.1
+      "pct": 25
     },
     {
       "name": "F",
@@ -487,7 +487,7 @@
     {
       "name": "H",
       "count": 17,
-      "pct": 4.1
+      "pct": 4
     },
     {
       "name": "JDH",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4387,
+      "count": 4392,
       "pct": 54.1
     },
     {
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 307,
-    "noBond": 135,
+    "noBond": 136,
     "medianBond": 30000,
     "maxBond": 10005000,
     "totalBond": 61684725
