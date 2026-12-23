@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T10:55:20",
+  "generatedAt": "2026-12-23T11:55:25",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1932,
-    "bookingsObserved": 1463,
+    "bookingsTracked": 1933,
+    "bookingsObserved": 1464,
     "releasesObserved": 1504,
-    "inCustody": 428,
+    "inCustody": 429,
     "uniquePeople": 1805
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-23",
-      "booked": 3,
+      "booked": 4,
       "released": 10
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 366,
+      "count": 367,
       "pct": 4.5
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "SO6",
       "count": 916,
-      "pct": 47.8,
+      "pct": 47.7,
       "label": "SO6"
     },
     {
@@ -294,16 +294,16 @@
       "label": "BGP"
     },
     {
+      "name": "RPD",
+      "count": 23,
+      "pct": 1.2,
+      "label": "RPD"
+    },
+    {
       "name": "VCA",
       "count": 23,
       "pct": 1.2,
       "label": "VCA"
-    },
-    {
-      "name": "RPD",
-      "count": 22,
-      "pct": 1.1,
-      "label": "RPD"
     },
     {
       "name": "CMP",
@@ -345,14 +345,14 @@
     },
     {
       "name": "S3",
-      "count": 792,
-      "pct": 11.3,
+      "count": 783,
+      "pct": 11.2,
       "label": "Superior Court (S3)"
     },
     {
       "name": "S12",
-      "count": 735,
-      "pct": 10.5,
+      "count": 749,
+      "pct": 10.7,
       "label": "Superior Court (S12)"
     },
     {
@@ -376,7 +376,7 @@
     {
       "name": "D1",
       "count": 234,
-      "pct": 3.4,
+      "pct": 3.3,
       "label": "District Court (D1)"
     },
     {
@@ -401,14 +401,14 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3805,
+      "count": 3806,
       "pct": 46.6,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
       "count": 1737,
-      "pct": 21.3,
+      "pct": 21.2,
       "label": "Class C Felony"
     },
     {
@@ -437,13 +437,13 @@
     },
     {
       "name": "O",
-      "count": 55,
+      "count": 56,
       "pct": 0.7,
       "label": "O"
     },
     {
       "name": "AD",
-      "count": 9,
+      "count": 10,
       "pct": 0.1,
       "label": "AD"
     }
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4453,
+      "count": 4456,
       "pct": 54.4
     },
     {
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 304,
-    "noBond": 124,
+    "noBond": 125,
     "medianBond": 30250,
     "maxBond": 10005000,
     "totalBond": 64308975
