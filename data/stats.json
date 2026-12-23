@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:55:22",
+  "generatedAt": "2026-12-22T17:55:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1925,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-22",
-      "booked": 8,
+      "booked": 9,
       "released": 10
     }
   ],
@@ -193,7 +193,7 @@
     },
     {
       "name": "UNLAWFUL CAMPING",
-      "count": 187,
+      "count": 186,
       "pct": 2.3
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1292,
-      "pct": 18.7,
+      "count": 1291,
+      "pct": 18.6,
       "label": "District Court (DARR)"
     },
     {
@@ -345,8 +345,8 @@
     },
     {
       "name": "S10",
-      "count": 787,
-      "pct": 11.4,
+      "count": 785,
+      "pct": 11.3,
       "label": "Superior Court (S10)"
     },
     {
@@ -375,7 +375,7 @@
     },
     {
       "name": "D1",
-      "count": 233,
+      "count": 234,
       "pct": 3.4,
       "label": "District Court (D1)"
     },
@@ -387,13 +387,13 @@
     },
     {
       "name": "D5",
-      "count": 190,
+      "count": 188,
       "pct": 2.7,
       "label": "District Court (D5)"
     },
     {
       "name": "D6",
-      "count": 152,
+      "count": 154,
       "pct": 2.2,
       "label": "District Court (D6)"
     }
@@ -407,14 +407,14 @@
     },
     {
       "name": "FC",
-      "count": 1734,
+      "count": 1735,
       "pct": 21.3,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1192,
-      "pct": 14.7,
+      "count": 1191,
+      "pct": 14.6,
       "label": "Class B Felony"
     },
     {
@@ -510,18 +510,18 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4392,
-      "pct": 54.1
+      "count": 4395,
+      "pct": 54.2
     },
     {
       "name": "COMBINED",
-      "count": 2215,
+      "count": 2213,
       "pct": 27.3
     },
     {
       "name": "BAIL BOND",
-      "count": 1505,
-      "pct": 18.6
+      "count": 1504,
+      "pct": 18.5
     },
     {
       "name": "APPEAL BOND",
@@ -559,7 +559,7 @@
         "count": 106
       }
     ],
-    "currentMedianDaysHeld": 59.9,
+    "currentMedianDaysHeld": 59.8,
     "currentLongestDaysHeld": 1103.7
   },
   "bond": {
@@ -567,7 +567,7 @@
     "noBond": 136,
     "medianBond": 30000,
     "maxBond": 10005000,
-    "totalBond": 61684725
+    "totalBond": 61656725
   },
   "chargesPerBooking": 4.2
 }
