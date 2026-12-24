@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T16:37:33",
+  "generatedAt": "2026-12-23T16:55:25",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1941,
-    "bookingsObserved": 1472,
+    "bookingsTracked": 1942,
+    "bookingsObserved": 1473,
     "releasesObserved": 1505,
-    "inCustody": 436,
-    "uniquePeople": 1809
+    "inCustody": 437,
+    "uniquePeople": 1810
   },
   "bookingsByDay": [
     {
@@ -178,7 +178,7 @@
     },
     {
       "name": "THEFT-3",
-      "count": 276,
+      "count": 277,
       "pct": 3.4
     },
     {
@@ -188,8 +188,8 @@
     },
     {
       "name": "ASSAULT-4",
-      "count": 209,
-      "pct": 2.5
+      "count": 210,
+      "pct": 2.6
     },
     {
       "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
@@ -203,7 +203,7 @@
     },
     {
       "name": "ASSAULT-2 -DV",
-      "count": 177,
+      "count": 178,
       "pct": 2.2
     },
     {
@@ -266,12 +266,12 @@
     {
       "name": "SO6",
       "count": 918,
-      "pct": 47.7,
+      "pct": 47.6,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 508,
+      "count": 509,
       "pct": 26.4,
       "label": "Vancouver Police"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1321,
+      "count": 1325,
       "pct": 18.9,
       "label": "District Court (DARR)"
     },
@@ -401,25 +401,25 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3818,
+      "count": 3821,
       "pct": 46.6,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1744,
-      "pct": 21.3,
+      "count": 1743,
+      "pct": 21.2,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1195,
+      "count": 1196,
       "pct": 14.6,
       "label": "Class B Felony"
     },
     {
       "name": "M",
-      "count": 878,
+      "count": 879,
       "pct": 10.7,
       "label": "Misdemeanor"
     },
@@ -451,13 +451,13 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 14,
-      "pct": 3.4
+      "count": 15,
+      "pct": 3.6
     },
     {
       "name": "B",
-      "count": 26,
-      "pct": 6.3
+      "count": 27,
+      "pct": 6.5
     },
     {
       "name": "C",
@@ -467,12 +467,12 @@
     {
       "name": "D",
       "count": 32,
-      "pct": 7.8
+      "pct": 7.7
     },
     {
       "name": "E",
       "count": 102,
-      "pct": 24.8
+      "pct": 24.7
     },
     {
       "name": "F",
@@ -481,8 +481,8 @@
     },
     {
       "name": "G",
-      "count": 92,
-      "pct": 22.3
+      "count": 91,
+      "pct": 22
     },
     {
       "name": "H",
@@ -516,11 +516,11 @@
     {
       "name": "COMBINED",
       "count": 2220,
-      "pct": 27.1
+      "pct": 27
     },
     {
       "name": "BAIL BOND",
-      "count": 1517,
+      "count": 1521,
       "pct": 18.5
     },
     {
@@ -568,11 +568,11 @@
     "currentLongestDaysHeld": 1104.7
   },
   "bond": {
-    "withBond": 309,
+    "withBond": 310,
     "noBond": 127,
     "medianBond": 30000,
     "maxBond": 10005000,
-    "totalBond": 64416475
+    "totalBond": 64420075
   },
   "chargesPerBooking": 4.2
 }
