@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T03:55:36",
+  "generatedAt": "2026-12-24T04:55:25",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1952,
-    "bookingsObserved": 1483,
+    "bookingsTracked": 1953,
+    "bookingsObserved": 1484,
     "releasesObserved": 1522,
-    "inCustody": 430,
-    "uniquePeople": 1819
+    "inCustody": 431,
+    "uniquePeople": 1820
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-24",
-      "booked": 5,
+      "booked": 6,
       "released": 1
     }
   ],
@@ -192,12 +192,12 @@
       "pct": 2.5
     },
     {
-      "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
-      "count": 186,
-      "pct": 2.2
+      "name": "UNLAWFUL CAMPING",
+      "count": 187,
+      "pct": 2.3
     },
     {
-      "name": "UNLAWFUL CAMPING",
+      "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
       "count": 186,
       "pct": 2.2
     },
@@ -271,14 +271,14 @@
     },
     {
       "name": "VPD",
-      "count": 510,
-      "pct": 26.3,
+      "count": 512,
+      "pct": 26.4,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
       "count": 247,
-      "pct": 12.8,
+      "pct": 12.7,
       "label": "CLS"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1308,
+      "count": 1310,
       "pct": 18.6,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3837,
+      "count": 3838,
       "pct": 46.5,
       "label": "Gross Misdemeanor"
     },
@@ -413,13 +413,13 @@
     },
     {
       "name": "FB",
-      "count": 1199,
-      "pct": 14.5,
+      "count": 1200,
+      "pct": 14.6,
       "label": "Class B Felony"
     },
     {
       "name": "M",
-      "count": 883,
+      "count": 882,
       "pct": 10.7,
       "label": "Misdemeanor"
     },
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4445,
+      "count": 4446,
       "pct": 53.9
     },
     {
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1525,
+      "count": 1527,
       "pct": 18.5
     },
     {
@@ -559,15 +559,15 @@
         "count": 111
       }
     ],
-    "currentMedianDaysHeld": 62.3,
+    "currentMedianDaysHeld": 61.8,
     "currentLongestDaysHeld": 1105.2
   },
   "bond": {
-    "withBond": 300,
+    "withBond": 301,
     "noBond": 130,
     "medianBond": 35000,
     "maxBond": 20000000,
-    "totalBond": 87196525
+    "totalBond": 87197525
   },
   "chargesPerBooking": 4.2
 }
