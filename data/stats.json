@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-23T23:55:25",
+  "generatedAt": "2026-12-24T00:55:25",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1946,
-    "bookingsObserved": 1477,
+    "bookingsTracked": 1948,
+    "bookingsObserved": 1479,
     "releasesObserved": 1521,
-    "inCustody": 425,
-    "uniquePeople": 1814
+    "inCustody": 427,
+    "uniquePeople": 1816
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-24",
-      "booked": 19,
-      "released": 12
-    },
     {
       "date": "2026-11-25",
       "booked": 22,
@@ -158,13 +153,18 @@
       "date": "2026-12-23",
       "booked": 17,
       "released": 27
+    },
+    {
+      "date": "2026-12-24",
+      "booked": 1,
+      "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 810,
-      "pct": 9.8
+      "count": 815,
+      "pct": 9.9
     },
     {
       "name": "ASSAULT-4 - DV",
@@ -183,8 +183,8 @@
     },
     {
       "name": "PROTECTION ORDER VIOL PREV CONVICTI",
-      "count": 238,
-      "pct": 2.9
+      "count": 254,
+      "pct": 3.1
     },
     {
       "name": "ASSAULT-4",
@@ -272,13 +272,13 @@
     {
       "name": "VPD",
       "count": 507,
-      "pct": 26.3,
+      "pct": 26.2,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
-      "count": 244,
-      "pct": 12.6,
+      "count": 246,
+      "pct": 12.7,
       "label": "CLS"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1300,
+      "count": 1305,
       "pct": 18.5,
       "label": "District Court (DARR)"
     },
@@ -339,13 +339,13 @@
     },
     {
       "name": "S10",
-      "count": 864,
-      "pct": 12.3,
+      "count": 834,
+      "pct": 11.8,
       "label": "Superior Court (S10)"
     },
     {
       "name": "S3",
-      "count": 799,
+      "count": 800,
       "pct": 11.4,
       "label": "Superior Court (S3)"
     },
@@ -357,8 +357,8 @@
     },
     {
       "name": "S8",
-      "count": 582,
-      "pct": 8.3,
+      "count": 619,
+      "pct": 8.8,
       "label": "Superior Court (S8)"
     },
     {
@@ -401,20 +401,20 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3828,
-      "pct": 46.6,
+      "count": 3833,
+      "pct": 46.5,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1744,
-      "pct": 21.2,
+      "count": 1760,
+      "pct": 21.4,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1196,
-      "pct": 14.6,
+      "count": 1197,
+      "pct": 14.5,
       "label": "Class B Felony"
     },
     {
@@ -425,7 +425,7 @@
     },
     {
       "name": "FA",
-      "count": 378,
+      "count": 379,
       "pct": 4.6,
       "label": "Class A Felony"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 20,
-      "pct": 5
+      "count": 22,
+      "pct": 5.5
     },
     {
       "name": "C",
@@ -467,22 +467,22 @@
     {
       "name": "D",
       "count": 32,
-      "pct": 8
+      "pct": 7.9
     },
     {
       "name": "E",
       "count": 101,
-      "pct": 25.2
+      "pct": 25.1
     },
     {
       "name": "F",
       "count": 91,
-      "pct": 22.7
+      "pct": 22.6
     },
     {
       "name": "G",
       "count": 90,
-      "pct": 22.4
+      "pct": 22.3
     },
     {
       "name": "H",
@@ -510,17 +510,17 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4447,
-      "pct": 54.1
+      "count": 4440,
+      "pct": 53.9
     },
     {
       "name": "COMBINED",
-      "count": 2251,
-      "pct": 27.4
+      "count": 2272,
+      "pct": 27.6
     },
     {
       "name": "BAIL BOND",
-      "count": 1523,
+      "count": 1524,
       "pct": 18.5
     },
     {
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1105
   },
   "bond": {
-    "withBond": 299,
-    "noBond": 126,
+    "withBond": 300,
+    "noBond": 127,
     "medianBond": 35000,
-    "maxBond": 10005000,
-    "totalBond": 67196275
+    "maxBond": 20000000,
+    "totalBond": 87196275
   },
   "chargesPerBooking": 4.2
 }
