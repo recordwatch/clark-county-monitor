@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-24T11:55:24",
+  "generatedAt": "2026-12-24T12:26:42",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1956,
-    "bookingsObserved": 1487,
+    "bookingsTracked": 1957,
+    "bookingsObserved": 1488,
     "releasesObserved": 1529,
-    "inCustody": 427,
+    "inCustody": 428,
     "uniquePeople": 1822
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-24",
-      "booked": 10,
+      "booked": 11,
       "released": 8
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 461,
+      "count": 462,
       "pct": 5.6
     },
     {
@@ -203,7 +203,7 @@
     },
     {
       "name": "ASSAULT-2 -DV",
-      "count": 179,
+      "count": 180,
       "pct": 2.2
     },
     {
@@ -271,8 +271,8 @@
     },
     {
       "name": "VPD",
-      "count": 513,
-      "pct": 26.4,
+      "count": 514,
+      "pct": 26.5,
       "label": "Vancouver Police"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1323,
+      "count": 1324,
       "pct": 18.7,
       "label": "District Court (DARR)"
     },
@@ -340,7 +340,7 @@
     {
       "name": "S10",
       "count": 823,
-      "pct": 11.7,
+      "pct": 11.6,
       "label": "Superior Court (S10)"
     },
     {
@@ -351,8 +351,8 @@
     },
     {
       "name": "S12",
-      "count": 710,
-      "pct": 10.1,
+      "count": 708,
+      "pct": 10,
       "label": "Superior Court (S12)"
     },
     {
@@ -375,7 +375,7 @@
     },
     {
       "name": "D4",
-      "count": 238,
+      "count": 241,
       "pct": 3.4,
       "label": "District Court (D4)"
     },
@@ -387,7 +387,7 @@
     },
     {
       "name": "D5",
-      "count": 192,
+      "count": 191,
       "pct": 2.7,
       "label": "District Court (D5)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3842,
+      "count": 3845,
       "pct": 46.6,
       "label": "Gross Misdemeanor"
     },
@@ -413,7 +413,7 @@
     },
     {
       "name": "FB",
-      "count": 1199,
+      "count": 1200,
       "pct": 14.5,
       "label": "Class B Felony"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 26,
-      "pct": 6.5
+      "count": 27,
+      "pct": 6.7
     },
     {
       "name": "C",
@@ -482,7 +482,7 @@
     {
       "name": "G",
       "count": 91,
-      "pct": 22.6
+      "pct": 22.5
     },
     {
       "name": "H",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4459,
+      "count": 4463,
       "pct": 54
     },
     {
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 301,
-    "noBond": 126,
+    "noBond": 127,
     "medianBond": 30750,
     "maxBond": 20000000,
     "totalBond": 87001525
