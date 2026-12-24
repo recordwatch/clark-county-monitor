@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T08:55:24",
+  "generatedAt": "2026-12-24T09:55:24",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1955,
-    "bookingsObserved": 1486,
-    "releasesObserved": 1527,
+    "bookingsTracked": 1956,
+    "bookingsObserved": 1487,
+    "releasesObserved": 1528,
     "inCustody": 428,
     "uniquePeople": 1822
   },
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-24",
       "booked": 9,
-      "released": 6
+      "released": 7
     }
   ],
   "topCharges": [
@@ -193,7 +193,7 @@
     },
     {
       "name": "UNLAWFUL CAMPING",
-      "count": 187,
+      "count": 189,
       "pct": 2.3
     },
     {
@@ -203,7 +203,7 @@
     },
     {
       "name": "ASSAULT-2 -DV",
-      "count": 180,
+      "count": 179,
       "pct": 2.2
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "WSP",
-      "count": 78,
-      "pct": 4,
+      "count": 79,
+      "pct": 4.1,
       "label": "Washington State Patrol"
     },
     {
@@ -327,19 +327,19 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1319,
+      "count": 1323,
       "pct": 18.7,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 900,
+      "count": 901,
       "pct": 12.8,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S10",
-      "count": 824,
+      "count": 823,
       "pct": 11.7,
       "label": "Superior Court (S10)"
     },
@@ -351,13 +351,13 @@
     },
     {
       "name": "S12",
-      "count": 705,
-      "pct": 10,
+      "count": 702,
+      "pct": 9.9,
       "label": "Superior Court (S12)"
     },
     {
       "name": "S8",
-      "count": 619,
+      "count": 620,
       "pct": 8.8,
       "label": "Superior Court (S8)"
     },
@@ -402,7 +402,7 @@
     {
       "name": "GM",
       "count": 3840,
-      "pct": 46.6,
+      "pct": 46.5,
       "label": "Gross Misdemeanor"
     },
     {
@@ -413,13 +413,13 @@
     },
     {
       "name": "FB",
-      "count": 1200,
+      "count": 1199,
       "pct": 14.5,
       "label": "Class B Felony"
     },
     {
       "name": "M",
-      "count": 883,
+      "count": 886,
       "pct": 10.7,
       "label": "Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 26,
-      "pct": 6.4
+      "count": 27,
+      "pct": 6.7
     },
     {
       "name": "C",
@@ -471,8 +471,8 @@
     },
     {
       "name": "E",
-      "count": 100,
-      "pct": 24.8
+      "count": 99,
+      "pct": 24.5
     },
     {
       "name": "F",
@@ -503,7 +503,7 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1508,
+      "count": 1509,
       "pct": 100
     }
   ],
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1526,
+      "count": 1529,
       "pct": 18.5
     },
     {
@@ -530,7 +530,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 1524,
+    "releasedCount": 1525,
     "medianDays": 2.6,
     "meanDays": 27.6,
     "buckets": [
@@ -544,7 +544,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 223
+        "count": 224
       },
       {
         "label": "1–4 weeks",
@@ -559,15 +559,15 @@
         "count": 111
       }
     ],
-    "currentMedianDaysHeld": 62.3,
+    "currentMedianDaysHeld": 62.4,
     "currentLongestDaysHeld": 1105.4
   },
   "bond": {
     "withBond": 302,
     "noBond": 126,
-    "medianBond": 33000,
+    "medianBond": 30875,
     "maxBond": 20000000,
-    "totalBond": 87160025
+    "totalBond": 87126525
   },
   "chargesPerBooking": 4.2
 }
