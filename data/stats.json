@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T23:20:54",
+  "generatedAt": "2026-12-24T23:55:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1963,
-    "bookingsObserved": 1494,
+    "bookingsTracked": 1964,
+    "bookingsObserved": 1495,
     "releasesObserved": 1541,
-    "inCustody": 422,
-    "uniquePeople": 1828
+    "inCustody": 423,
+    "uniquePeople": 1829
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-24",
-      "booked": 16,
+      "booked": 17,
       "released": 20
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 368,
+      "count": 369,
       "pct": 4.4
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "CLS",
-      "count": 246,
-      "pct": 12.6,
+      "count": 247,
+      "pct": 12.7,
       "label": "CLS"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1316,
+      "count": 1317,
       "pct": 18.6,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3865,
+      "count": 3866,
       "pct": 46.7,
       "label": "Gross Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 23,
-      "pct": 5.8
+      "count": 24,
+      "pct": 6
     },
     {
       "name": "C",
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1532,
+      "count": 1533,
       "pct": 18.5
     },
     {
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1106
   },
   "bond": {
-    "withBond": 299,
+    "withBond": 300,
     "noBond": 123,
-    "medianBond": 31000,
+    "medianBond": 30875,
     "maxBond": 20225000,
-    "totalBond": 87211075
+    "totalBond": 87212075
   },
   "chargesPerBooking": 4.2
 }
