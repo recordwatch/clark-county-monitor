@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T21:55:24",
+  "generatedAt": "2026-12-24T22:55:25",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1961,
-    "bookingsObserved": 1492,
+    "bookingsTracked": 1962,
+    "bookingsObserved": 1493,
     "releasesObserved": 1541,
-    "inCustody": 420,
-    "uniquePeople": 1826
+    "inCustody": 421,
+    "uniquePeople": 1827
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-24",
-      "booked": 15,
+      "booked": 16,
       "released": 20
     }
   ],
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 21,
-      "pct": 5.3
+      "count": 22,
+      "pct": 5.5
     },
     {
       "name": "C",
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1531,
+      "count": 1532,
       "pct": 18.5
     },
     {
@@ -559,15 +559,15 @@
         "count": 111
       }
     ],
-    "currentMedianDaysHeld": 63.2,
-    "currentLongestDaysHeld": 1105.9
+    "currentMedianDaysHeld": 63.3,
+    "currentLongestDaysHeld": 1106
   },
   "bond": {
-    "withBond": 298,
+    "withBond": 299,
     "noBond": 122,
-    "medianBond": 33000,
+    "medianBond": 31000,
     "maxBond": 20225000,
-    "totalBond": 87191075
+    "totalBond": 87211075
   },
   "chargesPerBooking": 4.2
 }
