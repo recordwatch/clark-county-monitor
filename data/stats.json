@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:55:23",
+  "generatedAt": "2026-12-25T06:59:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1973,
@@ -357,7 +357,7 @@
     },
     {
       "name": "S8",
-      "count": 630,
+      "count": 632,
       "pct": 8.9,
       "label": "Superior Court (S8)"
     },
