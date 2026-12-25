@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:55:36",
+  "generatedAt": "2026-12-25T09:55:28",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1973,
@@ -198,7 +198,7 @@
     },
     {
       "name": "UNLAWFUL CAMPING",
-      "count": 192,
+      "count": 191,
       "pct": 2.3
     },
     {
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 893,
+      "count": 894,
       "pct": 10.8,
       "label": "Misdemeanor"
     },
@@ -515,18 +515,13 @@
     },
     {
       "name": "COMBINED",
-      "count": 2273,
+      "count": 2274,
       "pct": 27.3
     },
     {
       "name": "BAIL BOND",
-      "count": 1535,
+      "count": 1537,
       "pct": 18.5
-    },
-    {
-      "name": "CASH BAIL",
-      "count": 3,
-      "pct": 0
     },
     {
       "name": "APPEAL BOND",
