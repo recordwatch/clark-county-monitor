@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:55:23",
+  "generatedAt": "2026-12-25T01:55:21",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1968,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-25",
-      "booked": 4,
+      "booked": 5,
       "released": 0
     }
   ],
@@ -178,7 +178,7 @@
     },
     {
       "name": "THEFT-3",
-      "count": 282,
+      "count": 281,
       "pct": 3.4
     },
     {
@@ -357,7 +357,7 @@
     },
     {
       "name": "S8",
-      "count": 629,
+      "count": 630,
       "pct": 8.9,
       "label": "Superior Court (S8)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3871,
+      "count": 3870,
       "pct": 46.7,
       "label": "Gross Misdemeanor"
     },
@@ -437,7 +437,7 @@
     },
     {
       "name": "O",
-      "count": 57,
+      "count": 58,
       "pct": 0.7,
       "label": "O"
     },
@@ -559,8 +559,8 @@
         "count": 111
       }
     ],
-    "currentMedianDaysHeld": 63.1,
-    "currentLongestDaysHeld": 1106
+    "currentMedianDaysHeld": 62.3,
+    "currentLongestDaysHeld": 1106.1
   },
   "bond": {
     "withBond": 300,
