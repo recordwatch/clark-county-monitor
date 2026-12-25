@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T22:55:25",
+  "generatedAt": "2026-12-24T23:20:54",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1962,
-    "bookingsObserved": 1493,
+    "bookingsTracked": 1963,
+    "bookingsObserved": 1494,
     "releasesObserved": 1541,
-    "inCustody": 421,
-    "uniquePeople": 1827
+    "inCustody": 422,
+    "uniquePeople": 1828
   },
   "bookingsByDay": [
     {
@@ -198,8 +198,8 @@
     },
     {
       "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
-      "count": 186,
-      "pct": 2.2
+      "count": 188,
+      "pct": 2.3
     },
     {
       "name": "ASSAULT-2 -DV",
@@ -238,7 +238,7 @@
     },
     {
       "name": "MALICIOUS MISCHIEF-3 - DV",
-      "count": 109,
+      "count": 110,
       "pct": 1.3
     },
     {
@@ -401,14 +401,14 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3864,
+      "count": 3865,
       "pct": 46.7,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1759,
-      "pct": 21.2,
+      "count": 1761,
+      "pct": 21.3,
       "label": "Class C Felony"
     },
     {
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 22,
-      "pct": 5.5
+      "count": 23,
+      "pct": 5.8
     },
     {
       "name": "C",
@@ -467,22 +467,22 @@
     {
       "name": "D",
       "count": 34,
-      "pct": 8.6
+      "pct": 8.5
     },
     {
       "name": "E",
       "count": 96,
-      "pct": 24.2
+      "pct": 24.1
     },
     {
       "name": "F",
       "count": 92,
-      "pct": 23.2
+      "pct": 23.1
     },
     {
       "name": "G",
       "count": 92,
-      "pct": 23.2
+      "pct": 23.1
     },
     {
       "name": "H",
@@ -559,12 +559,12 @@
         "count": 111
       }
     ],
-    "currentMedianDaysHeld": 63.3,
+    "currentMedianDaysHeld": 63.2,
     "currentLongestDaysHeld": 1106
   },
   "bond": {
     "withBond": 299,
-    "noBond": 122,
+    "noBond": 123,
     "medianBond": 31000,
     "maxBond": 20225000,
     "totalBond": 87211075
