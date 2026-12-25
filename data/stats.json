@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:55:24",
+  "generatedAt": "2026-12-25T05:55:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1973,
@@ -271,7 +271,7 @@
     },
     {
       "name": "VPD",
-      "count": 520,
+      "count": 521,
       "pct": 26.6,
       "label": "Vancouver Police"
     },
@@ -510,8 +510,8 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4500,
-      "pct": 54.1
+      "count": 4503,
+      "pct": 54.2
     },
     {
       "name": "COMBINED",
