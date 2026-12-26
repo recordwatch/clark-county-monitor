@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T09:55:26",
+  "generatedAt": "2026-12-26T10:36:51",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1982,
-    "bookingsObserved": 1513,
+    "bookingsTracked": 1984,
+    "bookingsObserved": 1515,
     "releasesObserved": 1547,
-    "inCustody": 435,
-    "uniquePeople": 1844
+    "inCustody": 437,
+    "uniquePeople": 1845
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-26",
-      "booked": 3,
+      "booked": 4,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 827,
+      "count": 828,
       "pct": 9.9
     },
     {
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 371,
+      "count": 372,
       "pct": 4.4
     },
     {
@@ -277,14 +277,14 @@
     },
     {
       "name": "CLS",
-      "count": 253,
+      "count": 254,
       "pct": 12.9,
       "label": "CLS"
     },
     {
       "name": "WSP",
-      "count": 79,
-      "pct": 4,
+      "count": 80,
+      "pct": 4.1,
       "label": "Washington State Patrol"
     },
     {
@@ -401,19 +401,19 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3880,
+      "count": 3882,
       "pct": 46.6,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
       "count": 1770,
-      "pct": 21.3,
+      "pct": 21.2,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1209,
+      "count": 1210,
       "pct": 14.5,
       "label": "Class B Felony"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 23,
-      "pct": 5.6
+      "count": 24,
+      "pct": 5.8
     },
     {
       "name": "C",
@@ -482,7 +482,7 @@
     {
       "name": "G",
       "count": 96,
-      "pct": 23.4
+      "pct": 23.3
     },
     {
       "name": "H",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4520,
+      "count": 4523,
       "pct": 54.2
     },
     {
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 300,
-    "noBond": 135,
+    "noBond": 137,
     "medianBond": 30875,
     "maxBond": 20225000,
     "totalBond": 87226975
