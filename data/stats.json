@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:55:22",
+  "generatedAt": "2026-12-25T22:26:53",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1978,
@@ -357,7 +357,7 @@
     },
     {
       "name": "S8",
-      "count": 650,
+      "count": 654,
       "pct": 9.2,
       "label": "Superior Court (S8)"
     },
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4509,
+      "count": 4510,
       "pct": 54.2
     },
     {
