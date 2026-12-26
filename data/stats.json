@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T04:55:25",
+  "generatedAt": "2026-12-26T05:36:16",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 1981,
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 467,
+      "count": 468,
       "pct": 5.6
     },
     {
@@ -213,7 +213,7 @@
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
-      "count": 148,
+      "count": 149,
       "pct": 1.8
     },
     {
@@ -228,7 +228,7 @@
     },
     {
       "name": "RESISTING ARREST",
-      "count": 125,
+      "count": 126,
       "pct": 1.5
     },
     {
@@ -253,7 +253,7 @@
     },
     {
       "name": "ASSAULT-3",
-      "count": 99,
+      "count": 100,
       "pct": 1.2
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "CLS",
-      "count": 252,
-      "pct": 12.8,
+      "count": 253,
+      "pct": 12.9,
       "label": "CLS"
     },
     {
@@ -352,7 +352,7 @@
     {
       "name": "S12",
       "count": 700,
-      "pct": 9.9,
+      "pct": 9.8,
       "label": "Superior Court (S12)"
     },
     {
@@ -401,25 +401,25 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3876,
+      "count": 3879,
       "pct": 46.6,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
       "count": 1769,
-      "pct": 21.3,
+      "pct": 21.2,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1205,
+      "count": 1209,
       "pct": 14.5,
       "label": "Class B Felony"
     },
     {
       "name": "M",
-      "count": 899,
+      "count": 900,
       "pct": 10.8,
       "label": "Misdemeanor"
     },
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4512,
+      "count": 4520,
       "pct": 54.2
     },
     {
