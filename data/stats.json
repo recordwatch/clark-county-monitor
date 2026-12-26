@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T11:55:24",
+  "generatedAt": "2026-12-26T12:55:24",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1986,
-    "bookingsObserved": 1517,
+    "bookingsTracked": 1987,
+    "bookingsObserved": 1518,
     "releasesObserved": 1548,
-    "inCustody": 438,
-    "uniquePeople": 1847
+    "inCustody": 439,
+    "uniquePeople": 1848
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-26",
-      "booked": 7,
+      "booked": 8,
       "released": 1
     }
   ],
@@ -203,7 +203,7 @@
     },
     {
       "name": "ASSAULT-2 -DV",
-      "count": 169,
+      "count": 170,
       "pct": 2
     },
     {
@@ -271,8 +271,8 @@
     },
     {
       "name": "VPD",
-      "count": 525,
-      "pct": 26.6,
+      "count": 526,
+      "pct": 26.7,
       "label": "Vancouver Police"
     },
     {
@@ -407,19 +407,19 @@
     },
     {
       "name": "FC",
-      "count": 1770,
+      "count": 1771,
       "pct": 21.2,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1212,
+      "count": 1213,
       "pct": 14.5,
       "label": "Class B Felony"
     },
     {
       "name": "M",
-      "count": 901,
+      "count": 902,
       "pct": 10.8,
       "label": "Misdemeanor"
     },
@@ -456,13 +456,13 @@
     },
     {
       "name": "B",
-      "count": 26,
-      "pct": 6.3
+      "count": 27,
+      "pct": 6.5
     },
     {
       "name": "C",
       "count": 28,
-      "pct": 6.8
+      "pct": 6.7
     },
     {
       "name": "D",
@@ -482,7 +482,7 @@
     {
       "name": "G",
       "count": 96,
-      "pct": 23.2
+      "pct": 23.1
     },
     {
       "name": "H",
@@ -510,17 +510,17 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4527,
+      "count": 4529,
       "pct": 54.3
     },
     {
       "name": "COMBINED",
       "count": 2274,
-      "pct": 27.3
+      "pct": 27.2
     },
     {
       "name": "BAIL BOND",
-      "count": 1542,
+      "count": 1543,
       "pct": 18.5
     },
     {
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1107.5
   },
   "bond": {
-    "withBond": 300,
+    "withBond": 301,
     "noBond": 138,
-    "medianBond": 30875,
+    "medianBond": 30750,
     "maxBond": 20225000,
-    "totalBond": 87226975
+    "totalBond": 87227475
   },
   "chargesPerBooking": 4.2
 }
