@@ -69,6 +69,19 @@ export function toLocal(text) {
   return `${date}T${pad(hour)}:${mi}:${ss || '00'}`;
 }
 
+// True only for a real local time, YYYY-MM-DDTHH:MM:SS with every part in
+// range. The time parser returns the county's raw text when it can't parse
+// it, and a shape-only check also let impossible values through ("1:75 PM"
+// became "T13:75:00"), so callers use this instead (added 2026-12-27).
+export function isLocalIso(text) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2}):(\d{2})$/.exec(text || '');
+  if (!m) return false;
+  const [y, mo, d, h, mi, s] = m.slice(1).map(Number);
+  const day = new Date(Date.UTC(y, mo - 1, d));
+  return day.getUTCFullYear() === y && day.getUTCMonth() === mo - 1 && day.getUTCDate() === d &&
+    h <= 23 && mi <= 59 && s <= 59;
+}
+
 // CFN looks like a per-person number (low CFNs show up on fresh bookings),
 // so a booking is identified by CFN + book date. The roster only gives the
 // date, so two bookings of one person on the same day would collide — rare.

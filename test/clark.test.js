@@ -354,3 +354,37 @@ test('repair: a pair more than 24h apart, or two in-custody copies, is left alon
   assert.doesNotMatch((await run(rosterPage(both))).out, /REPAIRED/);
   assert.equal(log().filter(x => x.cfn === '100003').length, 2);
 });
+
+// ── Out-of-range release times: right shape, not a real time ─────────────────
+
+test('release time that has the right shape but is out of range: labeled observed, not official', async () => {
+  // toLocal() turns each of these into YYYY-MM-DDTHH:MM:SS, so a shape-only
+  // check would accept them.
+  for (const bad of ['12/9/2026 1:75 PM', '2/30/2026 9:30 AM', '13/9/2026 9:30 AM', '12/32/2026 9:30 AM']) {
+    dir = fs.mkdtempSync(path.join(os.tmpdir(), 'clark-test-'));
+    const people = many(3);
+    assert.equal((await run(rosterPage(people))).code, 0);
+    const rel = releasesPage([{ cfn: people[2].cfn, name: 'X', releasedAt: bad }]);
+    assert.equal((await run(rosterPage(people.slice(0, 2)), rel)).code, 0);
+    const e = byCfn(people[2].cfn);
+    assert.equal(e.releaseSource, 'observed', `${bad}: labeled ${e.releaseSource} with releasedAt ${e.releasedAt}`);
+    assert.equal(e.releaseStatus, null, bad);
+  }
+});
+
+test('a good release time is still official (control)', async () => {
+  const people = many(3);
+  assert.equal((await run(rosterPage(people))).code, 0);
+  const rel = releasesPage([{ cfn: people[2].cfn, name: 'X', releasedAt: '12/9/2026 9:30 AM' }]);
+  assert.equal((await run(rosterPage(people.slice(0, 2)), rel)).code, 0);
+  const e = byCfn(people[2].cfn);
+  assert.equal(e.releaseSource, 'official');
+  assert.equal(e.releasedAt, '2026-12-09T09:30:00');
+});
+
+test('isLocalIso: only a real time in range passes', async () => {
+  const { isLocalIso } = await import('../scrapers/clark.js');
+  for (const ok of ['2026-12-09T09:30:00', '2026-12-31T23:59:59', '2028-02-29T00:00:00']) assert.equal(isLocalIso(ok), true, ok);
+  for (const bad of [null, undefined, '', 'Pending', '2026-12-09', '2026-12-09T13:75:00', '2026-12-09T24:00:00',
+    '2026-02-30T09:00:00', '2026-13-01T09:00:00', ' 2026-12-09T09:30:00']) assert.equal(isLocalIso(bad), false, String(bad));
+});

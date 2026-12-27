@@ -91,7 +91,10 @@ and serves a static site.
   `releaseStatus`) with a release time that parses, on or after the booking
   date (or, with no book date, the day we first saw them, so an older release
   of the same CFN can't match); else `'observed'` (scrape time) and retried
-  for two days.
+  for two days. "Parses" means `isLocalIso()` in `scrapers/clark.js`: the
+  right shape and every part in range. Until 2026-12-27 only the shape was
+  checked, so an impossible time like "1:75 PM" (stored as `T13:75:00`)
+  would have been labeled official; 0 bad values in the data then.
 - Safety: if the roster comes back empty, or drops by more than 10% **and**
   more than 5 people from the previous in-custody count, the run exits
   non-zero without marking anyone released (was 50% until 2026-12-02;
