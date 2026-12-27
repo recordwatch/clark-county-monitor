@@ -17,10 +17,17 @@ confirmed, noting the date and evidence.
 1. **Reappearance** (added 2026-12-02): the first real `REAPPEARED` line in a
    run log. Check that booking keeps its earlier release in
    `releaseReversals` and has no duplicate record.
-2. **Undated returns** (added 2026-12-27): the first run after the merge logs
-   one `REPAIRED` line (CFN 255502, `255502-seen20261222`) and goes from 1,999
-   rows to 1,998; the next run logs none. Later, the first `REAPPEARED` line
-   for an undated person: one record, release kept in `releaseReversals`.
+2. **Undated returns, first `REAPPEARED` only** (added 2026-12-27): the first
+   `REAPPEARED` line for an undated person (one record, release kept in
+   `releaseReversals`). The repair half is verified, see below.
+
+**Verified:**
+- 2026-12-27: Undated returns repair (PR #9, merged 11:44 UTC). First run after
+  the merge (run 52104685459, 11:55 UTC) logged one `REPAIRED` line (CFN 255502,
+  `255502-seen20261222`, release at 2026-12-22T15:55:24 kept in
+  `releaseReversals`), 0 new, 447 in custody. The next run (52106986041) logged
+  none. On `main` change_log.json went from 1,999 to 1,998 rows, and 255502 has
+  one in-custody record with one reversal plus its older released booking.
 
 ## Audit status
 Audited 2026-12-02 (source map, guards, data quality): the live roster (471),
