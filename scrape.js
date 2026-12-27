@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { fetchRoster, fetchRecentReleases, fetchCharges, delay } from './scrapers/clark.js';
+import { fetchRoster, fetchRecentReleases, fetchCharges, delay, isLocalIso } from './scrapers/clark.js';
 import { nowLocalIso } from './utils.js';
 import { buildStats } from './stats.js';
 
@@ -246,14 +246,15 @@ async function run() {
   // missing (accurate to ~30 min); later runs retry for two days.
   const recentReleases = await fetchRecentReleases();
   // A release only counts as official when its time actually parsed
-  // (toLocal() returns unparseable text as-is). It must also be on or after
-  // the booking: CFN is per person, so an older release of the same person
-  // must not match. Bookings with no book date use the day we first saw them.
-  const PARSED_TIME = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}$/;
+  // (toLocal() returns unparseable text as-is, and an out-of-range time like
+  // "1:75 PM" has the right shape, so isLocalIso() checks every part). It
+  // must also be on or after the booking: CFN is per person, so an older
+  // release of the same person must not match. Bookings with no book date
+  // use the day we first saw them.
   function officialRelease(entry) {
     const since = entry.bookedAt || (entry.firstSeen || '').slice(0, 10);
     const matches = recentReleases.filter(r =>
-      r.cfn === entry.cfn && PARSED_TIME.test(r.releasedAt || '') && r.releasedAt >= since
+      r.cfn === entry.cfn && isLocalIso(r.releasedAt) && r.releasedAt >= since
     );
     // Latest release for that CFN, in case they were in and out twice.
     return matches.sort((a, b) => b.releasedAt.localeCompare(a.releasedAt))[0] || null;
