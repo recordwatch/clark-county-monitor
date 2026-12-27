@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T10:55:23",
+  "generatedAt": "2026-12-27T11:15:27",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2004,
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 31,
-      "pct": 7.2
+      "count": 26,
+      "pct": 6.1
     },
     {
       "name": "C",
@@ -471,18 +471,18 @@
     },
     {
       "name": "E",
-      "count": 100,
-      "pct": 23.4
+      "count": 103,
+      "pct": 24.1
     },
     {
       "name": "F",
-      "count": 97,
-      "pct": 22.7
+      "count": 98,
+      "pct": 22.9
     },
     {
       "name": "G",
-      "count": 100,
-      "pct": 23.4
+      "count": 101,
+      "pct": 23.6
     },
     {
       "name": "H",
