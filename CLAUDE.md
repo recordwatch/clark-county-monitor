@@ -17,6 +17,10 @@ confirmed, noting the date and evidence.
 1. **Reappearance** (added 2026-12-02): the first real `REAPPEARED` line in a
    run log. Check that booking keeps its earlier release in
    `releaseReversals` and has no duplicate record.
+2. **Undated returns** (added 2026-12-27): the first run after the merge logs
+   one `REPAIRED` line (CFN 255502, `255502-seen20261222`) and goes from 1,999
+   rows to 1,998; the next run logs none. Later, the first `REAPPEARED` line
+   for an undated person: one record, release kept in `releaseReversals`.
 
 ## Audit status
 Audited 2026-12-02 (source map, guards, data quality): the live roster (471),
@@ -58,7 +62,15 @@ serves a static site.
 - Booking `id` is `<CFN>-<book date digits>`. In-custody people are also
   matched **by CFN**, so a book date the county adds or corrects later
   updates the record instead of logging a false release. Rows with no book
-  date are keyed `<CFN>-seen<first-seen date>`.
+  date are keyed `<CFN>-seen<first-seen date>`. The parser's own id for such a
+  row is `<CFN>-`, so a released one is not found by id: an undated person
+  released and listed again within 24 hours of the release is the same
+  booking (`recentUndatedRelease()`; REAPPEARED, release kept in
+  `releaseReversals`). After 24 hours it is a new booking, since there is no
+  book date to confirm it. Before 2026-12-27 the return was logged as a second
+  record (same id if the same day); `repairUndatedDuplicates()` merges such
+  pairs. Not handled: a person released undated and listed again WITH a book
+  date (2 cases in the data, 255658 and 228235), left as new bookings.
 - Book dates have no time. For bookings we watched happen, `firstSeen` is
   used as the start time for length-of-stay; baseline entries use the date.
 - Date-only strings (`YYYY-MM-DD`) must be parsed as local midnight

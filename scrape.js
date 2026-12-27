@@ -63,6 +63,62 @@ function applyCharges(entry, charges, now) {
   entry.arrestingAgency = charges[0]?.agency || entry.arrestingAgency || null;
 }
 
+// A row with no book date is keyed <CFN>-seen<day first seen>, but the parser
+// gives it the id "<CFN>-", so a released one is never found by id. If such a
+// person is released and listed again, they are treated as the same booking
+// when the release was within this window (there is no book date to confirm
+// it, so a longer gap counts as a new booking).
+const UNDATED_RETURN_WINDOW_MS = 24 * 3600_000;
+const UNDATED_ID = /-seen\d{8}$/;
+const localMs = iso => Date.parse(iso); // stored times are Pacific local; both sides parse alike
+
+function recentUndatedRelease(log, cfn, nowIso) {
+  const nowMs = localMs(nowIso);
+  let best = null;
+  for (const e of log) {
+    if (e.cfn !== cfn || e.status !== 'released' || !UNDATED_ID.test(e.id || '')) continue;
+    const ms = localMs(e.releasedAt);
+    if (Number.isNaN(ms) || nowMs - ms < 0 || nowMs - ms > UNDATED_RETURN_WINDOW_MS) continue;
+    if (!best || ms > localMs(best.releasedAt)) best = e;
+  }
+  return best;
+}
+
+// One-time repair of bookings already split by the gap above: an undated
+// booking released, then the same id logged again as a second record within
+// the window. Merges the pair into the first record (keeping its first
+// sighting) and keeps the undone release in releaseReversals. Acts only while
+// such a pair exists, so after one run it does nothing.
+function repairUndatedDuplicates(log) {
+  let repaired = 0;
+  const byIdMap = new Map();
+  for (const e of log) {
+    if (!UNDATED_ID.test(e.id || '')) continue;
+    if (!byIdMap.has(e.id)) byIdMap.set(e.id, []);
+    byIdMap.get(e.id).push(e);
+  }
+  for (const group of byIdMap.values()) {
+    if (group.length !== 2) continue;
+    const [first, second] = [...group].sort((a, b) => (a.firstSeen || '').localeCompare(b.firstSeen || ''));
+    if (first.cfn !== second.cfn || first.status !== 'released') continue;
+    const gap = localMs(second.firstSeen) - localMs(first.releasedAt);
+    if (Number.isNaN(gap) || gap < 0 || gap > UNDATED_RETURN_WINDOW_MS) continue;
+    console.log(`  REPAIRED: ${first.name} (${first.cfn}), duplicate of ${first.id} merged, release at ${first.releasedAt} kept in releaseReversals`);
+    first.releaseReversals = [
+      ...(first.releaseReversals || []),
+      { releasedAt: first.releasedAt, releaseSource: first.releaseSource, releaseStatus: first.releaseStatus, reversedAt: second.firstSeen },
+      ...(second.releaseReversals || [])
+    ];
+    for (const k of ['status', 'releasedAt', 'releaseSource', 'releaseStatus', 'charges', 'bondTotal',
+                     'arrestingAgency', 'chargesCheckedAt', 'location', 'scheduledRelease', 'topCharge', 'name']) {
+      first[k] = second[k];
+    }
+    log.splice(log.indexOf(second), 1);
+    repaired++;
+  }
+  return repaired;
+}
+
 async function run() {
   const now = nowLocalIso();
   console.log(`[${now}] Running scrape...`);
@@ -71,6 +127,7 @@ async function run() {
   // Entries are updated in place (charges refresh, release).
   const log = readJSON(LOG_FILE, []);
   const isFirstRun = log.length === 0;
+  repairUndatedDuplicates(log);
 
   let inmates;
   try {
@@ -100,7 +157,9 @@ async function run() {
   const needCharges = [];
 
   for (const inmate of inmates) {
-    const existing = byId.get(inmate.id) || inCustodyByCfn.get(inmate.cfn);
+    let existing = byId.get(inmate.id) || inCustodyByCfn.get(inmate.cfn);
+    // No book date: also look for this person's own recent undated release.
+    if (!existing && !inmate.bookedAt) existing = recentUndatedRelease(log, inmate.cfn, now);
     if (existing) {
       if (currentIds.has(existing.id)) continue;
       currentIds.add(existing.id);

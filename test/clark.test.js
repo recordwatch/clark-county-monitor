@@ -236,3 +236,121 @@ test('undated booking: an older release of the same person does not match', asyn
   assert.equal((await run(rosterPage(people.slice(0, 2)), rel)).code, 0);
   assert.equal(byCfn(people[2].cfn).releaseSource, 'observed');
 });
+
+// ── Undated bookings that leave and come back ───────────────────────────────
+// A row with no book date is keyed <CFN>-seen<day first seen>. The parser's own
+// id for it is "<CFN>-", so the old lookup never found the released record:
+// the person came back as a second booking (same id if the same day).
+
+const RETURN_WINDOW_NOTE = 'undated return';
+const undatedPeople = () => [person(1), person(2), person(3, { bookDate: '' })];
+const readStored = () => JSON.parse(fs.readFileSync(path.join(dir, 'data', 'change_log.json'), 'utf8'));
+const writeStored = rows => fs.writeFileSync(path.join(dir, 'data', 'change_log.json'), JSON.stringify(rows, null, 2) + '\n');
+
+test('undated booking released and listed again: same record, release kept in releaseReversals', async () => {
+  const people = undatedPeople();
+  assert.equal((await run(rosterPage(people))).code, 0);
+  assert.equal((await run(rosterPage(people.slice(0, 2)))).code, 0);
+  assert.equal(byCfn(people[2].cfn).status, 'released');
+  const r = await run(rosterPage(people));
+  assert.equal(r.code, 0, r.out);
+  assert.match(r.out, /REAPPEARED: LAST3, FIRST \(100003\)/);
+  assert.equal(log().length, 3, RETURN_WINDOW_NOTE + ': no duplicate record');
+  const e = byCfn(people[2].cfn);
+  assert.equal(e.status, 'in_custody');
+  assert.equal(e.releasedAt, null);
+  assert.equal(e.releaseReversals.length, 1);
+  assert.equal(e.releaseReversals[0].releaseSource, 'observed');
+  assert.equal(new Set(log().map(x => x.id)).size, 3, 'ids are unique');
+});
+
+test('undated booking listed again after more than 24 hours: a new booking, not a reappearance', async () => {
+  const people = undatedPeople();
+  assert.equal((await run(rosterPage(people))).code, 0);
+  assert.equal((await run(rosterPage(people.slice(0, 2)))).code, 0);
+  const rows = readStored();
+  const gone = rows.find(x => x.cfn === people[2].cfn);
+  gone.releasedAt = '2026-01-01T10:00:00';           // long ago
+  writeStored(rows);
+  const r = await run(rosterPage(people));
+  assert.equal(r.code, 0, r.out);
+  assert.doesNotMatch(r.out, /REAPPEARED/);
+  assert.equal(log().filter(x => x.cfn === people[2].cfn).length, 2);
+  assert.equal(byCfn(people[2].cfn).releaseReversals, undefined);
+});
+
+test('a different undated person is never matched to someone else\'s release', async () => {
+  const people = undatedPeople();
+  assert.equal((await run(rosterPage(people))).code, 0);
+  assert.equal((await run(rosterPage(people.slice(0, 2)))).code, 0);   // #3 released
+  const stranger = person(9, { bookDate: '' });
+  const r = await run(rosterPage([...people.slice(0, 2), stranger]));
+  assert.equal(r.code, 0, r.out);
+  assert.doesNotMatch(r.out, /REAPPEARED/);
+  assert.equal(byCfn(people[2].cfn).status, 'released');
+  assert.equal(byCfn(stranger.cfn).status, 'in_custody');
+  assert.equal(log().length, 4);
+});
+
+test('dated booking that returns is unchanged: still found by its id', async () => {
+  const people = [person(1), person(2), person(3)];
+  assert.equal((await run(rosterPage(people))).code, 0);
+  assert.equal((await run(rosterPage(people.slice(0, 2)))).code, 0);
+  const r = await run(rosterPage(people));
+  assert.match(r.out, /REAPPEARED/);
+  assert.equal(log().length, 3);
+});
+
+test('two roster rows for one undated returning person count once', async () => {
+  const people = undatedPeople();
+  assert.equal((await run(rosterPage(people))).code, 0);
+  assert.equal((await run(rosterPage(people.slice(0, 2)))).code, 0);
+  assert.equal((await run(rosterPage([...people, people[2]]))).code, 0);
+  assert.equal(log().length, 3);
+});
+
+// ── Repair of duplicates already in the data ────────────────────────────────
+
+function dupPair(over = {}) {
+  const base = { cfn: '100003', name: 'LAST3, FIRST', bookedAt: null, id: '100003-seen20261222', baseline: false };
+  return [
+    { ...base, status: 'in_custody', firstSeen: '2026-12-22T16:40:46', releasedAt: null, releaseSource: null, releaseStatus: null,
+      charges: [{ description: 'NEW CHARGE' }], chargesCheckedAt: '2026-12-22T16:41:00', ...over.second },
+    { ...base, status: 'released', firstSeen: '2026-12-22T14:55:24', releasedAt: '2026-12-22T15:55:24',
+      releaseSource: 'observed', releaseStatus: null, charges: [], chargesCheckedAt: null, ...over.first }
+  ];
+}
+const seedAndRun = async rows => {
+  const people = [person(1), person(2), person(3, { bookDate: '' })];
+  assert.equal((await run(rosterPage(people))).code, 0);
+  writeStored([...rows, ...readStored().filter(x => x.cfn !== '100003')]);
+  return people;
+};
+
+test('repair: a duplicated undated booking within 24h of the release is merged, then stable', async () => {
+  const people = await seedAndRun(dupPair());
+  const r = await run(rosterPage(people));
+  assert.equal(r.code, 0, r.out);
+  assert.match(r.out, /REPAIRED/);
+  const rows = log().filter(x => x.cfn === '100003');
+  assert.equal(rows.length, 1);
+  assert.equal(rows[0].firstSeen, '2026-12-22T14:55:24', 'keeps the original first sighting');
+  assert.equal(rows[0].status, 'in_custody');
+  assert.equal(rows[0].releaseReversals.length, 1);
+  assert.equal(rows[0].releaseReversals[0].releasedAt, '2026-12-22T15:55:24');
+  assert.equal(rows[0].releaseReversals[0].reversedAt, '2026-12-22T16:40:46');
+  assert.equal(rows[0].charges[0].description, 'NEW CHARGE', 'keeps the newer charges');
+  const again = await run(rosterPage(people));
+  assert.doesNotMatch(again.out, /REPAIRED/, 'second run changes nothing');
+  assert.equal(log().filter(x => x.cfn === '100003').length, 1);
+});
+
+test('repair: a pair more than 24h apart, or two in-custody copies, is left alone', async () => {
+  const far = await seedAndRun(dupPair({ second: { firstSeen: '2026-12-24T10:00:00' } }));
+  assert.doesNotMatch((await run(rosterPage(far))).out, /REPAIRED/);
+  assert.equal(log().filter(x => x.cfn === '100003').length, 2);
+  fs.rmSync(path.join(dir, 'data'), { recursive: true });
+  const both = await seedAndRun(dupPair({ first: { status: 'in_custody', releasedAt: null, releaseSource: null } }));
+  assert.doesNotMatch((await run(rosterPage(both))).out, /REPAIRED/);
+  assert.equal(log().filter(x => x.cfn === '100003').length, 2);
+});
