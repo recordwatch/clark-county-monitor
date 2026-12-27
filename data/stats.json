@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T19:55:23",
+  "generatedAt": "2026-12-26T20:55:25",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1994,
-    "bookingsObserved": 1525,
+    "bookingsTracked": 1995,
+    "bookingsObserved": 1526,
     "releasesObserved": 1552,
-    "inCustody": 442,
-    "uniquePeople": 1854
+    "inCustody": 443,
+    "uniquePeople": 1855
   },
   "bookingsByDay": [
     {
@@ -223,7 +223,7 @@
     },
     {
       "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
-      "count": 136,
+      "count": 138,
       "pct": 1.6
     },
     {
@@ -258,7 +258,7 @@
     },
     {
       "name": "IGNITION INTERLOCK VIOL-NOTATION ON DR REC-VERIFY INTERLOCK",
-      "count": 97,
+      "count": 98,
       "pct": 1.2
     }
   ],
@@ -271,7 +271,7 @@
     },
     {
       "name": "VPD",
-      "count": 530,
+      "count": 531,
       "pct": 26.8,
       "label": "Vancouver Police"
     },
@@ -283,7 +283,7 @@
     },
     {
       "name": "WSP",
-      "count": 81,
+      "count": 82,
       "pct": 4.1,
       "label": "Washington State Patrol"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1334,
+      "count": 1338,
       "pct": 18.7,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3891,
+      "count": 3893,
       "pct": 46.6,
       "label": "Gross Misdemeanor"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 903,
+      "count": 904,
       "pct": 10.8,
       "label": "Misdemeanor"
     },
@@ -476,8 +476,8 @@
     },
     {
       "name": "F",
-      "count": 96,
-      "pct": 23
+      "count": 97,
+      "pct": 23.2
     },
     {
       "name": "G",
@@ -510,18 +510,18 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4546,
-      "pct": 54.4
+      "count": 4548,
+      "pct": 54.3
     },
     {
       "name": "COMBINED",
-      "count": 2274,
+      "count": 2275,
       "pct": 27.2
     },
     {
       "name": "BAIL BOND",
-      "count": 1543,
-      "pct": 18.4
+      "count": 1546,
+      "pct": 18.5
     },
     {
       "name": "APPEAL BOND",
@@ -560,14 +560,14 @@
       }
     ],
     "currentMedianDaysHeld": 61.2,
-    "currentLongestDaysHeld": 1107.8
+    "currentLongestDaysHeld": 1107.9
   },
   "bond": {
-    "withBond": 297,
-    "noBond": 145,
-    "medianBond": 35000,
+    "withBond": 299,
+    "noBond": 144,
+    "medianBond": 31000,
     "maxBond": 20225000,
-    "totalBond": 87217475
+    "totalBond": 87224075
   },
   "chargesPerBooking": 4.2
 }
