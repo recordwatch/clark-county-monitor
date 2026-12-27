@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T11:38:19",
+  "generatedAt": "2026-12-27T11:55:20",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2004,
-    "bookingsObserved": 1535,
+    "bookingsTracked": 2005,
+    "bookingsObserved": 1536,
     "releasesObserved": 1552,
-    "inCustody": 452,
-    "uniquePeople": 1863
+    "inCustody": 453,
+    "uniquePeople": 1864
   },
   "bookingsByDay": [
     {
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 475,
+      "count": 476,
       "pct": 5.7
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3905,
+      "count": 3906,
       "pct": 46.7,
       "label": "Gross Misdemeanor"
     },
@@ -472,22 +472,22 @@
     {
       "name": "E",
       "count": 103,
-      "pct": 24.1
+      "pct": 24
     },
     {
       "name": "F",
       "count": 98,
-      "pct": 22.9
+      "pct": 22.8
     },
     {
       "name": "G",
       "count": 101,
-      "pct": 23.6
+      "pct": 23.5
     },
     {
       "name": "H",
-      "count": 15,
-      "pct": 3.5
+      "count": 16,
+      "pct": 3.7
     },
     {
       "name": "JDH",
@@ -559,12 +559,12 @@
         "count": 111
       }
     ],
-    "currentMedianDaysHeld": 60.2,
+    "currentMedianDaysHeld": 60.3,
     "currentLongestDaysHeld": 1108.5
   },
   "bond": {
     "withBond": 302,
-    "noBond": 150,
+    "noBond": 151,
     "medianBond": 30375,
     "maxBond": 20225000,
     "totalBond": 87227575
