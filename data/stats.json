@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T07:15:22",
+  "generatedAt": "2026-12-27T07:38:27",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2003,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-27",
-      "booked": 5,
+      "booked": 7,
       "released": 0
     }
   ],
