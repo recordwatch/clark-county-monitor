@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:15:30",
+  "generatedAt": "2026-12-27T12:38:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2007,
@@ -451,18 +451,18 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 13,
-      "pct": 3
+      "count": 12,
+      "pct": 2.8
     },
     {
       "name": "B",
-      "count": 28,
-      "pct": 6.5
+      "count": 29,
+      "pct": 6.7
     },
     {
       "name": "C",
-      "count": 29,
-      "pct": 6.7
+      "count": 28,
+      "pct": 6.5
     },
     {
       "name": "D",
@@ -476,8 +476,8 @@
     },
     {
       "name": "F",
-      "count": 98,
-      "pct": 22.7
+      "count": 99,
+      "pct": 23
     },
     {
       "name": "G",
@@ -559,7 +559,7 @@
         "count": 111
       }
     ],
-    "currentMedianDaysHeld": 60.3,
+    "currentMedianDaysHeld": 60.1,
     "currentLongestDaysHeld": 1108.5
   },
   "bond": {
