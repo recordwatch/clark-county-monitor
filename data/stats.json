@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T06:55:23",
+  "generatedAt": "2026-12-27T07:15:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2002,
-    "bookingsObserved": 1533,
+    "bookingsTracked": 2003,
+    "bookingsObserved": 1534,
     "releasesObserved": 1551,
-    "inCustody": 451,
-    "uniquePeople": 1861
+    "inCustody": 452,
+    "uniquePeople": 1862
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-27",
-      "booked": 4,
+      "booked": 5,
       "released": 0
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 375,
+      "count": 378,
       "pct": 4.5
     },
     {
@@ -217,14 +217,14 @@
       "pct": 1.7
     },
     {
-      "name": "PROTECTION ORDER VIO RESIDENCE,WORKPLACE, DAYCARE",
+      "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
       "count": 139,
       "pct": 1.7
     },
     {
-      "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
-      "count": 138,
-      "pct": 1.6
+      "name": "PROTECTION ORDER VIO RESIDENCE,WORKPLACE, DAYCARE",
+      "count": 139,
+      "pct": 1.7
     },
     {
       "name": "RESISTING ARREST",
@@ -271,13 +271,13 @@
     },
     {
       "name": "VPD",
-      "count": 534,
+      "count": 535,
       "pct": 26.9,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
-      "count": 258,
+      "count": 259,
       "pct": 13,
       "label": "CLS"
     },
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1343,
-      "pct": 18.8,
+      "count": 1351,
+      "pct": 18.9,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
       "count": 902,
-      "pct": 12.7,
+      "pct": 12.6,
       "label": "Superior Court (S9)"
     },
     {
@@ -370,7 +370,7 @@
     {
       "name": "D3",
       "count": 246,
-      "pct": 3.5,
+      "pct": 3.4,
       "label": "District Court (D3)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3899,
+      "count": 3902,
       "pct": 46.7,
       "label": "Gross Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 30,
-      "pct": 7
+      "count": 31,
+      "pct": 7.2
     },
     {
       "name": "C",
@@ -510,17 +510,17 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4530,
+      "count": 4536,
       "pct": 54.2
     },
     {
       "name": "COMBINED",
-      "count": 2276,
+      "count": 2277,
       "pct": 27.2
     },
     {
       "name": "BAIL BOND",
-      "count": 1547,
+      "count": 1548,
       "pct": 18.5
     },
     {
@@ -559,15 +559,15 @@
         "count": 111
       }
     ],
-    "currentMedianDaysHeld": 60,
+    "currentMedianDaysHeld": 60.1,
     "currentLongestDaysHeld": 1108.3
   },
   "bond": {
-    "withBond": 301,
+    "withBond": 302,
     "noBond": 150,
-    "medianBond": 30750,
+    "medianBond": 30375,
     "maxBond": 20225000,
-    "totalBond": 87226575
+    "totalBond": 87228075
   },
   "chargesPerBooking": 4.2
 }
