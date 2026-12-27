@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T05:38:20",
+  "generatedAt": "2026-12-27T05:55:34",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 1999,
-    "bookingsObserved": 1530,
+    "bookingsTracked": 2000,
+    "bookingsObserved": 1531,
     "releasesObserved": 1551,
-    "inCustody": 448,
-    "uniquePeople": 1858
+    "inCustody": 449,
+    "uniquePeople": 1859
   },
   "bookingsByDay": [
     {
@@ -271,8 +271,8 @@
     },
     {
       "name": "VPD",
-      "count": 532,
-      "pct": 26.8,
+      "count": 533,
+      "pct": 26.9,
       "label": "Vancouver Police"
     },
     {
@@ -413,7 +413,7 @@
     },
     {
       "name": "FB",
-      "count": 1190,
+      "count": 1192,
       "pct": 14.3,
       "label": "Class B Felony"
     },
@@ -432,7 +432,7 @@
     {
       "name": "H",
       "count": 121,
-      "pct": 1.5,
+      "pct": 1.4,
       "label": "H"
     },
     {
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 27,
-      "pct": 6.4
+      "count": 28,
+      "pct": 6.6
     },
     {
       "name": "C",
@@ -472,17 +472,17 @@
     {
       "name": "E",
       "count": 100,
-      "pct": 23.6
+      "pct": 23.5
     },
     {
       "name": "F",
       "count": 97,
-      "pct": 22.9
+      "pct": 22.8
     },
     {
       "name": "G",
       "count": 100,
-      "pct": 23.6
+      "pct": 23.5
     },
     {
       "name": "H",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4524,
+      "count": 4526,
       "pct": 54.2
     },
     {
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 301,
-    "noBond": 147,
+    "noBond": 148,
     "medianBond": 30750,
     "maxBond": 20225000,
     "totalBond": 87226575
