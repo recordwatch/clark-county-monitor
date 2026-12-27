@@ -33,8 +33,8 @@ check, official-only-when-parsed, and undated-booking release matching.
 A public jail roster monitor for Clark County, WA, built from the same
 template as `recordwatch/lewis-county-monitor` and
 `recordwatch/cowlitz-county-monitor` (modeled on the Kitsap monitor).
-Scrapes the jail roster about every hour, tracks bookings and releases, and
-serves a static site.
+Scrapes the jail roster three times an hour, tracks bookings and releases,
+and serves a static site.
 
 ## Sources
 - https://clark.wa.gov/jail-services/jail-roster — Drupal page with one
@@ -57,8 +57,8 @@ serves a static site.
 ## Key facts / gotchas
 - Charges cost one request per person. Each run fetches new bookings plus
   `REFRESH_PER_RUN` (60) least-recently-checked people, 300 ms apart, so
-  with about 470 people and hourly runs everyone refreshes about every 8
-  hours. The first run fetches all ~470.
+  with about 470 people and three runs an hour everyone refreshes about
+  every 2.7 hours (it was about every 8 hours with hourly runs). The first run fetches all ~470.
 - Booking `id` is `<CFN>-<book date digits>`. In-custody people are also
   matched **by CFN**, so a book date the county adds or corrects later
   updates the record instead of logging a false release. Rows with no book
@@ -106,8 +106,10 @@ serves a static site.
 ## Scheduling (important)
 - GitHub's own `schedule:` cron is unreliable for small repos — Kitsap's
   measured gaps were 3–9 hours (median ~5.5 h), not 30 minutes.
-- The real trigger is an external **cron-job.org** job that POSTs about
-  every hour (measured 2026-12-21: median gap 1 hour over the last 100 runs) to
+- The real trigger is an external **cron-job.org** job that POSTs three
+  times an hour, at :15, :38 and :55 Pacific (since 2026-12-27; it was hourly
+  before, measured 2026-12-21: median gap 1 hour over the last 100 runs; first
+  runs on the new schedule 3:38, 3:55 and 4:15 AM, all green) to
   `https://api.github.com/repos/recordwatch/clark-county-monitor/actions/workflows/scrape.yml/dispatches`
   with body `{"ref":"main"}`. The workflow's own `schedule:` stays as a backup.
 - Each cron-job.org job has its own fine-grained GitHub token (Actions:
