@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:15:25",
+  "generatedAt": "2026-12-28T01:38:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2012,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-28",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
@@ -271,7 +271,7 @@
     },
     {
       "name": "VPD",
-      "count": 539,
+      "count": 540,
       "pct": 27,
       "label": "Vancouver Police"
     },
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4540,
+      "count": 4541,
       "pct": 54.2
     },
     {
@@ -559,7 +559,7 @@
         "count": 111
       }
     ],
-    "currentMedianDaysHeld": 60.3,
+    "currentMedianDaysHeld": 59.9,
     "currentLongestDaysHeld": 1109.1
   },
   "bond": {
