@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T03:55:24",
+  "generatedAt": "2026-12-28T04:15:28",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2016,
@@ -271,8 +271,8 @@
     },
     {
       "name": "VPD",
-      "count": 540,
-      "pct": 27,
+      "count": 541,
+      "pct": 27.1,
       "label": "Vancouver Police"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1370,
-      "pct": 19.1,
+      "count": 1372,
+      "pct": 19.2,
       "label": "District Court (DARR)"
     },
     {
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4543,
+      "count": 4545,
       "pct": 54.2
     },
     {
