@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:15:24",
+  "generatedAt": "2026-12-27T21:38:21",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2010,
@@ -481,8 +481,8 @@
     },
     {
       "name": "G",
-      "count": 103,
-      "pct": 23.7
+      "count": 102,
+      "pct": 23.5
     },
     {
       "name": "H",
@@ -496,8 +496,8 @@
     },
     {
       "name": "M",
-      "count": 7,
-      "pct": 1.6
+      "count": 8,
+      "pct": 1.8
     }
   ],
   "releaseStatus": [
