@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T09:38:33",
+  "generatedAt": "2026-12-28T09:55:24",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2018,
-    "bookingsObserved": 1549,
+    "bookingsTracked": 2019,
+    "bookingsObserved": 1550,
     "releasesObserved": 1552,
-    "inCustody": 466,
-    "uniquePeople": 1869
+    "inCustody": 467,
+    "uniquePeople": 1870
   },
   "bookingsByDay": [
     {
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 917,
+      "count": 919,
       "pct": 10.9,
       "label": "Misdemeanor"
     },
@@ -456,13 +456,13 @@
     },
     {
       "name": "B",
-      "count": 25,
-      "pct": 5.7
+      "count": 27,
+      "pct": 6.1
     },
     {
       "name": "C",
       "count": 29,
-      "pct": 6.6
+      "pct": 6.5
     },
     {
       "name": "D",
@@ -471,18 +471,18 @@
     },
     {
       "name": "E",
-      "count": 106,
-      "pct": 24
+      "count": 105,
+      "pct": 23.7
     },
     {
       "name": "F",
       "count": 102,
-      "pct": 23.1
+      "pct": 23
     },
     {
       "name": "G",
       "count": 102,
-      "pct": 23.1
+      "pct": 23
     },
     {
       "name": "H",
@@ -569,7 +569,7 @@
   },
   "bond": {
     "withBond": 310,
-    "noBond": 156,
+    "noBond": 157,
     "medianBond": 30000,
     "maxBond": 20225000,
     "totalBond": 87285075
