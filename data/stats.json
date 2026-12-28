@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T02:38:23",
+  "generatedAt": "2026-12-28T02:55:37",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2014,
-    "bookingsObserved": 1545,
+    "bookingsTracked": 2015,
+    "bookingsObserved": 1546,
     "releasesObserved": 1552,
-    "inCustody": 462,
-    "uniquePeople": 1867
+    "inCustody": 463,
+    "uniquePeople": 1868
   },
   "bookingsByDay": [
     {
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 477,
+      "count": 478,
       "pct": 5.7
     },
     {
@@ -238,7 +238,7 @@
     },
     {
       "name": "MALICIOUS MISCHIEF-3 - DV",
-      "count": 114,
+      "count": 115,
       "pct": 1.4
     },
     {
@@ -277,7 +277,7 @@
     },
     {
       "name": "CLS",
-      "count": 261,
+      "count": 262,
       "pct": 13.1,
       "label": "CLS"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1369,
+      "count": 1370,
       "pct": 19.1,
       "label": "District Court (DARR)"
     },
@@ -358,7 +358,7 @@
     {
       "name": "S8",
       "count": 655,
-      "pct": 9.2,
+      "pct": 9.1,
       "label": "Superior Court (S8)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3917,
+      "count": 3919,
       "pct": 46.8,
       "label": "Gross Misdemeanor"
     },
@@ -451,13 +451,13 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 13,
-      "pct": 3
+      "count": 14,
+      "pct": 3.2
     },
     {
       "name": "B",
-      "count": 24,
-      "pct": 5.5
+      "count": 22,
+      "pct": 5
     },
     {
       "name": "C",
@@ -467,27 +467,32 @@
     {
       "name": "D",
       "count": 34,
-      "pct": 7.8
+      "pct": 7.7
     },
     {
       "name": "E",
       "count": 106,
-      "pct": 24.2
+      "pct": 24.1
     },
     {
       "name": "F",
       "count": 102,
-      "pct": 23.3
+      "pct": 23.2
     },
     {
       "name": "G",
       "count": 102,
-      "pct": 23.3
+      "pct": 23.2
     },
     {
       "name": "H",
       "count": 18,
       "pct": 4.1
+    },
+    {
+      "name": "IR",
+      "count": 2,
+      "pct": 0.5
     },
     {
       "name": "JDH",
@@ -510,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4542,
+      "count": 4543,
       "pct": 54.2
     },
     {
@@ -564,7 +569,7 @@
   },
   "bond": {
     "withBond": 307,
-    "noBond": 155,
+    "noBond": 156,
     "medianBond": 30000,
     "maxBond": 20225000,
     "totalBond": 87244075
