@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T01:38:23",
+  "generatedAt": "2026-12-28T01:55:26",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2012,
-    "bookingsObserved": 1543,
+    "bookingsTracked": 2013,
+    "bookingsObserved": 1544,
     "releasesObserved": 1552,
-    "inCustody": 460,
+    "inCustody": 461,
     "uniquePeople": 1866
   },
   "bookingsByDay": [
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 831,
+      "count": 832,
       "pct": 9.9
     },
     {
@@ -208,7 +208,7 @@
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
-      "count": 150,
+      "count": 151,
       "pct": 1.8
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3914,
+      "count": 3916,
       "pct": 46.8,
       "label": "Gross Misdemeanor"
     },
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 307,
-    "noBond": 153,
+    "noBond": 154,
     "medianBond": 30000,
     "maxBond": 20225000,
     "totalBond": 87244075
