@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:55:24",
+  "generatedAt": "2026-12-28T05:15:27",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2016,
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1372,
+      "count": 1373,
       "pct": 19.2,
       "label": "District Court (DARR)"
     },
@@ -340,7 +340,7 @@
     {
       "name": "S3",
       "count": 820,
-      "pct": 11.5,
+      "pct": 11.4,
       "label": "Superior Court (S3)"
     },
     {
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4545,
+      "count": 4546,
       "pct": 54.2
     },
     {
@@ -564,7 +564,7 @@
         "count": 111
       }
     ],
-    "currentMedianDaysHeld": 59.5,
+    "currentMedianDaysHeld": 59.6,
     "currentLongestDaysHeld": 1109.2
   },
   "bond": {
