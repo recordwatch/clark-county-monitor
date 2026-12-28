@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T17:15:27",
+  "generatedAt": "2026-12-27T17:38:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2007,
-    "bookingsObserved": 1538,
+    "bookingsTracked": 2008,
+    "bookingsObserved": 1539,
     "releasesObserved": 1552,
-    "inCustody": 455,
-    "uniquePeople": 1864
+    "inCustody": 456,
+    "uniquePeople": 1865
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-27",
-      "booked": 11,
+      "booked": 12,
       "released": 1
     }
   ],
@@ -218,7 +218,7 @@
     },
     {
       "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
-      "count": 139,
+      "count": 140,
       "pct": 1.7
     },
     {
@@ -253,7 +253,7 @@
     },
     {
       "name": "IGNITION INTERLOCK VIOL-NOTATION ON DR REC-VERIFY INTERLOCK",
-      "count": 100,
+      "count": 101,
       "pct": 1.2
     },
     {
@@ -272,12 +272,12 @@
     {
       "name": "VPD",
       "count": 537,
-      "pct": 27,
+      "pct": 26.9,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
-      "count": 260,
+      "count": 261,
       "pct": 13.1,
       "label": "CLS"
     },
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1361,
-      "pct": 19,
+      "count": 1364,
+      "pct": 19.1,
       "label": "District Court (DARR)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3909,
+      "count": 3910,
       "pct": 46.7,
       "label": "Gross Misdemeanor"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 912,
+      "count": 914,
       "pct": 10.9,
       "label": "Misdemeanor"
     },
@@ -520,8 +520,8 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1553,
-      "pct": 18.5
+      "count": 1556,
+      "pct": 18.6
     },
     {
       "name": "APPEAL BOND",
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1108.7
   },
   "bond": {
-    "withBond": 304,
+    "withBond": 305,
     "noBond": 151,
     "medianBond": 30000,
     "maxBond": 20225000,
-    "totalBond": 87230575
+    "totalBond": 87237575
   },
   "chargesPerBooking": 4.2
 }
