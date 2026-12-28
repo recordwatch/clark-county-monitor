@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T08:15:27",
+  "generatedAt": "2026-12-28T08:38:21",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2018,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-28",
-      "booked": 5,
+      "booked": 7,
       "released": 0
     }
   ],
@@ -179,7 +179,7 @@
     {
       "name": "THEFT-3",
       "count": 282,
-      "pct": 3.4
+      "pct": 3.3
     },
     {
       "name": "PROTECTION ORDER VIOL PREV CONVICTI",
@@ -339,7 +339,7 @@
     },
     {
       "name": "S3",
-      "count": 830,
+      "count": 833,
       "pct": 11.6,
       "label": "Superior Court (S3)"
     },
@@ -350,16 +350,16 @@
       "label": "Superior Court (S10)"
     },
     {
-      "name": "S12",
-      "count": 690,
-      "pct": 9.6,
-      "label": "Superior Court (S12)"
-    },
-    {
       "name": "S8",
-      "count": 686,
+      "count": 691,
       "pct": 9.6,
       "label": "Superior Court (S8)"
+    },
+    {
+      "name": "S12",
+      "count": 687,
+      "pct": 9.6,
+      "label": "Superior Court (S12)"
     },
     {
       "name": "D1",
@@ -387,7 +387,7 @@
     },
     {
       "name": "D5",
-      "count": 191,
+      "count": 194,
       "pct": 2.7,
       "label": "District Court (D5)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3927,
+      "count": 3929,
       "pct": 46.8,
       "label": "Gross Misdemeanor"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 916,
+      "count": 917,
       "pct": 10.9,
       "label": "Misdemeanor"
     },
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4550,
+      "count": 4553,
       "pct": 54.2
     },
     {
@@ -564,8 +564,8 @@
         "count": 111
       }
     ],
-    "currentMedianDaysHeld": 59.7,
-    "currentLongestDaysHeld": 1109.3
+    "currentMedianDaysHeld": 59.6,
+    "currentLongestDaysHeld": 1109.4
   },
   "bond": {
     "withBond": 310,
