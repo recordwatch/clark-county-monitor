@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T23:15:27",
+  "generatedAt": "2026-12-27T23:38:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2010,
-    "bookingsObserved": 1541,
+    "bookingsTracked": 2011,
+    "bookingsObserved": 1542,
     "releasesObserved": 1552,
-    "inCustody": 458,
+    "inCustody": 459,
     "uniquePeople": 1866
   },
   "bookingsByDay": [
@@ -193,7 +193,7 @@
     },
     {
       "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
-      "count": 196,
+      "count": 197,
       "pct": 2.3
     },
     {
@@ -402,12 +402,12 @@
     {
       "name": "GM",
       "count": 3913,
-      "pct": 46.8,
+      "pct": 46.7,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1782,
+      "count": 1783,
       "pct": 21.3,
       "label": "Class C Felony"
     },
@@ -456,13 +456,13 @@
     },
     {
       "name": "B",
-      "count": 21,
-      "pct": 4.8
+      "count": 22,
+      "pct": 5.1
     },
     {
       "name": "C",
       "count": 28,
-      "pct": 6.5
+      "pct": 6.4
     },
     {
       "name": "D",
@@ -477,12 +477,12 @@
     {
       "name": "F",
       "count": 102,
-      "pct": 23.5
+      "pct": 23.4
     },
     {
       "name": "G",
       "count": 102,
-      "pct": 23.5
+      "pct": 23.4
     },
     {
       "name": "H",
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 306,
-    "noBond": 152,
+    "noBond": 153,
     "medianBond": 30000,
     "maxBond": 20225000,
     "totalBond": 87243075
