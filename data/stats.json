@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T19:15:26",
+  "generatedAt": "2026-12-27T19:38:21",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2009,
-    "bookingsObserved": 1540,
+    "bookingsTracked": 2010,
+    "bookingsObserved": 1541,
     "releasesObserved": 1552,
-    "inCustody": 457,
-    "uniquePeople": 1865
+    "inCustody": 458,
+    "uniquePeople": 1866
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-27",
-      "booked": 13,
+      "booked": 14,
       "released": 1
     }
   ],
@@ -243,7 +243,7 @@
     },
     {
       "name": "THEFT-2",
-      "count": 105,
+      "count": 106,
       "pct": 1.3
     },
     {
@@ -271,8 +271,8 @@
     },
     {
       "name": "VPD",
-      "count": 537,
-      "pct": 26.9,
+      "count": 538,
+      "pct": 27,
       "label": "Vancouver Police"
     },
     {
@@ -407,7 +407,7 @@
     },
     {
       "name": "FC",
-      "count": 1780,
+      "count": 1782,
       "pct": 21.3,
       "label": "Class C Felony"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 24,
-      "pct": 5.5
+      "count": 25,
+      "pct": 5.8
     },
     {
       "name": "C",
@@ -467,7 +467,7 @@
     {
       "name": "D",
       "count": 34,
-      "pct": 7.9
+      "pct": 7.8
     },
     {
       "name": "E",
@@ -482,7 +482,7 @@
     {
       "name": "G",
       "count": 102,
-      "pct": 23.6
+      "pct": 23.5
     },
     {
       "name": "H",
@@ -515,12 +515,12 @@
     },
     {
       "name": "COMBINED",
-      "count": 2281,
+      "count": 2282,
       "pct": 27.2
     },
     {
       "name": "BAIL BOND",
-      "count": 1556,
+      "count": 1557,
       "pct": 18.6
     },
     {
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1108.8
   },
   "bond": {
-    "withBond": 305,
+    "withBond": 306,
     "noBond": 152,
     "medianBond": 30000,
     "maxBond": 20225000,
-    "totalBond": 87237575
+    "totalBond": 87243075
   },
   "chargesPerBooking": 4.2
 }
