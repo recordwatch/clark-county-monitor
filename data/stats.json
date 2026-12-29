@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T20:55:24",
+  "generatedAt": "2026-12-28T21:15:26",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2028,
     "bookingsObserved": 1559,
-    "releasesObserved": 1574,
-    "inCustody": 454,
+    "releasesObserved": 1575,
+    "inCustody": 453,
     "uniquePeople": 1877
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-28",
       "booked": 17,
-      "released": 22
+      "released": 23
     }
   ],
   "topCharges": [
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 935,
-      "pct": 46.4,
+      "count": 936,
+      "pct": 46.5,
       "label": "SO6"
     },
     {
@@ -289,7 +289,7 @@
     },
     {
       "name": "BGP",
-      "count": 35,
+      "count": 34,
       "pct": 1.7,
       "label": "BGP"
     },
@@ -476,8 +476,8 @@
     },
     {
       "name": "F",
-      "count": 98,
-      "pct": 22.8
+      "count": 97,
+      "pct": 22.6
     },
     {
       "name": "G",
@@ -503,24 +503,24 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1556,
+      "count": 1557,
       "pct": 100
     }
   ],
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4584,
-      "pct": 54.3
+      "count": 4578,
+      "pct": 54.2
     },
     {
       "name": "COMBINED",
-      "count": 2284,
+      "count": 2289,
       "pct": 27.1
     },
     {
       "name": "BAIL BOND",
-      "count": 1570,
+      "count": 1571,
       "pct": 18.6
     },
     {
@@ -530,7 +530,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 1571,
+    "releasedCount": 1572,
     "medianDays": 2.6,
     "meanDays": 27,
     "buckets": [
@@ -540,7 +540,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 577
+        "count": 578
       },
       {
         "label": "3–7 days",
@@ -559,15 +559,15 @@
         "count": 111
       }
     ],
-    "currentMedianDaysHeld": 61.5,
+    "currentMedianDaysHeld": 61.6,
     "currentLongestDaysHeld": 1109.9
   },
   "bond": {
-    "withBond": 305,
-    "noBond": 149,
+    "withBond": 306,
+    "noBond": 147,
     "medianBond": 30000,
     "maxBond": 20225000,
-    "totalBond": 86654025
+    "totalBond": 86704025
   },
   "chargesPerBooking": 4.2
 }
