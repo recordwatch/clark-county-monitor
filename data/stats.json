@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:55:25",
+  "generatedAt": "2026-12-28T18:03:15",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2028,
@@ -178,7 +178,7 @@
     },
     {
       "name": "THEFT-3",
-      "count": 282,
+      "count": 283,
       "pct": 3.3
     },
     {
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1382,
-      "pct": 19.2,
+      "count": 1380,
+      "pct": 19.1,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 884,
-      "pct": 12.3,
+      "count": 892,
+      "pct": 12.4,
       "label": "Superior Court (S9)"
     },
     {
@@ -351,8 +351,8 @@
     },
     {
       "name": "S8",
-      "count": 732,
-      "pct": 10.2,
+      "count": 724,
+      "pct": 10,
       "label": "Superior Court (S8)"
     },
     {
@@ -363,7 +363,7 @@
     },
     {
       "name": "D1",
-      "count": 250,
+      "count": 252,
       "pct": 3.5,
       "label": "District Court (D1)"
     },
@@ -386,22 +386,22 @@
       "label": "District Court (D2)"
     },
     {
+      "name": "D6",
+      "count": 197,
+      "pct": 2.7,
+      "label": "District Court (D6)"
+    },
+    {
       "name": "D5",
       "count": 197,
       "pct": 2.7,
       "label": "District Court (D5)"
-    },
-    {
-      "name": "D6",
-      "count": 196,
-      "pct": 2.7,
-      "label": "District Court (D6)"
     }
   ],
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3950,
+      "count": 3952,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4593,
+      "count": 4595,
       "pct": 54.4
     },
     {
@@ -560,7 +560,7 @@
       }
     ],
     "currentMedianDaysHeld": 59.7,
-    "currentLongestDaysHeld": 1109.7
+    "currentLongestDaysHeld": 1109.8
   },
   "bond": {
     "withBond": 309,
