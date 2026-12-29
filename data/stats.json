@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T09:40:59",
+  "generatedAt": "2026-12-29T09:55:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2034,
@@ -188,8 +188,8 @@
     },
     {
       "name": "ASSAULT-4",
-      "count": 216,
-      "pct": 2.5
+      "count": 217,
+      "pct": 2.6
     },
     {
       "name": "UNLAWFUL CAMPING",
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1357,
+      "count": 1358,
       "pct": 18.8,
       "label": "District Court (DARR)"
     },
@@ -363,7 +363,7 @@
     },
     {
       "name": "D1",
-      "count": 262,
+      "count": 261,
       "pct": 3.6,
       "label": "District Court (D1)"
     },
@@ -375,7 +375,7 @@
     },
     {
       "name": "D4",
-      "count": 241,
+      "count": 242,
       "pct": 3.3,
       "label": "District Court (D4)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3964,
+      "count": 3965,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 22,
-      "pct": 5.2
+      "count": 23,
+      "pct": 5.4
     },
     {
       "name": "C",
@@ -472,7 +472,7 @@
     {
       "name": "E",
       "count": 103,
-      "pct": 24.4
+      "pct": 24.3
     },
     {
       "name": "F",
@@ -482,7 +482,7 @@
     {
       "name": "G",
       "count": 103,
-      "pct": 24.4
+      "pct": 24.3
     },
     {
       "name": "H",
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4548,
+      "count": 4549,
       "pct": 53.8
     },
     {
