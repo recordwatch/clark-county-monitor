@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T16:55:24",
+  "generatedAt": "2026-12-28T17:15:26",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2026,
-    "bookingsObserved": 1557,
+    "bookingsTracked": 2028,
+    "bookingsObserved": 1559,
     "releasesObserved": 1556,
-    "inCustody": 470,
-    "uniquePeople": 1875
+    "inCustody": 472,
+    "uniquePeople": 1877
   },
   "bookingsByDay": [
     {
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 481,
+      "count": 482,
       "pct": 5.7
     },
     {
@@ -277,7 +277,7 @@
     },
     {
       "name": "CLS",
-      "count": 265,
+      "count": 266,
       "pct": 13.2,
       "label": "CLS"
     },
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1395,
-      "pct": 19.4,
+      "count": 1386,
+      "pct": 19.2,
       "label": "District Court (DARR)"
     },
     {
@@ -387,21 +387,21 @@
     },
     {
       "name": "D5",
-      "count": 194,
+      "count": 197,
       "pct": 2.7,
       "label": "District Court (D5)"
     },
     {
       "name": "D6",
-      "count": 187,
-      "pct": 2.6,
+      "count": 191,
+      "pct": 2.7,
       "label": "District Court (D6)"
     }
   ],
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3948,
+      "count": 3949,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -425,7 +425,7 @@
     },
     {
       "name": "FA",
-      "count": 379,
+      "count": 380,
       "pct": 4.5,
       "label": "Class A Felony"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 26,
-      "pct": 5.8
+      "count": 27,
+      "pct": 6
     },
     {
       "name": "C",
@@ -477,12 +477,12 @@
     {
       "name": "F",
       "count": 102,
-      "pct": 22.9
+      "pct": 22.8
     },
     {
       "name": "G",
       "count": 107,
-      "pct": 24
+      "pct": 23.9
     },
     {
       "name": "H",
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4591,
+      "count": 4592,
       "pct": 54.4
     },
     {
@@ -569,7 +569,7 @@
   },
   "bond": {
     "withBond": 310,
-    "noBond": 160,
+    "noBond": 162,
     "medianBond": 29000,
     "maxBond": 20225000,
     "totalBond": 86627025
