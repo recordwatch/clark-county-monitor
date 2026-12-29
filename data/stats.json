@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:38:23",
+  "generatedAt": "2026-12-29T08:55:27",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2032,
@@ -238,7 +238,7 @@
     },
     {
       "name": "MALICIOUS MISCHIEF-3 - DV",
-      "count": 117,
+      "count": 118,
       "pct": 1.4
     },
     {
@@ -271,14 +271,14 @@
     },
     {
       "name": "VPD",
-      "count": 536,
-      "pct": 26.6,
+      "count": 535,
+      "pct": 26.5,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
-      "count": 261,
-      "pct": 12.9,
+      "count": 262,
+      "pct": 13,
       "label": "CLS"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1355,
+      "count": 1356,
       "pct": 18.8,
       "label": "District Court (DARR)"
     },
@@ -345,19 +345,19 @@
     },
     {
       "name": "S3",
-      "count": 809,
+      "count": 808,
       "pct": 11.2,
       "label": "Superior Court (S3)"
     },
     {
       "name": "S8",
-      "count": 730,
+      "count": 732,
       "pct": 10.1,
       "label": "Superior Court (S8)"
     },
     {
       "name": "S12",
-      "count": 699,
+      "count": 698,
       "pct": 9.7,
       "label": "Superior Court (S12)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3962,
+      "count": 3963,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -508,14 +508,14 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1568,
+      "count": 1569,
       "pct": 100
     }
   ],
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4547,
+      "count": 4548,
       "pct": 53.8
     },
     {
