@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:15:39",
+  "generatedAt": "2026-12-29T11:38:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2035,
@@ -193,8 +193,8 @@
     },
     {
       "name": "UNLAWFUL CAMPING",
-      "count": 199,
-      "pct": 2.3
+      "count": 202,
+      "pct": 2.4
     },
     {
       "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
@@ -271,7 +271,7 @@
     },
     {
       "name": "VPD",
-      "count": 536,
+      "count": 538,
       "pct": 26.6,
       "label": "Vancouver Police"
     },
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1361,
-      "pct": 18.8,
+      "count": 1367,
+      "pct": 18.9,
       "label": "District Court (DARR)"
     },
     {
@@ -358,7 +358,7 @@
     {
       "name": "S12",
       "count": 698,
-      "pct": 9.7,
+      "pct": 9.6,
       "label": "Superior Court (S12)"
     },
     {
@@ -388,7 +388,7 @@
     {
       "name": "D2",
       "count": 206,
-      "pct": 2.9,
+      "pct": 2.8,
       "label": "District Court (D2)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3967,
+      "count": 3968,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 933,
+      "count": 934,
       "pct": 11,
       "label": "Misdemeanor"
     },
@@ -515,18 +515,18 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4549,
-      "pct": 53.8
+      "count": 4551,
+      "pct": 53.7
     },
     {
       "name": "COMBINED",
-      "count": 2319,
+      "count": 2320,
       "pct": 27.4
     },
     {
       "name": "BAIL BOND",
-      "count": 1593,
-      "pct": 18.8
+      "count": 1598,
+      "pct": 18.9
     },
     {
       "name": "APPEAL BOND",
@@ -568,9 +568,9 @@
     "currentLongestDaysHeld": 1110.5
   },
   "bond": {
-    "withBond": 315,
-    "noBond": 131,
-    "medianBond": 27500,
+    "withBond": 316,
+    "noBond": 130,
+    "medianBond": 26750,
     "maxBond": 20225000,
     "totalBond": 86828675
   },
