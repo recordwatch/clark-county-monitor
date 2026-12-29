@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:55:24",
+  "generatedAt": "2026-12-29T15:00:35",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2038,
@@ -351,7 +351,7 @@
     },
     {
       "name": "S8",
-      "count": 740,
+      "count": 742,
       "pct": 10.2,
       "label": "Superior Court (S8)"
     },
@@ -402,7 +402,7 @@
     {
       "name": "GM",
       "count": 3969,
-      "pct": 46.9,
+      "pct": 46.8,
       "label": "Gross Misdemeanor"
     },
     {
@@ -437,7 +437,7 @@
     },
     {
       "name": "O",
-      "count": 59,
+      "count": 61,
       "pct": 0.7,
       "label": "O"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 23,
-      "pct": 5.4
+      "count": 22,
+      "pct": 5.2
     },
     {
       "name": "C",
@@ -481,8 +481,8 @@
     },
     {
       "name": "G",
-      "count": 102,
-      "pct": 24.1
+      "count": 103,
+      "pct": 24.3
     },
     {
       "name": "H",
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4556,
+      "count": 4558,
       "pct": 53.8
     },
     {
