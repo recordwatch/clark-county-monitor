@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T18:15:36",
+  "generatedAt": "2026-12-28T18:38:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2028,
     "bookingsObserved": 1559,
-    "releasesObserved": 1559,
-    "inCustody": 469,
+    "releasesObserved": 1560,
+    "inCustody": 468,
     "uniquePeople": 1877
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-28",
       "booked": 17,
-      "released": 7
+      "released": 8
     }
   ],
   "topCharges": [
@@ -452,7 +452,7 @@
     {
       "name": "A",
       "count": 14,
-      "pct": 3.1
+      "pct": 3.2
     },
     {
       "name": "B",
@@ -462,7 +462,7 @@
     {
       "name": "C",
       "count": 30,
-      "pct": 6.7
+      "pct": 6.8
     },
     {
       "name": "D",
@@ -477,22 +477,22 @@
     {
       "name": "F",
       "count": 102,
-      "pct": 22.9
+      "pct": 23
     },
     {
       "name": "G",
       "count": 106,
-      "pct": 23.8
+      "pct": 23.9
     },
     {
       "name": "H",
-      "count": 18,
-      "pct": 4
+      "count": 17,
+      "pct": 3.8
     },
     {
       "name": "JDH",
       "count": 2,
-      "pct": 0.4
+      "pct": 0.5
     },
     {
       "name": "M",
@@ -503,7 +503,7 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1541,
+      "count": 1542,
       "pct": 100
     }
   ],
@@ -530,7 +530,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 1556,
+    "releasedCount": 1557,
     "medianDays": 2.6,
     "meanDays": 27.2,
     "buckets": [
@@ -544,7 +544,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 228
+        "count": 229
       },
       {
         "label": "1–4 weeks",
@@ -559,15 +559,15 @@
         "count": 111
       }
     ],
-    "currentMedianDaysHeld": 59.8,
+    "currentMedianDaysHeld": 59.9,
     "currentLongestDaysHeld": 1109.8
   },
   "bond": {
-    "withBond": 308,
+    "withBond": 307,
     "noBond": 161,
-    "medianBond": 29000,
+    "medianBond": 30000,
     "maxBond": 20225000,
-    "totalBond": 86570525
+    "totalBond": 86569525
   },
   "chargesPerBooking": 4.2
 }
