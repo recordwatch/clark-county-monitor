@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T12:55:25",
+  "generatedAt": "2026-12-29T13:15:32",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2037,
-    "bookingsObserved": 1568,
+    "bookingsTracked": 2038,
+    "bookingsObserved": 1569,
     "releasesObserved": 1589,
-    "inCustody": 448,
-    "uniquePeople": 1885
+    "inCustody": 449,
+    "uniquePeople": 1886
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-29",
-      "booked": 8,
+      "booked": 9,
       "released": 6
     }
   ],
@@ -213,8 +213,8 @@
     },
     {
       "name": "ASSAULT-2 -DV",
-      "count": 147,
-      "pct": 1.7
+      "count": 151,
+      "pct": 1.8
     },
     {
       "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
@@ -312,16 +312,16 @@
       "label": "RPD"
     },
     {
-      "name": "TRB",
-      "count": 20,
-      "pct": 1,
-      "label": "TRB"
-    },
-    {
       "name": "WGP",
       "count": 20,
       "pct": 1,
       "label": "WGP"
+    },
+    {
+      "name": "TRB",
+      "count": 20,
+      "pct": 1,
+      "label": "TRB"
     }
   ],
   "courts": [
@@ -345,8 +345,8 @@
     },
     {
       "name": "S3",
-      "count": 808,
-      "pct": 11.2,
+      "count": 807,
+      "pct": 11.1,
       "label": "Superior Court (S3)"
     },
     {
@@ -407,13 +407,13 @@
     },
     {
       "name": "FC",
-      "count": 1791,
+      "count": 1793,
       "pct": 21.2,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1198,
+      "count": 1202,
       "pct": 14.2,
       "label": "Class B Felony"
     },
@@ -565,11 +565,11 @@
       }
     ],
     "currentMedianDaysHeld": 62.9,
-    "currentLongestDaysHeld": 1110.5
+    "currentLongestDaysHeld": 1110.6
   },
   "bond": {
     "withBond": 316,
-    "noBond": 132,
+    "noBond": 133,
     "medianBond": 26750,
     "maxBond": 20225000,
     "totalBond": 86828675
