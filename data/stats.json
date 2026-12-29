@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:15:25",
+  "generatedAt": "2026-12-28T23:38:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2028,
@@ -163,8 +163,8 @@
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 833,
-      "pct": 9.8
+      "count": 834,
+      "pct": 9.9
     },
     {
       "name": "ASSAULT-4 - DV",
@@ -265,20 +265,20 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 947,
-      "pct": 47,
+      "count": 949,
+      "pct": 47.1,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 536,
+      "count": 535,
       "pct": 26.6,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
-      "count": 261,
-      "pct": 13,
+      "count": 260,
+      "pct": 12.9,
       "label": "CLS"
     },
     {
@@ -345,13 +345,13 @@
     },
     {
       "name": "S10",
-      "count": 809,
+      "count": 811,
       "pct": 11.2,
       "label": "Superior Court (S10)"
     },
     {
       "name": "S8",
-      "count": 708,
+      "count": 707,
       "pct": 9.8,
       "label": "Superior Court (S8)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3953,
+      "count": 3954,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -510,18 +510,18 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4549,
+      "count": 4547,
       "pct": 53.9
     },
     {
       "name": "COMBINED",
-      "count": 2310,
+      "count": 2311,
       "pct": 27.4
     },
     {
       "name": "BAIL BOND",
-      "count": 1582,
-      "pct": 18.7
+      "count": 1584,
+      "pct": 18.8
     },
     {
       "name": "APPEAL BOND",
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1110
   },
   "bond": {
-    "withBond": 308,
-    "noBond": 137,
+    "withBond": 310,
+    "noBond": 135,
     "medianBond": 30000,
     "maxBond": 20225000,
-    "totalBond": 86807425
+    "totalBond": 86819925
   },
   "chargesPerBooking": 4.2
 }
