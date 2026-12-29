@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:38:22",
+  "generatedAt": "2026-12-29T10:55:24",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2035,
@@ -520,12 +520,12 @@
     },
     {
       "name": "COMBINED",
-      "count": 2317,
+      "count": 2319,
       "pct": 27.4
     },
     {
       "name": "BAIL BOND",
-      "count": 1595,
+      "count": 1593,
       "pct": 18.8
     },
     {
@@ -565,14 +565,14 @@
       }
     ],
     "currentMedianDaysHeld": 63.1,
-    "currentLongestDaysHeld": 1110.4
+    "currentLongestDaysHeld": 1110.5
   },
   "bond": {
     "withBond": 315,
     "noBond": 131,
-    "medianBond": 28000,
+    "medianBond": 27500,
     "maxBond": 20225000,
-    "totalBond": 86848675
+    "totalBond": 86828675
   },
   "chargesPerBooking": 4.2
 }
