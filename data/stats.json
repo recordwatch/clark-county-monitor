@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:15:25",
+  "generatedAt": "2026-12-29T14:38:20",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2038,
@@ -413,7 +413,7 @@
     },
     {
       "name": "FB",
-      "count": 1202,
+      "count": 1203,
       "pct": 14.2,
       "label": "Class B Felony"
     },
@@ -451,13 +451,13 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 12,
-      "pct": 2.8
+      "count": 13,
+      "pct": 3.1
     },
     {
       "name": "B",
-      "count": 27,
-      "pct": 6.4
+      "count": 23,
+      "pct": 5.4
     },
     {
       "name": "C",
@@ -476,8 +476,8 @@
     },
     {
       "name": "F",
-      "count": 93,
-      "pct": 21.9
+      "count": 96,
+      "pct": 22.6
     },
     {
       "name": "G",
@@ -515,8 +515,8 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4555,
-      "pct": 53.7
+      "count": 4556,
+      "pct": 53.8
     },
     {
       "name": "COMBINED",
