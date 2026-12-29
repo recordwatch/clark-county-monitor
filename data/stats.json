@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T08:15:27",
+  "generatedAt": "2026-12-29T08:38:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2032,
     "bookingsObserved": 1563,
-    "releasesObserved": 1586,
-    "inCustody": 446,
+    "releasesObserved": 1587,
+    "inCustody": 445,
     "uniquePeople": 1881
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-29",
       "booked": 4,
-      "released": 3
+      "released": 4
     }
   ],
   "topCharges": [
@@ -338,26 +338,26 @@
       "label": "Superior Court (S9)"
     },
     {
-      "name": "S3",
-      "count": 818,
-      "pct": 11.3,
-      "label": "Superior Court (S3)"
-    },
-    {
       "name": "S10",
       "count": 811,
       "pct": 11.2,
       "label": "Superior Court (S10)"
     },
     {
+      "name": "S3",
+      "count": 809,
+      "pct": 11.2,
+      "label": "Superior Court (S3)"
+    },
+    {
       "name": "S8",
-      "count": 712,
-      "pct": 9.9,
+      "count": 730,
+      "pct": 10.1,
       "label": "Superior Court (S8)"
     },
     {
       "name": "S12",
-      "count": 702,
+      "count": 699,
       "pct": 9.7,
       "label": "Superior Court (S12)"
     },
@@ -472,22 +472,22 @@
     {
       "name": "E",
       "count": 103,
-      "pct": 24.4
+      "pct": 24.5
     },
     {
       "name": "F",
-      "count": 96,
-      "pct": 22.7
+      "count": 95,
+      "pct": 22.6
     },
     {
       "name": "G",
       "count": 103,
-      "pct": 24.4
+      "pct": 24.5
     },
     {
       "name": "H",
       "count": 12,
-      "pct": 2.8
+      "pct": 2.9
     },
     {
       "name": "IR",
@@ -535,7 +535,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 1583,
+    "releasedCount": 1584,
     "medianDays": 2.6,
     "meanDays": 26.8,
     "buckets": [
@@ -549,7 +549,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 239
+        "count": 240
       },
       {
         "label": "1–4 weeks",
@@ -564,12 +564,12 @@
         "count": 111
       }
     ],
-    "currentMedianDaysHeld": 63,
-    "currentLongestDaysHeld": 1110.3
+    "currentMedianDaysHeld": 63.3,
+    "currentLongestDaysHeld": 1110.4
   },
   "bond": {
     "withBond": 315,
-    "noBond": 131,
+    "noBond": 130,
     "medianBond": 28000,
     "maxBond": 20225000,
     "totalBond": 86853175
