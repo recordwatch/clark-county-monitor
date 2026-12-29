@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:38:30",
+  "generatedAt": "2026-12-29T13:55:24",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2038,
@@ -351,7 +351,7 @@
     },
     {
       "name": "S8",
-      "count": 738,
+      "count": 740,
       "pct": 10.2,
       "label": "Superior Court (S8)"
     },
@@ -520,13 +520,13 @@
     },
     {
       "name": "COMBINED",
-      "count": 2320,
+      "count": 2322,
       "pct": 27.4
     },
     {
       "name": "BAIL BOND",
-      "count": 1598,
-      "pct": 18.9
+      "count": 1597,
+      "pct": 18.8
     },
     {
       "name": "APPEAL BOND",
@@ -572,7 +572,7 @@
     "noBond": 133,
     "medianBond": 26750,
     "maxBond": 20225000,
-    "totalBond": 86828675
+    "totalBond": 86837775
   },
   "chargesPerBooking": 4.2
 }
