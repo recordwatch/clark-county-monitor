@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T12:15:27",
+  "generatedAt": "2026-12-29T12:38:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2035,
-    "bookingsObserved": 1566,
+    "bookingsTracked": 2036,
+    "bookingsObserved": 1567,
     "releasesObserved": 1589,
-    "inCustody": 446,
-    "uniquePeople": 1883
+    "inCustody": 447,
+    "uniquePeople": 1884
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-29",
-      "booked": 7,
+      "booked": 8,
       "released": 6
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 383,
+      "count": 384,
       "pct": 4.5
     },
     {
@@ -271,8 +271,8 @@
     },
     {
       "name": "VPD",
-      "count": 538,
-      "pct": 26.6,
+      "count": 539,
+      "pct": 26.7,
       "label": "Vancouver Police"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3968,
+      "count": 3969,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 25,
-      "pct": 5.9
+      "count": 26,
+      "pct": 6.1
     },
     {
       "name": "C",
@@ -472,7 +472,7 @@
     {
       "name": "E",
       "count": 103,
-      "pct": 24.4
+      "pct": 24.3
     },
     {
       "name": "F",
@@ -482,7 +482,7 @@
     {
       "name": "G",
       "count": 103,
-      "pct": 24.4
+      "pct": 24.3
     },
     {
       "name": "H",
@@ -515,7 +515,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4551,
+      "count": 4552,
       "pct": 53.7
     },
     {
@@ -569,7 +569,7 @@
   },
   "bond": {
     "withBond": 316,
-    "noBond": 130,
+    "noBond": 131,
     "medianBond": 26750,
     "maxBond": 20225000,
     "totalBond": 86828675
