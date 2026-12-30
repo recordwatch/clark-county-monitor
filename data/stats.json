@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T10:15:41",
+  "generatedAt": "2026-12-30T10:38:21",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2050,
@@ -333,13 +333,13 @@
     },
     {
       "name": "S9",
-      "count": 884,
+      "count": 883,
       "pct": 12.1,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S3",
-      "count": 823,
+      "count": 822,
       "pct": 11.3,
       "label": "Superior Court (S3)"
     },
@@ -351,8 +351,8 @@
     },
     {
       "name": "S8",
-      "count": 745,
-      "pct": 10.2,
+      "count": 747,
+      "pct": 10.3,
       "label": "Superior Court (S8)"
     },
     {
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 26,
-      "pct": 6.4
+      "count": 28,
+      "pct": 6.8
     },
     {
       "name": "C",
@@ -471,8 +471,8 @@
     },
     {
       "name": "E",
-      "count": 100,
-      "pct": 24.4
+      "count": 101,
+      "pct": 24.7
     },
     {
       "name": "F",
@@ -481,8 +481,8 @@
     },
     {
       "name": "G",
-      "count": 96,
-      "pct": 23.5
+      "count": 94,
+      "pct": 23
     },
     {
       "name": "H",
@@ -496,8 +496,8 @@
     },
     {
       "name": "M",
-      "count": 8,
-      "pct": 2
+      "count": 7,
+      "pct": 1.7
     }
   ],
   "releaseStatus": [
@@ -559,7 +559,7 @@
         "count": 112
       }
     ],
-    "currentMedianDaysHeld": 66.3,
+    "currentMedianDaysHeld": 66.4,
     "currentLongestDaysHeld": 1111.4
   },
   "bond": {
