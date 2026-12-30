@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:55:23",
+  "generatedAt": "2026-12-30T07:15:27",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2047,
@@ -228,8 +228,8 @@
     },
     {
       "name": "RESISTING ARREST",
-      "count": 132,
-      "pct": 1.5
+      "count": 133,
+      "pct": 1.6
     },
     {
       "name": "FUGITIVE",
@@ -333,8 +333,8 @@
     },
     {
       "name": "S9",
-      "count": 901,
-      "pct": 12.4,
+      "count": 893,
+      "pct": 12.3,
       "label": "Superior Court (S9)"
     },
     {
@@ -351,14 +351,14 @@
     },
     {
       "name": "S8",
-      "count": 701,
-      "pct": 9.7,
+      "count": 710,
+      "pct": 9.8,
       "label": "Superior Court (S8)"
     },
     {
       "name": "S12",
-      "count": 701,
-      "pct": 9.7,
+      "count": 700,
+      "pct": 9.6,
       "label": "Superior Court (S12)"
     },
     {
@@ -381,7 +381,7 @@
     },
     {
       "name": "D6",
-      "count": 224,
+      "count": 227,
       "pct": 3.1,
       "label": "District Court (D6)"
     },
@@ -408,7 +408,7 @@
     {
       "name": "FC",
       "count": 1798,
-      "pct": 21.2,
+      "pct": 21.1,
       "label": "Class C Felony"
     },
     {
@@ -419,8 +419,8 @@
     },
     {
       "name": "M",
-      "count": 937,
-      "pct": 11,
+      "count": 940,
+      "pct": 11.1,
       "label": "Misdemeanor"
     },
     {
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4602,
+      "count": 4605,
       "pct": 54.1
     },
     {
