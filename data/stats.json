@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T14:55:24",
+  "generatedAt": "2026-12-30T15:15:26",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2057,
-    "bookingsObserved": 1588,
+    "bookingsTracked": 2059,
+    "bookingsObserved": 1590,
     "releasesObserved": 1623,
-    "inCustody": 434,
-    "uniquePeople": 1900
+    "inCustody": 436,
+    "uniquePeople": 1901
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-30",
-      "booked": 10,
+      "booked": 11,
       "released": 14
     }
   ],
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 838,
+      "count": 839,
       "pct": 9.8
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1383,
-      "pct": 19,
+      "count": 1379,
+      "pct": 18.9,
       "label": "District Court (DARR)"
     },
     {
@@ -351,7 +351,7 @@
     },
     {
       "name": "S8",
-      "count": 773,
+      "count": 774,
       "pct": 10.6,
       "label": "Superior Court (S8)"
     },
@@ -387,7 +387,7 @@
     },
     {
       "name": "D5",
-      "count": 198,
+      "count": 200,
       "pct": 2.7,
       "label": "District Court (D5)"
     },
@@ -401,14 +401,14 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4007,
+      "count": 4009,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1800,
-      "pct": 21,
+      "count": 1801,
+      "pct": 21.1,
       "label": "Class C Felony"
     },
     {
@@ -456,33 +456,33 @@
     },
     {
       "name": "B",
-      "count": 32,
-      "pct": 7.8
+      "count": 34,
+      "pct": 8.2
     },
     {
       "name": "C",
-      "count": 29,
-      "pct": 7.1
+      "count": 28,
+      "pct": 6.8
     },
     {
       "name": "D",
       "count": 32,
-      "pct": 7.8
+      "pct": 7.7
     },
     {
       "name": "E",
-      "count": 101,
-      "pct": 24.6
+      "count": 102,
+      "pct": 24.7
     },
     {
       "name": "F",
       "count": 89,
-      "pct": 21.7
+      "pct": 21.5
     },
     {
       "name": "G",
       "count": 95,
-      "pct": 23.1
+      "pct": 23
     },
     {
       "name": "H",
@@ -515,12 +515,12 @@
     },
     {
       "name": "COMBINED",
-      "count": 2310,
+      "count": 2311,
       "pct": 27
     },
     {
       "name": "BAIL BOND",
-      "count": 1612,
+      "count": 1611,
       "pct": 18.8
     },
     {
@@ -559,15 +559,15 @@
         "count": 112
       }
     ],
-    "currentMedianDaysHeld": 66.7,
+    "currentMedianDaysHeld": 66.5,
     "currentLongestDaysHeld": 1111.6
   },
   "bond": {
     "withBond": 313,
-    "noBond": 121,
+    "noBond": 123,
     "medianBond": 27500,
     "maxBond": 20225000,
-    "totalBond": 86786975
+    "totalBond": 86784975
   },
   "chargesPerBooking": 4.2
 }
