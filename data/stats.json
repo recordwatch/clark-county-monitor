@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:38:21",
+  "generatedAt": "2026-12-29T23:55:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2042,
@@ -193,7 +193,7 @@
     },
     {
       "name": "UNLAWFUL CAMPING",
-      "count": 204,
+      "count": 202,
       "pct": 2.4
     },
     {
@@ -229,7 +229,7 @@
     {
       "name": "RESISTING ARREST",
       "count": 132,
-      "pct": 1.5
+      "pct": 1.6
     },
     {
       "name": "FUGITIVE",
@@ -289,7 +289,7 @@
     },
     {
       "name": "BGP",
-      "count": 34,
+      "count": 35,
       "pct": 1.7,
       "label": "BGP"
     },
@@ -350,16 +350,16 @@
       "label": "Superior Court (S10)"
     },
     {
+      "name": "S8",
+      "count": 701,
+      "pct": 9.7,
+      "label": "Superior Court (S8)"
+    },
+    {
       "name": "S12",
       "count": 701,
       "pct": 9.7,
       "label": "Superior Court (S12)"
-    },
-    {
-      "name": "S8",
-      "count": 696,
-      "pct": 9.6,
-      "label": "Superior Court (S8)"
     },
     {
       "name": "D1",
@@ -402,7 +402,7 @@
     {
       "name": "GM",
       "count": 3976,
-      "pct": 46.8,
+      "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
     {
@@ -419,8 +419,8 @@
     },
     {
       "name": "M",
-      "count": 939,
-      "pct": 11.1,
+      "count": 936,
+      "pct": 11,
       "label": "Misdemeanor"
     },
     {
@@ -515,18 +515,18 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4597,
+      "count": 4594,
       "pct": 54.1
     },
     {
       "name": "COMBINED",
-      "count": 2308,
+      "count": 2309,
       "pct": 27.2
     },
     {
       "name": "BAIL BOND",
-      "count": 1594,
-      "pct": 18.8
+      "count": 1593,
+      "pct": 18.7
     },
     {
       "name": "APPEAL BOND",
@@ -572,7 +572,7 @@
     "noBond": 125,
     "medianBond": 30000,
     "maxBond": 20225000,
-    "totalBond": 86798775
+    "totalBond": 86816275
   },
   "chargesPerBooking": 4.2
 }
