@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T16:55:24",
+  "generatedAt": "2026-12-29T17:15:28",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2039,
-    "bookingsObserved": 1570,
+    "bookingsTracked": 2040,
+    "bookingsObserved": 1571,
     "releasesObserved": 1590,
-    "inCustody": 449,
-    "uniquePeople": 1887
+    "inCustody": 450,
+    "uniquePeople": 1888
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-29",
-      "booked": 11,
+      "booked": 12,
       "released": 7
     }
   ],
@@ -178,7 +178,7 @@
     },
     {
       "name": "THEFT-3",
-      "count": 286,
+      "count": 287,
       "pct": 3.4
     },
     {
@@ -218,7 +218,7 @@
     },
     {
       "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
-      "count": 141,
+      "count": 142,
       "pct": 1.7
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "WSP",
       "count": 82,
-      "pct": 4.1,
+      "pct": 4,
       "label": "Washington State Patrol"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1363,
+      "count": 1362,
       "pct": 18.8,
       "label": "District Court (DARR)"
     },
@@ -381,8 +381,8 @@
     },
     {
       "name": "D6",
-      "count": 219,
-      "pct": 3,
+      "count": 222,
+      "pct": 3.1,
       "label": "District Court (D6)"
     },
     {
@@ -401,14 +401,14 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3972,
+      "count": 3973,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
       "count": 1793,
-      "pct": 21.2,
+      "pct": 21.1,
       "label": "Class C Felony"
     },
     {
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 934,
+      "count": 935,
       "pct": 11,
       "label": "Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 20,
-      "pct": 4.7
+      "count": 21,
+      "pct": 4.9
     },
     {
       "name": "C",
@@ -467,7 +467,7 @@
     {
       "name": "D",
       "count": 33,
-      "pct": 7.8
+      "pct": 7.7
     },
     {
       "name": "E",
@@ -477,12 +477,12 @@
     {
       "name": "F",
       "count": 98,
-      "pct": 23.1
+      "pct": 23
     },
     {
       "name": "G",
       "count": 104,
-      "pct": 24.5
+      "pct": 24.4
     },
     {
       "name": "H",
@@ -521,12 +521,12 @@
     {
       "name": "COMBINED",
       "count": 2322,
-      "pct": 27.4
+      "pct": 27.3
     },
     {
       "name": "BAIL BOND",
-      "count": 1599,
-      "pct": 18.8
+      "count": 1601,
+      "pct": 18.9
     },
     {
       "name": "APPEAL BOND",
@@ -568,11 +568,11 @@
     "currentLongestDaysHeld": 1110.7
   },
   "bond": {
-    "withBond": 316,
+    "withBond": 317,
     "noBond": 133,
-    "medianBond": 27750,
+    "medianBond": 27500,
     "maxBond": 20225000,
-    "totalBond": 86982775
+    "totalBond": 86985875
   },
   "chargesPerBooking": 4.2
 }
