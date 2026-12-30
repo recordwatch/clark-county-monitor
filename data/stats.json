@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T10:55:25",
+  "generatedAt": "2026-12-30T10:59:06",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2050,
@@ -198,7 +198,7 @@
     },
     {
       "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
-      "count": 197,
+      "count": 198,
       "pct": 2.3
     },
     {
