@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:55:25",
+  "generatedAt": "2026-12-30T13:15:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2053,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-30",
-      "booked": 9,
+      "booked": 10,
       "released": 14
     }
   ],
@@ -178,8 +178,8 @@
     },
     {
       "name": "THEFT-3",
-      "count": 295,
-      "pct": 3.4
+      "count": 296,
+      "pct": 3.5
     },
     {
       "name": "PROTECTION ORDER VIOL PREV CONVICTI",
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1381,
-      "pct": 18.9,
+      "count": 1383,
+      "pct": 19,
       "label": "District Court (DARR)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4004,
+      "count": 4007,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4627,
+      "count": 4630,
       "pct": 54.1
     },
     {
@@ -559,8 +559,8 @@
         "count": 112
       }
     ],
-    "currentMedianDaysHeld": 67.3,
-    "currentLongestDaysHeld": 1111.5
+    "currentMedianDaysHeld": 67,
+    "currentLongestDaysHeld": 1111.6
   },
   "bond": {
     "withBond": 312,
