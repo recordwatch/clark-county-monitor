@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:38:21",
+  "generatedAt": "2026-12-30T08:55:24",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2050,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-30",
-      "booked": 7,
+      "booked": 8,
       "released": 5
     }
   ],
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1366,
+      "count": 1369,
       "pct": 18.8,
       "label": "District Court (DARR)"
     },
@@ -340,19 +340,19 @@
     {
       "name": "S3",
       "count": 825,
-      "pct": 11.4,
+      "pct": 11.3,
       "label": "Superior Court (S3)"
     },
     {
       "name": "S10",
-      "count": 814,
-      "pct": 11.2,
+      "count": 808,
+      "pct": 11.1,
       "label": "Superior Court (S10)"
     },
     {
       "name": "S8",
-      "count": 730,
-      "pct": 10,
+      "count": 736,
+      "pct": 10.1,
       "label": "Superior Court (S8)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3991,
+      "count": 3992,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -437,7 +437,7 @@
     },
     {
       "name": "O",
-      "count": 61,
+      "count": 62,
       "pct": 0.7,
       "label": "O"
     },
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4609,
+      "count": 4611,
       "pct": 54.1
     },
     {
