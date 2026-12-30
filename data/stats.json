@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:55:24",
+  "generatedAt": "2026-12-30T03:15:26",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2044,
@@ -208,7 +208,7 @@
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
-      "count": 155,
+      "count": 156,
       "pct": 1.8
     },
     {
@@ -253,7 +253,7 @@
     },
     {
       "name": "ASSAULT-3",
-      "count": 102,
+      "count": 103,
       "pct": 1.2
     },
     {
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 955,
+      "count": 956,
       "pct": 47.1,
       "label": "SO6"
     },
@@ -401,19 +401,19 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3978,
+      "count": 3979,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1796,
+      "count": 1797,
       "pct": 21.2,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1206,
+      "count": 1207,
       "pct": 14.2,
       "label": "Class B Felony"
     },
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4596,
+      "count": 4598,
       "pct": 54.1
     },
     {
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1595,
+      "count": 1596,
       "pct": 18.8
     },
     {
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1111.1
   },
   "bond": {
-    "withBond": 309,
-    "noBond": 125,
+    "withBond": 310,
+    "noBond": 124,
     "medianBond": 30000,
     "maxBond": 20225000,
-    "totalBond": 86819275
+    "totalBond": 86829275
   },
   "chargesPerBooking": 4.2
 }
