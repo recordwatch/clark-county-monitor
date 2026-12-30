@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T07:38:22",
+  "generatedAt": "2026-12-30T07:55:25",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2047,
-    "bookingsObserved": 1578,
+    "bookingsTracked": 2049,
+    "bookingsObserved": 1580,
     "releasesObserved": 1612,
-    "inCustody": 435,
-    "uniquePeople": 1893
+    "inCustody": 437,
+    "uniquePeople": 1894
   },
   "bookingsByDay": [
     {
@@ -339,8 +339,8 @@
     },
     {
       "name": "S3",
-      "count": 832,
-      "pct": 11.5,
+      "count": 828,
+      "pct": 11.4,
       "label": "Superior Court (S3)"
     },
     {
@@ -351,7 +351,7 @@
     },
     {
       "name": "S8",
-      "count": 716,
+      "count": 722,
       "pct": 9.9,
       "label": "Superior Court (S8)"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 24,
-      "pct": 5.8
+      "count": 26,
+      "pct": 6.3
     },
     {
       "name": "C",
@@ -472,17 +472,17 @@
     {
       "name": "E",
       "count": 102,
-      "pct": 24.8
+      "pct": 24.7
     },
     {
       "name": "F",
       "count": 94,
-      "pct": 22.9
+      "pct": 22.8
     },
     {
       "name": "G",
       "count": 96,
-      "pct": 23.4
+      "pct": 23.2
     },
     {
       "name": "H",
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 312,
-    "noBond": 123,
+    "noBond": 125,
     "medianBond": 29000,
     "maxBond": 20225000,
     "totalBond": 86832875
