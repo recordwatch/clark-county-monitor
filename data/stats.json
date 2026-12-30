@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T08:55:24",
+  "generatedAt": "2026-12-30T09:15:27",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2050,
     "bookingsObserved": 1581,
-    "releasesObserved": 1614,
-    "inCustody": 436,
+    "releasesObserved": 1617,
+    "inCustody": 433,
     "uniquePeople": 1894
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-30",
       "booked": 8,
-      "released": 5
+      "released": 8
     }
   ],
   "topCharges": [
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 27,
-      "pct": 6.6
+      "count": 26,
+      "pct": 6.4
     },
     {
       "name": "C",
@@ -471,18 +471,18 @@
     },
     {
       "name": "E",
-      "count": 101,
-      "pct": 24.5
+      "count": 100,
+      "pct": 24.4
     },
     {
       "name": "F",
-      "count": 94,
-      "pct": 22.8
+      "count": 93,
+      "pct": 22.7
     },
     {
       "name": "G",
       "count": 96,
-      "pct": 23.3
+      "pct": 23.5
     },
     {
       "name": "H",
@@ -497,13 +497,13 @@
     {
       "name": "M",
       "count": 8,
-      "pct": 1.9
+      "pct": 2
     }
   ],
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1596,
+      "count": 1599,
       "pct": 100
     }
   ],
@@ -530,9 +530,9 @@
     }
   ],
   "stay": {
-    "releasedCount": 1611,
-    "medianDays": 2.5,
-    "meanDays": 26.5,
+    "releasedCount": 1614,
+    "medianDays": 2.6,
+    "meanDays": 26.9,
     "buckets": [
       {
         "label": "< 1 day",
@@ -548,15 +548,15 @@
       },
       {
         "label": "1–4 weeks",
-        "count": 195
+        "count": 196
       },
       {
         "label": "1–3 months",
-        "count": 161
+        "count": 162
       },
       {
         "label": "3+ months",
-        "count": 111
+        "count": 112
       }
     ],
     "currentMedianDaysHeld": 66.3,
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 313,
-    "noBond": 123,
+    "noBond": 120,
     "medianBond": 28000,
     "maxBond": 20225000,
     "totalBond": 86834975
