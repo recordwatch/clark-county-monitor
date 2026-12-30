@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T07:55:25",
+  "generatedAt": "2026-12-30T08:15:25",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2049,
@@ -351,8 +351,8 @@
     },
     {
       "name": "S8",
-      "count": 722,
-      "pct": 9.9,
+      "count": 723,
+      "pct": 10,
       "label": "Superior Court (S8)"
     },
     {
@@ -559,7 +559,7 @@
         "count": 111
       }
     ],
-    "currentMedianDaysHeld": 66.4,
+    "currentMedianDaysHeld": 66.3,
     "currentLongestDaysHeld": 1111.3
   },
   "bond": {
