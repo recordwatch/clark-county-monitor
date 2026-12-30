@@ -1,9 +1,6 @@
 import { useState } from 'react'
 import { displayName } from '../names'
-import {
-  formatDate, formatTime, formatDateTime, formatMoney, timeHeld,
-  agencyName, className, courtName, bookingStart, releaseTime
-} from '../format'
+import { prettyDateTime, formatTime, formatMoney, timeHeld, agencyName, className, courtName, bookingStart, releaseTime } from '../format'
 
 // One person as a ruled row that opens to show details, as on Mason's roster
 // page. Same fields as before; only the layout changed.
@@ -22,7 +19,7 @@ export default function BookingCard({ entry }) {
         <span className="inmate-name">{displayName(entry.name)}</span>
         <span className="inmate-meta">
           {held && <span className="inmate-held">Held {held}</span>}
-          <span className="inmate-time">Booked {entry.bookedAt ? formatDate(entry.bookedAt) : 'N/A'}{seen}</span>
+          <span className="inmate-time">Booked {entry.bookedAt ? prettyDateTime(entry.bookedAt) : 'N/A'}{seen}</span>
           <span className={`tag ${isReleased ? 'tag-released' : 'tag-custody'}`}>
             {isReleased ? 'Released' : 'In Custody'}
           </span>
@@ -39,7 +36,7 @@ export default function BookingCard({ entry }) {
           <div className="detail-row">
             <span className="detail-label">Released</span>
             <span className="detail-value">
-              {releaseTime(entry, formatDateTime)}
+              {releaseTime(entry, prettyDateTime)}
               {entry.releaseStatus && <> · {entry.releaseStatus}</>}
               {held && <span className="inmate-held"> · Time held: {held}</span>}
             </span>
@@ -48,7 +45,7 @@ export default function BookingCard({ entry }) {
         {!isReleased && entry.scheduledRelease && (
           <div className="detail-row">
             <span className="detail-label">Scheduled release</span>
-            <span className="detail-value">{formatDate(entry.scheduledRelease)}</span>
+            <span className="detail-value">{prettyDateTime(entry.scheduledRelease)}</span>
           </div>
         )}
 
@@ -70,7 +67,7 @@ export default function BookingCard({ entry }) {
                   </div>
                   {c.court && (
                     <div className="charge-sub">
-                      {courtName(c.court)}{c.courtDate && ` · next date ${formatDateTime(c.courtDate)}`}
+                      {courtName(c.court)}{c.courtDate && ` · next date ${prettyDateTime(c.courtDate)}`}
                     </div>
                   )}
                   {(c.bailType || c.bailAmount) && (
