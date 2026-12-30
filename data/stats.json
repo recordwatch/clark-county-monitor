@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:15:23",
+  "generatedAt": "2026-12-30T13:38:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2053,
@@ -198,7 +198,7 @@
     },
     {
       "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
-      "count": 198,
+      "count": 200,
       "pct": 2.3
     },
     {
@@ -252,21 +252,21 @@
       "pct": 1.2
     },
     {
-      "name": "ASSAULT-3",
+      "name": "ASSAULT-2",
       "count": 103,
       "pct": 1.2
     },
     {
-      "name": "ASSAULT-2",
-      "count": 102,
+      "name": "ASSAULT-3",
+      "count": 103,
       "pct": 1.2
     }
   ],
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 958,
-      "pct": 47,
+      "count": 959,
+      "pct": 47.1,
       "label": "SO6"
     },
     {
@@ -413,7 +413,7 @@
     },
     {
       "name": "FB",
-      "count": 1211,
+      "count": 1212,
       "pct": 14.2,
       "label": "Class B Felony"
     },
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1611,
+      "count": 1612,
       "pct": 18.8
     },
     {
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1111.6
   },
   "bond": {
-    "withBond": 312,
-    "noBond": 118,
-    "medianBond": 27750,
+    "withBond": 313,
+    "noBond": 117,
+    "medianBond": 27500,
     "maxBond": 20225000,
-    "totalBond": 86787475
+    "totalBond": 86789975
   },
   "chargesPerBooking": 4.2
 }
