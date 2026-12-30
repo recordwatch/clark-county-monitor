@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T03:55:23",
+  "generatedAt": "2026-12-30T04:15:26",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2044,
-    "bookingsObserved": 1575,
+    "bookingsTracked": 2045,
+    "bookingsObserved": 1576,
     "releasesObserved": 1610,
-    "inCustody": 434,
-    "uniquePeople": 1891
+    "inCustody": 435,
+    "uniquePeople": 1892
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-30",
-      "booked": 2,
+      "booked": 3,
       "released": 1
     }
   ],
@@ -178,7 +178,7 @@
     },
     {
       "name": "THEFT-3",
-      "count": 289,
+      "count": 290,
       "pct": 3.4
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "BGP",
-      "count": 35,
-      "pct": 1.7,
+      "count": 36,
+      "pct": 1.8,
       "label": "BGP"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3979,
+      "count": 3980,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 936,
+      "count": 937,
       "pct": 11,
       "label": "Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 21,
-      "pct": 5.1
+      "count": 22,
+      "pct": 5.4
     },
     {
       "name": "C",
@@ -482,7 +482,7 @@
     {
       "name": "G",
       "count": 97,
-      "pct": 23.7
+      "pct": 23.6
     },
     {
       "name": "H",
@@ -497,7 +497,7 @@
     {
       "name": "M",
       "count": 8,
-      "pct": 2
+      "pct": 1.9
     }
   ],
   "releaseStatus": [
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1595,
+      "count": 1597,
       "pct": 18.8
     },
     {
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1111.2
   },
   "bond": {
-    "withBond": 310,
+    "withBond": 311,
     "noBond": 124,
     "medianBond": 30000,
     "maxBond": 20225000,
-    "totalBond": 86828275
+    "totalBond": 86829875
   },
   "chargesPerBooking": 4.2
 }
