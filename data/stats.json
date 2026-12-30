@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T09:15:27",
+  "generatedAt": "2026-12-30T09:38:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2050,
@@ -178,7 +178,7 @@
     },
     {
       "name": "THEFT-3",
-      "count": 293,
+      "count": 294,
       "pct": 3.4
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1369,
+      "count": 1370,
       "pct": 18.8,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 3992,
+      "count": 3993,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4611,
+      "count": 4612,
       "pct": 54.1
     },
     {
