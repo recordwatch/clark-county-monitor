@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:55:23",
+  "generatedAt": "2026-12-30T00:15:24",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2042,
@@ -9,11 +9,6 @@
     "uniquePeople": 1890
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-30",
-      "booked": 16,
-      "released": 57
-    },
     {
       "date": "2026-12-01",
       "booked": 21,
@@ -158,6 +153,11 @@
       "date": "2026-12-29",
       "booked": 14,
       "released": 26
+    },
+    {
+      "date": "2026-12-30",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1348,
-      "pct": 18.6,
+      "count": 1353,
+      "pct": 18.7,
       "label": "District Court (DARR)"
     },
     {
@@ -386,16 +386,16 @@
       "label": "District Court (D6)"
     },
     {
-      "name": "D2",
-      "count": 204,
-      "pct": 2.8,
-      "label": "District Court (D2)"
-    },
-    {
       "name": "D5",
       "count": 198,
       "pct": 2.7,
       "label": "District Court (D5)"
+    },
+    {
+      "name": "D2",
+      "count": 198,
+      "pct": 2.7,
+      "label": "District Court (D2)"
     }
   ],
   "chargeClasses": [
@@ -515,17 +515,17 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4594,
+      "count": 4596,
       "pct": 54.1
     },
     {
       "name": "COMBINED",
-      "count": 2309,
+      "count": 2308,
       "pct": 27.2
     },
     {
       "name": "BAIL BOND",
-      "count": 1593,
+      "count": 1592,
       "pct": 18.7
     },
     {
@@ -572,7 +572,7 @@
     "noBond": 125,
     "medianBond": 30000,
     "maxBond": 20225000,
-    "totalBond": 86816275
+    "totalBond": 86815275
   },
   "chargesPerBooking": 4.2
 }
