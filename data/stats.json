@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:15:28",
+  "generatedAt": "2026-12-29T17:38:31",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2040,
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 952,
-      "pct": 47,
+      "count": 953,
+      "pct": 47.1,
       "label": "SO6"
     },
     {
@@ -277,7 +277,7 @@
     },
     {
       "name": "CLS",
-      "count": 262,
+      "count": 261,
       "pct": 12.9,
       "label": "CLS"
     },
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1362,
-      "pct": 18.8,
+      "count": 1355,
+      "pct": 18.7,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 888,
-      "pct": 12.2,
+      "count": 892,
+      "pct": 12.3,
       "label": "Superior Court (S9)"
     },
     {
@@ -345,14 +345,14 @@
     },
     {
       "name": "S3",
-      "count": 807,
-      "pct": 11.1,
+      "count": 809,
+      "pct": 11.2,
       "label": "Superior Court (S3)"
     },
     {
       "name": "S8",
-      "count": 747,
-      "pct": 10.3,
+      "count": 741,
+      "pct": 10.2,
       "label": "Superior Court (S8)"
     },
     {
@@ -393,7 +393,7 @@
     },
     {
       "name": "D5",
-      "count": 194,
+      "count": 196,
       "pct": 2.7,
       "label": "District Court (D5)"
     }
@@ -564,7 +564,7 @@
         "count": 111
       }
     ],
-    "currentMedianDaysHeld": 63,
+    "currentMedianDaysHeld": 62.7,
     "currentLongestDaysHeld": 1110.7
   },
   "bond": {
