@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T07:38:17",
+  "generatedAt": "2026-12-31T07:55:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2079,
-    "bookingsObserved": 1610,
+    "bookingsTracked": 2080,
+    "bookingsObserved": 1611,
     "releasesObserved": 1638,
-    "inCustody": 441,
+    "inCustody": 442,
     "uniquePeople": 1918
   },
   "bookingsByDay": [
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 969,
+      "count": 970,
       "pct": 47,
       "label": "SO6"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1384,
+      "count": 1382,
       "pct": 18.8,
       "label": "District Court (DARR)"
     },
@@ -413,7 +413,7 @@
     },
     {
       "name": "FB",
-      "count": 1223,
+      "count": 1226,
       "pct": 14.2,
       "label": "Class B Felony"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 37,
-      "pct": 8.9
+      "count": 38,
+      "pct": 9.1
     },
     {
       "name": "C",
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1637,
+      "count": 1640,
       "pct": 19
     },
     {
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1112.3
   },
   "bond": {
-    "withBond": 314,
+    "withBond": 315,
     "noBond": 127,
-    "medianBond": 27750,
+    "medianBond": 28000,
     "maxBond": 20225000,
-    "totalBond": 86936475
+    "totalBond": 86966475
   },
   "chargesPerBooking": 4.2
 }
