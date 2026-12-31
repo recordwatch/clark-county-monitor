@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T12:55:25",
+  "generatedAt": "2026-12-31T13:15:35",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2083,
-    "bookingsObserved": 1614,
+    "bookingsTracked": 2084,
+    "bookingsObserved": 1615,
     "releasesObserved": 1643,
-    "inCustody": 440,
+    "inCustody": 441,
     "uniquePeople": 1920
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-31",
-      "booked": 14,
+      "booked": 15,
       "released": 8
     }
   ],
@@ -312,16 +312,16 @@
       "label": "RPD"
     },
     {
+      "name": "WGP",
+      "count": 20,
+      "pct": 1,
+      "label": "WGP"
+    },
+    {
       "name": "TRB",
       "count": 20,
       "pct": 1,
       "label": "TRB"
-    },
-    {
-      "name": "WGP",
-      "count": 19,
-      "pct": 0.9,
-      "label": "WGP"
     }
   ],
   "courts": [
@@ -425,7 +425,7 @@
     },
     {
       "name": "FA",
-      "count": 385,
+      "count": 386,
       "pct": 4.5,
       "label": "Class A Felony"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 38,
-      "pct": 9.1
+      "count": 39,
+      "pct": 9.3
     },
     {
       "name": "C",
@@ -482,7 +482,7 @@
     {
       "name": "G",
       "count": 95,
-      "pct": 22.8
+      "pct": 22.7
     },
     {
       "name": "H",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4679,
+      "count": 4680,
       "pct": 54.1
     },
     {
@@ -560,11 +560,11 @@
       }
     ],
     "currentMedianDaysHeld": 64.9,
-    "currentLongestDaysHeld": 1112.5
+    "currentLongestDaysHeld": 1112.6
   },
   "bond": {
     "withBond": 314,
-    "noBond": 126,
+    "noBond": 127,
     "medianBond": 26250,
     "maxBond": 20225000,
     "totalBond": 86831475
