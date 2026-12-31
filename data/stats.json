@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-30T23:55:23",
+  "generatedAt": "2026-12-31T00:15:27",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2069,
-    "bookingsObserved": 1600,
+    "bookingsTracked": 2070,
+    "bookingsObserved": 1601,
     "releasesObserved": 1635,
-    "inCustody": 434,
-    "uniquePeople": 1908
+    "inCustody": 435,
+    "uniquePeople": 1909
   },
   "bookingsByDay": [
-    {
-      "date": "2026-12-01",
-      "booked": 21,
-      "released": 27
-    },
     {
       "date": "2026-12-02",
       "booked": 25,
@@ -158,6 +153,11 @@
       "date": "2026-12-30",
       "booked": 27,
       "released": 26
+    },
+    {
+      "date": "2026-12-31",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 387,
+      "count": 386,
       "pct": 4.5
     },
     {
@@ -234,7 +234,7 @@
     {
       "name": "FUGITIVE",
       "count": 125,
-      "pct": 1.5
+      "pct": 1.4
     },
     {
       "name": "MALICIOUS MISCHIEF-3 - DV",
@@ -248,7 +248,7 @@
     },
     {
       "name": "IGNITION INTERLOCK VIOL-NOTATION ON DR REC-VERIFY INTERLOCK",
-      "count": 108,
+      "count": 109,
       "pct": 1.3
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "SO6",
       "count": 968,
-      "pct": 47.2,
+      "pct": 47.1,
       "label": "SO6"
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "CLS",
-      "count": 261,
-      "pct": 12.7,
+      "count": 262,
+      "pct": 12.8,
       "label": "CLS"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1372,
+      "count": 1374,
       "pct": 18.7,
       "label": "District Court (DARR)"
     },
@@ -340,7 +340,7 @@
     {
       "name": "S3",
       "count": 818,
-      "pct": 11.2,
+      "pct": 11.1,
       "label": "Superior Court (S3)"
     },
     {
@@ -401,8 +401,8 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4033,
-      "pct": 46.9,
+      "count": 4035,
+      "pct": 47,
       "label": "Gross Misdemeanor"
     },
     {
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 27,
-      "pct": 6.6
+      "count": 28,
+      "pct": 6.8
     },
     {
       "name": "C",
@@ -482,7 +482,7 @@
     {
       "name": "G",
       "count": 97,
-      "pct": 23.6
+      "pct": 23.5
     },
     {
       "name": "H",
@@ -511,7 +511,7 @@
     {
       "name": "NONE",
       "count": 4649,
-      "pct": 54.1
+      "pct": 54
     },
     {
       "name": "COMBINED",
@@ -520,8 +520,8 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1629,
-      "pct": 18.9
+      "count": 1631,
+      "pct": 19
     },
     {
       "name": "APPEAL BOND",
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1112
   },
   "bond": {
-    "withBond": 311,
+    "withBond": 312,
     "noBond": 123,
-    "medianBond": 30000,
+    "medianBond": 29000,
     "maxBond": 20225000,
-    "totalBond": 86919475
+    "totalBond": 86921475
   },
   "chargesPerBooking": 4.2
 }
