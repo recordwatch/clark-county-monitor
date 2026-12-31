@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T02:15:27",
+  "generatedAt": "2026-12-31T02:38:20",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2072,
-    "bookingsObserved": 1603,
+    "bookingsTracked": 2073,
+    "bookingsObserved": 1604,
     "releasesObserved": 1636,
-    "inCustody": 436,
-    "uniquePeople": 1911
+    "inCustody": 437,
+    "uniquePeople": 1912
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-31",
-      "booked": 3,
+      "booked": 4,
       "released": 1
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 388,
+      "count": 389,
       "pct": 4.5
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "SO6",
       "count": 968,
-      "pct": 47.1,
+      "pct": 47,
       "label": "SO6"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "WSP",
-      "count": 83,
-      "pct": 4,
+      "count": 84,
+      "pct": 4.1,
       "label": "Washington State Patrol"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1378,
+      "count": 1379,
       "pct": 18.8,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4037,
+      "count": 4038,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 30,
-      "pct": 7.3
+      "count": 31,
+      "pct": 7.5
     },
     {
       "name": "C",
@@ -482,7 +482,7 @@
     {
       "name": "G",
       "count": 97,
-      "pct": 23.5
+      "pct": 23.4
     },
     {
       "name": "H",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4655,
+      "count": 4656,
       "pct": 54.1
     },
     {
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 313,
-    "noBond": 123,
+    "noBond": 124,
     "medianBond": 28000,
     "maxBond": 20225000,
     "totalBond": 86930475
