@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T00:15:27",
+  "generatedAt": "2026-12-31T00:38:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2070,
-    "bookingsObserved": 1601,
+    "bookingsTracked": 2071,
+    "bookingsObserved": 1602,
     "releasesObserved": 1635,
-    "inCustody": 435,
-    "uniquePeople": 1909
+    "inCustody": 436,
+    "uniquePeople": 1910
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-31",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
@@ -253,7 +253,7 @@
     },
     {
       "name": "ASSAULT-2",
-      "count": 104,
+      "count": 107,
       "pct": 1.2
     },
     {
@@ -271,14 +271,14 @@
     },
     {
       "name": "VPD",
-      "count": 549,
-      "pct": 26.7,
+      "count": 550,
+      "pct": 26.8,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
       "count": 262,
-      "pct": 12.8,
+      "pct": 12.7,
       "label": "CLS"
     },
     {
@@ -290,7 +290,7 @@
     {
       "name": "BGP",
       "count": 38,
-      "pct": 1.9,
+      "pct": 1.8,
       "label": "BGP"
     },
     {
@@ -402,18 +402,18 @@
     {
       "name": "GM",
       "count": 4035,
-      "pct": 47,
+      "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1805,
+      "count": 1808,
       "pct": 21,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1217,
+      "count": 1220,
       "pct": 14.2,
       "label": "Class B Felony"
     },
@@ -510,8 +510,8 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4649,
-      "pct": 54
+      "count": 4655,
+      "pct": 54.1
     },
     {
       "name": "COMBINED",
@@ -521,7 +521,7 @@
     {
       "name": "BAIL BOND",
       "count": 1631,
-      "pct": 19
+      "pct": 18.9
     },
     {
       "name": "APPEAL BOND",
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 312,
-    "noBond": 123,
+    "noBond": 124,
     "medianBond": 29000,
     "maxBond": 20225000,
     "totalBond": 86921475
