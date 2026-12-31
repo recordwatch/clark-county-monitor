@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T22:55:24",
+  "generatedAt": "2026-12-30T23:01:12",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2068,
-    "bookingsObserved": 1599,
+    "bookingsTracked": 2069,
+    "bookingsObserved": 1600,
     "releasesObserved": 1635,
-    "inCustody": 433,
-    "uniquePeople": 1907
+    "inCustody": 434,
+    "uniquePeople": 1908
   },
   "bookingsByDay": [
     {
@@ -218,7 +218,7 @@
     },
     {
       "name": "DWS 3 -DRIVE W/LICENSE SUSP OR REVOKED-3 OR REVOKED LIC OR PRIVILEGE",
-      "count": 146,
+      "count": 147,
       "pct": 1.7
     },
     {
@@ -248,8 +248,8 @@
     },
     {
       "name": "IGNITION INTERLOCK VIOL-NOTATION ON DR REC-VERIFY INTERLOCK",
-      "count": 107,
-      "pct": 1.2
+      "count": 108,
+      "pct": 1.3
     },
     {
       "name": "ASSAULT-2",
@@ -333,8 +333,8 @@
     },
     {
       "name": "S9",
-      "count": 889,
-      "pct": 12.1,
+      "count": 897,
+      "pct": 12.2,
       "label": "Superior Court (S9)"
     },
     {
@@ -351,8 +351,8 @@
     },
     {
       "name": "S8",
-      "count": 782,
-      "pct": 10.7,
+      "count": 774,
+      "pct": 10.6,
       "label": "Superior Court (S8)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4032,
+      "count": 4033,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 956,
+      "count": 958,
       "pct": 11.1,
       "label": "Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 26,
-      "pct": 6.3
+      "count": 27,
+      "pct": 6.6
     },
     {
       "name": "C",
@@ -467,22 +467,22 @@
     {
       "name": "D",
       "count": 31,
-      "pct": 7.6
+      "pct": 7.5
     },
     {
       "name": "E",
       "count": 105,
-      "pct": 25.6
+      "pct": 25.5
     },
     {
       "name": "F",
       "count": 93,
-      "pct": 22.7
+      "pct": 22.6
     },
     {
       "name": "G",
       "count": 97,
-      "pct": 23.7
+      "pct": 23.6
     },
     {
       "name": "H",
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 311,
-    "noBond": 122,
+    "noBond": 123,
     "medianBond": 30000,
     "maxBond": 20225000,
     "totalBond": 86917975
