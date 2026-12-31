@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T11:55:20",
+  "generatedAt": "2026-12-31T12:15:26",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2083,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-31",
-      "booked": 13,
+      "booked": 14,
       "released": 7
     }
   ],
@@ -188,7 +188,7 @@
     },
     {
       "name": "ASSAULT-4",
-      "count": 219,
+      "count": 220,
       "pct": 2.5
     },
     {
@@ -198,7 +198,7 @@
     },
     {
       "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
-      "count": 201,
+      "count": 202,
       "pct": 2.3
     },
     {
@@ -208,8 +208,8 @@
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
-      "count": 160,
-      "pct": 1.8
+      "count": 161,
+      "pct": 1.9
     },
     {
       "name": "ASSAULT-2 -DV",
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1383,
+      "count": 1385,
       "pct": 18.8,
       "label": "District Court (DARR)"
     },
@@ -346,12 +346,12 @@
     {
       "name": "S10",
       "count": 793,
-      "pct": 10.8,
+      "pct": 10.7,
       "label": "Superior Court (S10)"
     },
     {
       "name": "S8",
-      "count": 789,
+      "count": 791,
       "pct": 10.7,
       "label": "Superior Court (S8)"
     },
@@ -401,25 +401,25 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4050,
+      "count": 4052,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1812,
+      "count": 1813,
       "pct": 21,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
       "count": 1230,
-      "pct": 14.3,
+      "pct": 14.2,
       "label": "Class B Felony"
     },
     {
       "name": "M",
-      "count": 960,
+      "count": 961,
       "pct": 11.1,
       "label": "Misdemeanor"
     },
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4675,
+      "count": 4679,
       "pct": 54.1
     },
     {
