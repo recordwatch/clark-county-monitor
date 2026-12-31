@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T03:55:18",
+  "generatedAt": "2026-12-31T04:15:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2074,
-    "bookingsObserved": 1605,
+    "bookingsTracked": 2075,
+    "bookingsObserved": 1606,
     "releasesObserved": 1636,
-    "inCustody": 438,
-    "uniquePeople": 1913
+    "inCustody": 439,
+    "uniquePeople": 1914
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-31",
-      "booked": 4,
+      "booked": 6,
       "released": 1
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "PROTECTION ORDER VIOLATION",
       "count": 842,
-      "pct": 9.8
+      "pct": 9.7
     },
     {
       "name": "ASSAULT-4 - DV",
@@ -208,8 +208,8 @@
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
-      "count": 159,
-      "pct": 1.8
+      "count": 160,
+      "pct": 1.9
     },
     {
       "name": "ASSAULT-2 -DV",
@@ -271,8 +271,8 @@
     },
     {
       "name": "VPD",
-      "count": 550,
-      "pct": 26.7,
+      "count": 551,
+      "pct": 26.8,
       "label": "Vancouver Police"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4038,
+      "count": 4040,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -413,7 +413,7 @@
     },
     {
       "name": "FB",
-      "count": 1220,
+      "count": 1222,
       "pct": 14.2,
       "label": "Class B Felony"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 32,
-      "pct": 7.7
+      "count": 33,
+      "pct": 7.9
     },
     {
       "name": "C",
@@ -472,7 +472,7 @@
     {
       "name": "E",
       "count": 105,
-      "pct": 25.3
+      "pct": 25.2
     },
     {
       "name": "F",
@@ -482,7 +482,7 @@
     {
       "name": "G",
       "count": 97,
-      "pct": 23.4
+      "pct": 23.3
     },
     {
       "name": "H",
@@ -510,13 +510,13 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4656,
+      "count": 4660,
       "pct": 54.1
     },
     {
       "name": "COMBINED",
       "count": 2322,
-      "pct": 27
+      "pct": 26.9
     },
     {
       "name": "BAIL BOND",
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 313,
-    "noBond": 125,
+    "noBond": 126,
     "medianBond": 28000,
     "maxBond": 20225000,
     "totalBond": 86930475
