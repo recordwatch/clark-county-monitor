@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T08:15:36",
+  "generatedAt": "2026-12-31T08:38:21",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2080,
     "bookingsObserved": 1611,
-    "releasesObserved": 1639,
-    "inCustody": 441,
+    "releasesObserved": 1640,
+    "inCustody": 440,
     "uniquePeople": 1918
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-31",
       "booked": 11,
-      "released": 4
+      "released": 5
     }
   ],
   "topCharges": [
@@ -351,7 +351,7 @@
     },
     {
       "name": "S8",
-      "count": 778,
+      "count": 782,
       "pct": 10.6,
       "label": "Superior Court (S8)"
     },
@@ -471,18 +471,18 @@
     },
     {
       "name": "E",
-      "count": 105,
-      "pct": 25.1
+      "count": 104,
+      "pct": 24.9
     },
     {
       "name": "F",
       "count": 93,
-      "pct": 22.2
+      "pct": 22.3
     },
     {
       "name": "G",
       "count": 95,
-      "pct": 22.7
+      "pct": 22.8
     },
     {
       "name": "H",
@@ -503,7 +503,7 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1621,
+      "count": 1622,
       "pct": 100
     }
   ],
@@ -530,7 +530,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 1636,
+    "releasedCount": 1637,
     "medianDays": 2.6,
     "meanDays": 26.8,
     "buckets": [
@@ -552,22 +552,22 @@
       },
       {
         "label": "1–3 months",
-        "count": 164
+        "count": 165
       },
       {
         "label": "3+ months",
         "count": 113
       }
     ],
-    "currentMedianDaysHeld": 64.6,
-    "currentLongestDaysHeld": 1112.3
+    "currentMedianDaysHeld": 64.7,
+    "currentLongestDaysHeld": 1112.4
   },
   "bond": {
-    "withBond": 315,
+    "withBond": 314,
     "noBond": 126,
-    "medianBond": 28000,
+    "medianBond": 27750,
     "maxBond": 20225000,
-    "totalBond": 86964475
+    "totalBond": 86863475
   },
   "chargesPerBooking": 4.2
 }
