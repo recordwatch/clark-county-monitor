@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:23:38",
+  "generatedAt": "2026-12-30T16:38:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2064,
@@ -203,8 +203,8 @@
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
-      "count": 167,
-      "pct": 1.9
+      "count": 168,
+      "pct": 2
     },
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1366,
+      "count": 1363,
       "pct": 18.7,
       "label": "District Court (DARR)"
     },
@@ -344,16 +344,16 @@
       "label": "Superior Court (S3)"
     },
     {
-      "name": "S10",
-      "count": 785,
-      "pct": 10.8,
-      "label": "Superior Court (S10)"
+      "name": "S8",
+      "count": 780,
+      "pct": 10.7,
+      "label": "Superior Court (S8)"
     },
     {
-      "name": "S8",
-      "count": 775,
-      "pct": 10.6,
-      "label": "Superior Court (S8)"
+      "name": "S10",
+      "count": 780,
+      "pct": 10.7,
+      "label": "Superior Court (S10)"
     },
     {
       "name": "S12",
@@ -387,8 +387,8 @@
     },
     {
       "name": "D5",
-      "count": 200,
-      "pct": 2.7,
+      "count": 204,
+      "pct": 2.8,
       "label": "District Court (D5)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4012,
+      "count": 4013,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -520,7 +520,7 @@
     },
     {
       "name": "COMBINED",
-      "count": 2310,
+      "count": 2311,
       "pct": 27
     },
     {
