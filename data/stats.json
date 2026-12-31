@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T15:55:23",
+  "generatedAt": "2026-12-30T16:15:26",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2063,
-    "bookingsObserved": 1594,
+    "bookingsTracked": 2064,
+    "bookingsObserved": 1595,
     "releasesObserved": 1623,
-    "inCustody": 440,
+    "inCustody": 441,
     "uniquePeople": 1904
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-30",
-      "booked": 11,
+      "booked": 13,
       "released": 14
     }
   ],
@@ -168,8 +168,8 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 485,
-      "pct": 5.6
+      "count": 486,
+      "pct": 5.7
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4011,
+      "count": 4012,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -451,18 +451,18 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 12,
-      "pct": 2.9
+      "count": 11,
+      "pct": 2.6
     },
     {
       "name": "B",
-      "count": 34,
-      "pct": 8.2
+      "count": 37,
+      "pct": 8.9
     },
     {
       "name": "C",
       "count": 29,
-      "pct": 7
+      "pct": 6.9
     },
     {
       "name": "D",
@@ -472,17 +472,17 @@
     {
       "name": "E",
       "count": 102,
-      "pct": 24.6
+      "pct": 24.4
     },
     {
       "name": "F",
-      "count": 89,
-      "pct": 21.4
+      "count": 90,
+      "pct": 21.5
     },
     {
       "name": "G",
       "count": 95,
-      "pct": 22.9
+      "pct": 22.7
     },
     {
       "name": "H",
@@ -515,17 +515,17 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4634,
+      "count": 4636,
       "pct": 54.2
     },
     {
       "name": "COMBINED",
-      "count": 2311,
+      "count": 2310,
       "pct": 27
     },
     {
       "name": "BAIL BOND",
-      "count": 1611,
+      "count": 1610,
       "pct": 18.8
     },
     {
@@ -564,15 +564,15 @@
         "count": 112
       }
     ],
-    "currentMedianDaysHeld": 65,
+    "currentMedianDaysHeld": 64.8,
     "currentLongestDaysHeld": 1111.7
   },
   "bond": {
-    "withBond": 313,
-    "noBond": 127,
-    "medianBond": 27500,
+    "withBond": 312,
+    "noBond": 129,
+    "medianBond": 27750,
     "maxBond": 20225000,
-    "totalBond": 86784975
+    "totalBond": 86779975
   },
   "chargesPerBooking": 4.2
 }
