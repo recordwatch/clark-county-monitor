@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:55:23",
+  "generatedAt": "2026-12-30T22:15:27",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2068,
@@ -339,14 +339,14 @@
     },
     {
       "name": "S3",
-      "count": 813,
+      "count": 817,
       "pct": 11.1,
       "label": "Superior Court (S3)"
     },
     {
       "name": "S8",
-      "count": 791,
-      "pct": 10.8,
+      "count": 787,
+      "pct": 10.7,
       "label": "Superior Court (S8)"
     },
     {
@@ -451,13 +451,13 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 10,
-      "pct": 2.4
+      "count": 11,
+      "pct": 2.7
     },
     {
       "name": "B",
-      "count": 30,
-      "pct": 7.3
+      "count": 27,
+      "pct": 6.6
     },
     {
       "name": "C",
@@ -471,8 +471,8 @@
     },
     {
       "name": "E",
-      "count": 104,
-      "pct": 25.2
+      "count": 106,
+      "pct": 25.7
     },
     {
       "name": "F",
