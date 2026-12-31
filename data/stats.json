@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T14:15:23",
+  "generatedAt": "2026-12-31T14:38:21",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2086,
     "bookingsObserved": 1617,
-    "releasesObserved": 1643,
-    "inCustody": 443,
+    "releasesObserved": 1644,
+    "inCustody": 442,
     "uniquePeople": 1921
   },
   "bookingsByDay": [
@@ -156,20 +156,20 @@
     },
     {
       "date": "2026-12-31",
-      "booked": 16,
-      "released": 8
+      "booked": 17,
+      "released": 9
     }
   ],
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 843,
+      "count": 845,
       "pct": 9.7
     },
     {
       "name": "ASSAULT-4 - DV",
       "count": 490,
-      "pct": 5.7
+      "pct": 5.6
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
@@ -333,7 +333,7 @@
     },
     {
       "name": "S9",
-      "count": 900,
+      "count": 903,
       "pct": 12.2,
       "label": "Superior Court (S9)"
     },
@@ -358,7 +358,7 @@
     {
       "name": "S12",
       "count": 698,
-      "pct": 9.5,
+      "pct": 9.4,
       "label": "Superior Court (S12)"
     },
     {
@@ -401,13 +401,13 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4053,
+      "count": 4055,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1813,
+      "count": 1814,
       "pct": 21,
       "label": "Class C Felony"
     },
@@ -467,12 +467,12 @@
     {
       "name": "D",
       "count": 30,
-      "pct": 7.1
+      "pct": 7.2
     },
     {
       "name": "E",
       "count": 105,
-      "pct": 25
+      "pct": 25.1
     },
     {
       "name": "F",
@@ -486,8 +486,8 @@
     },
     {
       "name": "H",
-      "count": 12,
-      "pct": 2.9
+      "count": 11,
+      "pct": 2.6
     },
     {
       "name": "JDH",
@@ -503,14 +503,14 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1625,
+      "count": 1626,
       "pct": 100
     }
   ],
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4685,
+      "count": 4686,
       "pct": 54.1
     },
     {
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1642,
+      "count": 1644,
       "pct": 19
     },
     {
@@ -530,13 +530,13 @@
     }
   ],
   "stay": {
-    "releasedCount": 1640,
+    "releasedCount": 1641,
     "medianDays": 2.6,
     "meanDays": 26.8,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 303
+        "count": 304
       },
       {
         "label": "1–3 days",
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 315,
-    "noBond": 128,
+    "noBond": 127,
     "medianBond": 25000,
     "maxBond": 20225000,
     "totalBond": 86832975
