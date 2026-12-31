@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:15:20",
+  "generatedAt": "2026-12-31T10:38:15",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2080,
@@ -243,7 +243,7 @@
     },
     {
       "name": "THEFT-2",
-      "count": 112,
+      "count": 113,
       "pct": 1.3
     },
     {
@@ -345,14 +345,14 @@
     },
     {
       "name": "S10",
-      "count": 795,
+      "count": 793,
       "pct": 10.8,
       "label": "Superior Court (S10)"
     },
     {
       "name": "S8",
-      "count": 777,
-      "pct": 10.5,
+      "count": 785,
+      "pct": 10.6,
       "label": "Superior Court (S8)"
     },
     {
@@ -407,14 +407,14 @@
     },
     {
       "name": "FC",
-      "count": 1811,
+      "count": 1812,
       "pct": 21,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1225,
-      "pct": 14.2,
+      "count": 1230,
+      "pct": 14.3,
       "label": "Class B Felony"
     },
     {
@@ -471,13 +471,13 @@
     },
     {
       "name": "E",
-      "count": 103,
-      "pct": 24.8
+      "count": 104,
+      "pct": 25.1
     },
     {
       "name": "F",
-      "count": 94,
-      "pct": 22.7
+      "count": 93,
+      "pct": 22.4
     },
     {
       "name": "G",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4669,
+      "count": 4675,
       "pct": 54.1
     },
     {
