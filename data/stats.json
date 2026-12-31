@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T05:38:17",
+  "generatedAt": "2026-12-31T05:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2077,
@@ -277,13 +277,13 @@
     },
     {
       "name": "CLS",
-      "count": 264,
+      "count": 263,
       "pct": 12.8,
       "label": "CLS"
     },
     {
       "name": "WSP",
-      "count": 84,
+      "count": 85,
       "pct": 4.1,
       "label": "Washington State Patrol"
     },
