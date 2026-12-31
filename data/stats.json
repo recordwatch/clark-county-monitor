@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:55:25",
+  "generatedAt": "2026-12-30T18:15:36",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2065,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-30",
-      "booked": 16,
+      "booked": 17,
       "released": 14
     }
   ],
@@ -198,7 +198,7 @@
     },
     {
       "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
-      "count": 200,
+      "count": 201,
       "pct": 2.3
     },
     {
@@ -213,7 +213,7 @@
     },
     {
       "name": "ASSAULT-2 -DV",
-      "count": 152,
+      "count": 153,
       "pct": 1.8
     },
     {
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 963,
+      "count": 964,
       "pct": 47.1,
       "label": "SO6"
     },
@@ -363,7 +363,7 @@
     },
     {
       "name": "D1",
-      "count": 267,
+      "count": 271,
       "pct": 3.7,
       "label": "District Court (D1)"
     },
@@ -393,7 +393,7 @@
     },
     {
       "name": "D2",
-      "count": 198,
+      "count": 194,
       "pct": 2.7,
       "label": "District Court (D2)"
     }
@@ -407,7 +407,7 @@
     },
     {
       "name": "FC",
-      "count": 1801,
+      "count": 1804,
       "pct": 21,
       "label": "Class C Felony"
     },
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4644,
+      "count": 4647,
       "pct": 54.2
     },
     {
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1611,
+      "count": 1612,
       "pct": 18.8
     },
     {
@@ -560,14 +560,14 @@
       }
     ],
     "currentMedianDaysHeld": 64.4,
-    "currentLongestDaysHeld": 1111.7
+    "currentLongestDaysHeld": 1111.8
   },
   "bond": {
     "withBond": 313,
     "noBond": 129,
     "medianBond": 27500,
     "maxBond": 20225000,
-    "totalBond": 86778475
+    "totalBond": 86778975
   },
   "chargesPerBooking": 4.2
 }
