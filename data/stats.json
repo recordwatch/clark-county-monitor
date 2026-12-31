@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:38:20",
+  "generatedAt": "2026-12-31T09:55:21",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2080,
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1384,
+      "count": 1385,
       "pct": 18.8,
       "label": "District Court (DARR)"
     },
