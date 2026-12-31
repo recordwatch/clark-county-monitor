@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:15:28",
+  "generatedAt": "2026-12-30T21:38:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2068,
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4025,
+      "count": 4027,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -413,7 +413,7 @@
     },
     {
       "name": "FB",
-      "count": 1215,
+      "count": 1217,
       "pct": 14.2,
       "label": "Class B Felony"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 34,
-      "pct": 8.2
+      "count": 32,
+      "pct": 7.7
     },
     {
       "name": "C",
@@ -471,13 +471,13 @@
     },
     {
       "name": "E",
-      "count": 103,
-      "pct": 24.9
+      "count": 104,
+      "pct": 25.2
     },
     {
       "name": "F",
-      "count": 91,
-      "pct": 22
+      "count": 92,
+      "pct": 22.3
     },
     {
       "name": "G",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4653,
+      "count": 4657,
       "pct": 54.2
     },
     {
