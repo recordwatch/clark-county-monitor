@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T05:55:17",
+  "generatedAt": "2026-12-31T06:15:37",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2077,
@@ -188,7 +188,7 @@
     },
     {
       "name": "ASSAULT-4",
-      "count": 218,
+      "count": 219,
       "pct": 2.5
     },
     {
@@ -203,7 +203,7 @@
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
-      "count": 169,
+      "count": 171,
       "pct": 2
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "SO6",
       "count": 968,
-      "pct": 47,
+      "pct": 46.9,
       "label": "SO6"
     },
     {
@@ -277,7 +277,7 @@
     },
     {
       "name": "CLS",
-      "count": 263,
+      "count": 264,
       "pct": 12.8,
       "label": "CLS"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1380,
+      "count": 1383,
       "pct": 18.8,
       "label": "District Court (DARR)"
     },
@@ -401,8 +401,8 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4043,
-      "pct": 46.9,
+      "count": 4046,
+      "pct": 47,
       "label": "Gross Misdemeanor"
     },
     {
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 960,
+      "count": 958,
       "pct": 11.1,
       "label": "Misdemeanor"
     },
@@ -511,16 +511,16 @@
     {
       "name": "NONE",
       "count": 4661,
-      "pct": 54.1
+      "pct": 54
     },
     {
       "name": "COMBINED",
       "count": 2324,
-      "pct": 27
+      "pct": 26.9
     },
     {
       "name": "BAIL BOND",
-      "count": 1635,
+      "count": 1638,
       "pct": 19
     },
     {
@@ -560,14 +560,14 @@
       }
     ],
     "currentMedianDaysHeld": 65.2,
-    "currentLongestDaysHeld": 1112.2
+    "currentLongestDaysHeld": 1112.3
   },
   "bond": {
-    "withBond": 314,
-    "noBond": 127,
-    "medianBond": 27750,
+    "withBond": 315,
+    "noBond": 126,
+    "medianBond": 27500,
     "maxBond": 20225000,
-    "totalBond": 86931475
+    "totalBond": 86937475
   },
   "chargesPerBooking": 4.2
 }
