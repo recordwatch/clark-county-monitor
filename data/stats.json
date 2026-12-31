@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T00:55:22",
+  "generatedAt": "2026-12-31T01:15:21",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2071,
-    "bookingsObserved": 1602,
+    "bookingsTracked": 2072,
+    "bookingsObserved": 1603,
     "releasesObserved": 1636,
-    "inCustody": 435,
-    "uniquePeople": 1910
+    "inCustody": 436,
+    "uniquePeople": 1911
   },
   "bookingsByDay": [
     {
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 386,
+      "count": 388,
       "pct": 4.5
     },
     {
@@ -272,13 +272,13 @@
     {
       "name": "VPD",
       "count": 550,
-      "pct": 26.8,
+      "pct": 26.7,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
-      "count": 262,
-      "pct": 12.7,
+      "count": 264,
+      "pct": 12.8,
       "label": "CLS"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1374,
-      "pct": 18.7,
+      "count": 1378,
+      "pct": 18.8,
       "label": "District Court (DARR)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4035,
+      "count": 4037,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 958,
+      "count": 957,
       "pct": 11.1,
       "label": "Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 29,
-      "pct": 7
+      "count": 30,
+      "pct": 7.3
     },
     {
       "name": "C",
@@ -472,12 +472,12 @@
     {
       "name": "E",
       "count": 105,
-      "pct": 25.5
+      "pct": 25.4
     },
     {
       "name": "F",
       "count": 93,
-      "pct": 22.6
+      "pct": 22.5
     },
     {
       "name": "G",
@@ -515,13 +515,13 @@
     },
     {
       "name": "COMBINED",
-      "count": 2321,
+      "count": 2322,
       "pct": 27
     },
     {
       "name": "BAIL BOND",
-      "count": 1631,
-      "pct": 18.9
+      "count": 1634,
+      "pct": 19
     },
     {
       "name": "APPEAL BOND",
@@ -560,14 +560,14 @@
       }
     ],
     "currentMedianDaysHeld": 66.9,
-    "currentLongestDaysHeld": 1112
+    "currentLongestDaysHeld": 1112.1
   },
   "bond": {
-    "withBond": 311,
-    "noBond": 124,
-    "medianBond": 30000,
+    "withBond": 313,
+    "noBond": 123,
+    "medianBond": 28000,
     "maxBond": 20225000,
-    "totalBond": 86918975
+    "totalBond": 86930475
   },
   "chargesPerBooking": 4.2
 }
