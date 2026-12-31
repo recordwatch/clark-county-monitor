@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:38:19",
+  "generatedAt": "2026-12-31T15:55:24",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2087,
@@ -178,7 +178,7 @@
     },
     {
       "name": "THEFT-3",
-      "count": 298,
+      "count": 299,
       "pct": 3.4
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1390,
+      "count": 1391,
       "pct": 18.8,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4056,
+      "count": 4057,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 33,
-      "pct": 7.9
+      "count": 32,
+      "pct": 7.6
     },
     {
       "name": "C",
@@ -466,8 +466,8 @@
     },
     {
       "name": "D",
-      "count": 30,
-      "pct": 7.1
+      "count": 31,
+      "pct": 7.4
     },
     {
       "name": "E",
@@ -510,12 +510,12 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4694,
+      "count": 4696,
       "pct": 54.2
     },
     {
       "name": "COMBINED",
-      "count": 2324,
+      "count": 2323,
       "pct": 26.8
     },
     {
@@ -567,7 +567,7 @@
     "noBond": 127,
     "medianBond": 25000,
     "maxBond": 20225000,
-    "totalBond": 86833975
+    "totalBond": 86831875
   },
   "chargesPerBooking": 4.2
 }
