@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:38:22",
+  "generatedAt": "2026-12-30T17:55:25",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2065,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-30",
-      "booked": 15,
+      "booked": 16,
       "released": 14
     }
   ],
@@ -168,12 +168,12 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 486,
+      "count": 487,
       "pct": 5.7
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 386,
+      "count": 387,
       "pct": 4.5
     },
     {
@@ -194,7 +194,7 @@
     {
       "name": "UNLAWFUL CAMPING",
       "count": 202,
-      "pct": 2.4
+      "pct": 2.3
     },
     {
       "name": "HARASSMENT PREV CONV OR THREAT TO KILL",
@@ -209,7 +209,7 @@
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
       "count": 159,
-      "pct": 1.9
+      "pct": 1.8
     },
     {
       "name": "ASSAULT-2 -DV",
@@ -265,13 +265,13 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 962,
+      "count": 963,
       "pct": 47.1,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 544,
+      "count": 546,
       "pct": 26.7,
       "label": "Vancouver Police"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1360,
+      "count": 1361,
       "pct": 18.6,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4015,
+      "count": 4017,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -425,7 +425,7 @@
     },
     {
       "name": "FA",
-      "count": 384,
+      "count": 385,
       "pct": 4.5,
       "label": "Class A Felony"
     },
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4639,
+      "count": 4644,
       "pct": 54.2
     },
     {
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1610,
+      "count": 1611,
       "pct": 18.8
     },
     {
@@ -559,15 +559,15 @@
         "count": 112
       }
     ],
-    "currentMedianDaysHeld": 64.7,
+    "currentMedianDaysHeld": 64.4,
     "currentLongestDaysHeld": 1111.7
   },
   "bond": {
-    "withBond": 312,
-    "noBond": 130,
-    "medianBond": 27750,
+    "withBond": 313,
+    "noBond": 129,
+    "medianBond": 27500,
     "maxBond": 20225000,
-    "totalBond": 86777475
+    "totalBond": 86778475
   },
   "chargesPerBooking": 4.2
 }
