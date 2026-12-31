@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T13:55:22",
+  "generatedAt": "2026-12-31T14:15:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2085,
-    "bookingsObserved": 1616,
+    "bookingsTracked": 2086,
+    "bookingsObserved": 1617,
     "releasesObserved": 1643,
-    "inCustody": 442,
-    "uniquePeople": 1920
+    "inCustody": 443,
+    "uniquePeople": 1921
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-31",
-      "booked": 15,
+      "booked": 16,
       "released": 8
     }
   ],
@@ -168,8 +168,8 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 489,
-      "pct": 5.6
+      "count": 490,
+      "pct": 5.7
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
@@ -271,7 +271,7 @@
     },
     {
       "name": "VPD",
-      "count": 554,
+      "count": 555,
       "pct": 26.8,
       "label": "Vancouver Police"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4051,
+      "count": 4053,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -413,8 +413,8 @@
     },
     {
       "name": "FB",
-      "count": 1230,
-      "pct": 14.2,
+      "count": 1232,
+      "pct": 14.3,
       "label": "Class B Felony"
     },
     {
@@ -425,7 +425,7 @@
     },
     {
       "name": "FA",
-      "count": 386,
+      "count": 387,
       "pct": 4.5,
       "label": "Class A Felony"
     },
@@ -467,12 +467,12 @@
     {
       "name": "D",
       "count": 30,
-      "pct": 7.2
+      "pct": 7.1
     },
     {
       "name": "E",
       "count": 105,
-      "pct": 25.1
+      "pct": 25
     },
     {
       "name": "F",
@@ -481,8 +481,8 @@
     },
     {
       "name": "G",
-      "count": 95,
-      "pct": 22.7
+      "count": 96,
+      "pct": 22.9
     },
     {
       "name": "H",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4680,
+      "count": 4685,
       "pct": 54.1
     },
     {
@@ -559,12 +559,12 @@
         "count": 113
       }
     ],
-    "currentMedianDaysHeld": 64.8,
+    "currentMedianDaysHeld": 64.6,
     "currentLongestDaysHeld": 1112.6
   },
   "bond": {
     "withBond": 315,
-    "noBond": 127,
+    "noBond": 128,
     "medianBond": 25000,
     "maxBond": 20225000,
     "totalBond": 86832975
