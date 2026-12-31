@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T11:15:24",
+  "generatedAt": "2026-12-31T11:38:19",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2081,
-    "bookingsObserved": 1612,
+    "bookingsTracked": 2082,
+    "bookingsObserved": 1613,
     "releasesObserved": 1642,
-    "inCustody": 439,
-    "uniquePeople": 1918
+    "inCustody": 440,
+    "uniquePeople": 1919
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-31",
-      "booked": 12,
+      "booked": 13,
       "released": 7
     }
   ],
@@ -277,8 +277,8 @@
     },
     {
       "name": "CLS",
-      "count": 263,
-      "pct": 12.7,
+      "count": 264,
+      "pct": 12.8,
       "label": "CLS"
     },
     {
@@ -327,13 +327,13 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1385,
+      "count": 1383,
       "pct": 18.8,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 897,
+      "count": 899,
       "pct": 12.2,
       "label": "Superior Court (S9)"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 37,
-      "pct": 8.9
+      "count": 38,
+      "pct": 9.1
     },
     {
       "name": "C",
@@ -472,12 +472,12 @@
     {
       "name": "E",
       "count": 104,
-      "pct": 25
+      "pct": 24.9
     },
     {
       "name": "F",
       "count": 93,
-      "pct": 22.4
+      "pct": 22.3
     },
     {
       "name": "G",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4675,
+      "count": 4674,
       "pct": 54.1
     },
     {
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1639,
+      "count": 1640,
       "pct": 19
     },
     {
@@ -559,15 +559,15 @@
         "count": 113
       }
     ],
-    "currentMedianDaysHeld": 64.8,
+    "currentMedianDaysHeld": 64.9,
     "currentLongestDaysHeld": 1112.5
   },
   "bond": {
-    "withBond": 313,
+    "withBond": 314,
     "noBond": 126,
-    "medianBond": 27500,
+    "medianBond": 26250,
     "maxBond": 20225000,
-    "totalBond": 86830475
+    "totalBond": 86831475
   },
   "chargesPerBooking": 4.2
 }
