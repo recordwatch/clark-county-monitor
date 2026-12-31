@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T04:38:18",
+  "generatedAt": "2026-12-31T04:55:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2076,
-    "bookingsObserved": 1607,
+    "bookingsTracked": 2077,
+    "bookingsObserved": 1608,
     "releasesObserved": 1636,
-    "inCustody": 440,
-    "uniquePeople": 1915
+    "inCustody": 441,
+    "uniquePeople": 1916
   },
   "bookingsByDay": [
     {
@@ -271,7 +271,7 @@
     },
     {
       "name": "VPD",
-      "count": 552,
+      "count": 553,
       "pct": 26.8,
       "label": "Vancouver Police"
     },
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1379,
-      "pct": 18.7,
+      "count": 1380,
+      "pct": 18.8,
       "label": "District Court (DARR)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4040,
+      "count": 4043,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 34,
-      "pct": 8.2
+      "count": 35,
+      "pct": 8.4
     },
     {
       "name": "C",
@@ -472,17 +472,17 @@
     {
       "name": "E",
       "count": 105,
-      "pct": 25.2
+      "pct": 25.1
     },
     {
       "name": "F",
       "count": 93,
-      "pct": 22.3
+      "pct": 22.2
     },
     {
       "name": "G",
       "count": 97,
-      "pct": 23.3
+      "pct": 23.2
     },
     {
       "name": "H",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4660,
+      "count": 4661,
       "pct": 54.1
     },
     {
@@ -559,12 +559,12 @@
         "count": 112
       }
     ],
-    "currentMedianDaysHeld": 65.5,
+    "currentMedianDaysHeld": 65.3,
     "currentLongestDaysHeld": 1112.2
   },
   "bond": {
     "withBond": 314,
-    "noBond": 126,
+    "noBond": 127,
     "medianBond": 27750,
     "maxBond": 20225000,
     "totalBond": 86931475
