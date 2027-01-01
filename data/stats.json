@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:38:15",
+  "generatedAt": "2027-01-01T00:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2095,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 851,
+      "count": 849,
       "pct": 9.8
     },
     {
@@ -183,8 +183,8 @@
     },
     {
       "name": "PROTECTION ORDER VIOL PREV CONVICTI",
-      "count": 256,
-      "pct": 2.9
+      "count": 260,
+      "pct": 3
     },
     {
       "name": "ASSAULT-4",
@@ -209,7 +209,7 @@
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
       "count": 161,
-      "pct": 1.9
+      "pct": 1.8
     },
     {
       "name": "ASSAULT-2 -DV",
@@ -228,7 +228,7 @@
     },
     {
       "name": "RESISTING ARREST",
-      "count": 136,
+      "count": 137,
       "pct": 1.6
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "S9",
-      "count": 917,
+      "count": 922,
       "pct": 12.4,
       "label": "Superior Court (S9)"
     },
@@ -407,8 +407,8 @@
     },
     {
       "name": "FC",
-      "count": 1816,
-      "pct": 20.9,
+      "count": 1818,
+      "pct": 21,
       "label": "Class C Felony"
     },
     {
@@ -419,8 +419,8 @@
     },
     {
       "name": "M",
-      "count": 967,
-      "pct": 11.1,
+      "count": 968,
+      "pct": 11.2,
       "label": "Misdemeanor"
     },
     {
@@ -510,17 +510,17 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4674,
+      "count": 4676,
       "pct": 53.8
     },
     {
       "name": "COMBINED",
       "count": 2358,
-      "pct": 27.2
+      "pct": 27.1
     },
     {
       "name": "BAIL BOND",
-      "count": 1651,
+      "count": 1652,
       "pct": 19
     },
     {
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1113
   },
   "bond": {
-    "withBond": 310,
-    "noBond": 124,
+    "withBond": 311,
+    "noBond": 123,
     "medianBond": 30000,
     "maxBond": 20225000,
-    "totalBond": 87234625
+    "totalBond": 87244625
   },
   "chargesPerBooking": 4.2
 }
