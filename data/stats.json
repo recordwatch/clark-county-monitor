@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:55:31",
+  "generatedAt": "2027-01-01T03:15:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2099,
@@ -163,13 +163,13 @@
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 850,
-      "pct": 9.8
+      "count": 849,
+      "pct": 9.7
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 492,
-      "pct": 5.6
+      "count": 493,
+      "pct": 5.7
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
@@ -266,12 +266,12 @@
     {
       "name": "SO6",
       "count": 978,
-      "pct": 47,
+      "pct": 46.9,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 556,
+      "count": 557,
       "pct": 26.7,
       "label": "Vancouver Police"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1368,
+      "count": 1369,
       "pct": 18.4,
       "label": "District Court (DARR)"
     },
@@ -559,7 +559,7 @@
         "count": 114
       }
     ],
-    "currentMedianDaysHeld": 65.4,
+    "currentMedianDaysHeld": 65.5,
     "currentLongestDaysHeld": 1113.1
   },
   "bond": {
