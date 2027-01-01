@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T17:55:24",
+  "generatedAt": "2026-12-31T18:15:21",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2089,
-    "bookingsObserved": 1620,
+    "bookingsTracked": 2090,
+    "bookingsObserved": 1621,
     "releasesObserved": 1644,
-    "inCustody": 445,
-    "uniquePeople": 1924
+    "inCustody": 446,
+    "uniquePeople": 1925
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-31",
-      "booked": 20,
+      "booked": 21,
       "released": 9
     }
   ],
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 846,
-      "pct": 9.7
+      "count": 848,
+      "pct": 9.8
     },
     {
       "name": "ASSAULT-4 - DV",
@@ -271,7 +271,7 @@
     },
     {
       "name": "VPD",
-      "count": 559,
+      "count": 560,
       "pct": 27,
       "label": "Vancouver Police"
     },
@@ -407,7 +407,7 @@
     },
     {
       "name": "FC",
-      "count": 1814,
+      "count": 1816,
       "pct": 21,
       "label": "Class C Felony"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 34,
-      "pct": 8.1
+      "count": 35,
+      "pct": 8.3
     },
     {
       "name": "C",
@@ -472,7 +472,7 @@
     {
       "name": "E",
       "count": 108,
-      "pct": 25.6
+      "pct": 25.5
     },
     {
       "name": "F",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4697,
+      "count": 4701,
       "pct": 54.2
     },
     {
@@ -520,8 +520,8 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1643,
-      "pct": 19
+      "count": 1641,
+      "pct": 18.9
     },
     {
       "name": "APPEAL BOND",
@@ -560,14 +560,14 @@
       }
     ],
     "currentMedianDaysHeld": 64.5,
-    "currentLongestDaysHeld": 1112.7
+    "currentLongestDaysHeld": 1112.8
   },
   "bond": {
-    "withBond": 317,
-    "noBond": 128,
+    "withBond": 316,
+    "noBond": 130,
     "medianBond": 25000,
     "maxBond": 20225000,
-    "totalBond": 86856175
+    "totalBond": 86855075
   },
   "chargesPerBooking": 4.2
 }
