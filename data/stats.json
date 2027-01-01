@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T03:38:17",
+  "generatedAt": "2027-01-01T03:55:20",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2101,
-    "bookingsObserved": 1632,
+    "bookingsTracked": 2102,
+    "bookingsObserved": 1633,
     "releasesObserved": 1661,
-    "inCustody": 440,
-    "uniquePeople": 1934
+    "inCustody": 441,
+    "uniquePeople": 1935
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2027-01-01",
-      "booked": 4,
+      "booked": 5,
       "released": 1
     }
   ],
@@ -272,7 +272,7 @@
     {
       "name": "VPD",
       "count": 558,
-      "pct": 26.8,
+      "pct": 26.7,
       "label": "Vancouver Police"
     },
     {
@@ -301,7 +301,7 @@
     },
     {
       "name": "RPD",
-      "count": 24,
+      "count": 25,
       "pct": 1.2,
       "label": "RPD"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1372,
+      "count": 1373,
       "pct": 18.5,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4073,
+      "count": 4074,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -461,8 +461,8 @@
     },
     {
       "name": "C",
-      "count": 24,
-      "pct": 5.8
+      "count": 25,
+      "pct": 6
     },
     {
       "name": "D",
@@ -472,17 +472,17 @@
     {
       "name": "E",
       "count": 110,
-      "pct": 26.4
+      "pct": 26.3
     },
     {
       "name": "F",
       "count": 93,
-      "pct": 22.3
+      "pct": 22.2
     },
     {
       "name": "G",
       "count": 97,
-      "pct": 23.3
+      "pct": 23.2
     },
     {
       "name": "H",
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1652,
+      "count": 1653,
       "pct": 19
     },
     {
@@ -559,15 +559,15 @@
         "count": 114
       }
     ],
-    "currentMedianDaysHeld": 65.5,
+    "currentMedianDaysHeld": 65.2,
     "currentLongestDaysHeld": 1113.2
   },
   "bond": {
-    "withBond": 312,
+    "withBond": 313,
     "noBond": 128,
     "medianBond": 30000,
     "maxBond": 20225000,
-    "totalBond": 87246125
+    "totalBond": 87247125
   },
   "chargesPerBooking": 4.1
 }
