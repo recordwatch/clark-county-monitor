@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T03:55:20",
+  "generatedAt": "2027-01-01T04:15:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2102,
-    "bookingsObserved": 1633,
+    "bookingsTracked": 2103,
+    "bookingsObserved": 1634,
     "releasesObserved": 1661,
-    "inCustody": 441,
-    "uniquePeople": 1935
+    "inCustody": 442,
+    "uniquePeople": 1936
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2027-01-01",
-      "booked": 5,
+      "booked": 6,
       "released": 1
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "ASSAULT-4 - DV",
-      "count": 493,
+      "count": 494,
       "pct": 5.7
     },
     {
@@ -277,7 +277,7 @@
     },
     {
       "name": "CLS",
-      "count": 267,
+      "count": 268,
       "pct": 12.8,
       "label": "CLS"
     },
@@ -308,7 +308,7 @@
     {
       "name": "CMP",
       "count": 24,
-      "pct": 1.2,
+      "pct": 1.1,
       "label": "CMP"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1373,
+      "count": 1374,
       "pct": 18.5,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4074,
+      "count": 4075,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4685,
+      "count": 4686,
       "pct": 53.9
     },
     {
@@ -559,12 +559,12 @@
         "count": 114
       }
     ],
-    "currentMedianDaysHeld": 65.2,
+    "currentMedianDaysHeld": 64.9,
     "currentLongestDaysHeld": 1113.2
   },
   "bond": {
     "withBond": 313,
-    "noBond": 128,
+    "noBond": 129,
     "medianBond": 30000,
     "maxBond": 20225000,
     "totalBond": 87247125
