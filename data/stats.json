@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:38:17",
+  "generatedAt": "2027-01-01T10:55:33",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2104,
@@ -333,8 +333,8 @@
     },
     {
       "name": "S9",
-      "count": 924,
-      "pct": 12.4,
+      "count": 934,
+      "pct": 12.5,
       "label": "Superior Court (S9)"
     },
     {
@@ -358,7 +358,7 @@
     {
       "name": "S8",
       "count": 696,
-      "pct": 9.4,
+      "pct": 9.3,
       "label": "Superior Court (S8)"
     },
     {
@@ -401,26 +401,26 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4076,
+      "count": 4077,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 1821,
-      "pct": 20.9,
+      "count": 1823,
+      "pct": 21,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1248,
+      "count": 1247,
       "pct": 14.3,
       "label": "Class B Felony"
     },
     {
       "name": "M",
       "count": 970,
-      "pct": 11.2,
+      "pct": 11.1,
       "label": "Misdemeanor"
     },
     {
@@ -515,13 +515,13 @@
     },
     {
       "name": "COMBINED",
-      "count": 2361,
+      "count": 2365,
       "pct": 27.1
     },
     {
       "name": "BAIL BOND",
-      "count": 1659,
-      "pct": 19.1
+      "count": 1658,
+      "pct": 19
     },
     {
       "name": "APPEAL BOND",
@@ -560,14 +560,14 @@
       }
     ],
     "currentMedianDaysHeld": 65.2,
-    "currentLongestDaysHeld": 1113.4
+    "currentLongestDaysHeld": 1113.5
   },
   "bond": {
     "withBond": 313,
     "noBond": 127,
     "medianBond": 30000,
     "maxBond": 20225000,
-    "totalBond": 87677625
+    "totalBond": 87537625
   },
   "chargesPerBooking": 4.1
 }
