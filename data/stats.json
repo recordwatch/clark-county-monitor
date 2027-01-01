@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:15:21",
+  "generatedAt": "2027-01-01T13:38:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2107,
@@ -333,8 +333,8 @@
     },
     {
       "name": "S9",
-      "count": 941,
-      "pct": 12.6,
+      "count": 948,
+      "pct": 12.7,
       "label": "Superior Court (S9)"
     },
     {
@@ -351,13 +351,13 @@
     },
     {
       "name": "S12",
-      "count": 756,
+      "count": 761,
       "pct": 10.2,
       "label": "Superior Court (S12)"
     },
     {
       "name": "S8",
-      "count": 696,
+      "count": 691,
       "pct": 9.3,
       "label": "Superior Court (S8)"
     },
@@ -456,13 +456,13 @@
     },
     {
       "name": "B",
-      "count": 29,
-      "pct": 6.9
+      "count": 28,
+      "pct": 6.7
     },
     {
       "name": "C",
-      "count": 26,
-      "pct": 6.2
+      "count": 27,
+      "pct": 6.4
     },
     {
       "name": "D",
@@ -559,7 +559,7 @@
         "count": 115
       }
     ],
-    "currentMedianDaysHeld": 65.1,
+    "currentMedianDaysHeld": 65.2,
     "currentLongestDaysHeld": 1113.6
   },
   "bond": {
