@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01T07:15:20",
+  "generatedAt": "2027-01-01T07:38:15",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2103,
     "bookingsObserved": 1634,
-    "releasesObserved": 1661,
-    "inCustody": 442,
+    "releasesObserved": 1662,
+    "inCustody": 441,
     "uniquePeople": 1936
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2027-01-01",
       "booked": 8,
-      "released": 1
+      "released": 2
     }
   ],
   "topCharges": [
@@ -486,8 +486,8 @@
     },
     {
       "name": "H",
-      "count": 12,
-      "pct": 2.9
+      "count": 11,
+      "pct": 2.6
     },
     {
       "name": "JDH",
@@ -503,7 +503,7 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1643,
+      "count": 1644,
       "pct": 100
     }
   ],
@@ -530,9 +530,9 @@
     }
   ],
   "stay": {
-    "releasedCount": 1658,
+    "releasedCount": 1659,
     "medianDays": 2.6,
-    "meanDays": 26.6,
+    "meanDays": 26.7,
     "buckets": [
       {
         "label": "< 1 day",
@@ -556,7 +556,7 @@
       },
       {
         "label": "3+ months",
-        "count": 114
+        "count": 115
       }
     ],
     "currentMedianDaysHeld": 65.1,
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 314,
-    "noBond": 128,
+    "noBond": 127,
     "medianBond": 30000,
     "maxBond": 20225000,
     "totalBond": 87249125
