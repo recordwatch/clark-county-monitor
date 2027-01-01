@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:38:16",
+  "generatedAt": "2027-01-01T01:55:19",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2098,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2027-01-01",
-      "booked": 2,
+      "booked": 3,
       "released": 1
     }
   ],
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4681,
+      "count": 4683,
       "pct": 53.9
     },
     {
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1652,
+      "count": 1650,
       "pct": 19
     },
     {
@@ -559,7 +559,7 @@
         "count": 114
       }
     ],
-    "currentMedianDaysHeld": 65.7,
+    "currentMedianDaysHeld": 65.5,
     "currentLongestDaysHeld": 1113.1
   },
   "bond": {
