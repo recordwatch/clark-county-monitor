@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:04:31",
+  "generatedAt": "2027-01-01T10:15:23",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2104,
@@ -333,7 +333,7 @@
     },
     {
       "name": "S9",
-      "count": 922,
+      "count": 924,
       "pct": 12.4,
       "label": "Superior Court (S9)"
     },
@@ -407,14 +407,14 @@
     },
     {
       "name": "FC",
-      "count": 1820,
+      "count": 1821,
       "pct": 20.9,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1249,
-      "pct": 14.4,
+      "count": 1248,
+      "pct": 14.3,
       "label": "Class B Felony"
     },
     {
