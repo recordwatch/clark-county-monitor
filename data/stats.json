@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01T02:15:20",
+  "generatedAt": "2027-01-01T02:38:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2098,
-    "bookingsObserved": 1629,
+    "bookingsTracked": 2099,
+    "bookingsObserved": 1630,
     "releasesObserved": 1661,
-    "inCustody": 437,
+    "inCustody": 438,
     "uniquePeople": 1932
   },
   "bookingsByDay": [
@@ -163,8 +163,8 @@
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 849,
-      "pct": 9.7
+      "count": 850,
+      "pct": 9.8
     },
     {
       "name": "ASSAULT-4 - DV",
@@ -271,7 +271,7 @@
     },
     {
       "name": "VPD",
-      "count": 555,
+      "count": 556,
       "pct": 26.7,
       "label": "Vancouver Police"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4070,
+      "count": 4071,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -413,14 +413,14 @@
     },
     {
       "name": "FB",
-      "count": 1242,
+      "count": 1243,
       "pct": 14.3,
       "label": "Class B Felony"
     },
     {
       "name": "M",
       "count": 968,
-      "pct": 11.2,
+      "pct": 11.1,
       "label": "Misdemeanor"
     },
     {
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 25,
-      "pct": 6
+      "count": 26,
+      "pct": 6.3
     },
     {
       "name": "C",
@@ -472,12 +472,12 @@
     {
       "name": "E",
       "count": 110,
-      "pct": 26.6
+      "pct": 26.5
     },
     {
       "name": "F",
       "count": 93,
-      "pct": 22.5
+      "pct": 22.4
     },
     {
       "name": "G",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4683,
+      "count": 4685,
       "pct": 53.9
     },
     {
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 311,
-    "noBond": 126,
+    "noBond": 127,
     "medianBond": 30000,
     "maxBond": 20225000,
     "totalBond": 87244625
