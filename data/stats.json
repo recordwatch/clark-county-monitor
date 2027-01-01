@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T22:38:16",
+  "generatedAt": "2026-12-31T22:55:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2095,
@@ -471,13 +471,13 @@
     },
     {
       "name": "E",
-      "count": 107,
-      "pct": 25.8
+      "count": 108,
+      "pct": 26
     },
     {
       "name": "F",
-      "count": 92,
-      "pct": 22.2
+      "count": 91,
+      "pct": 21.9
     },
     {
       "name": "G",
@@ -515,12 +515,12 @@
     },
     {
       "name": "COMBINED",
-      "count": 2358,
+      "count": 2357,
       "pct": 27.2
     },
     {
       "name": "BAIL BOND",
-      "count": 1649,
+      "count": 1650,
       "pct": 19
     },
     {
@@ -560,7 +560,7 @@
       }
     ],
     "currentMedianDaysHeld": 65.3,
-    "currentLongestDaysHeld": 1112.9
+    "currentLongestDaysHeld": 1113
   },
   "bond": {
     "withBond": 314,
