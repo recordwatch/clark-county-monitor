@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:38:24",
+  "generatedAt": "2026-12-31T16:55:25",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2087,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 845,
+      "count": 846,
       "pct": 9.7
     },
     {
@@ -345,20 +345,20 @@
     },
     {
       "name": "S10",
-      "count": 794,
-      "pct": 10.7,
+      "count": 800,
+      "pct": 10.8,
       "label": "Superior Court (S10)"
     },
     {
       "name": "S8",
-      "count": 764,
-      "pct": 10.3,
+      "count": 751,
+      "pct": 10.1,
       "label": "Superior Court (S8)"
     },
     {
       "name": "S12",
-      "count": 721,
-      "pct": 9.7,
+      "count": 728,
+      "pct": 9.8,
       "label": "Superior Court (S12)"
     },
     {
@@ -369,7 +369,7 @@
     },
     {
       "name": "D4",
-      "count": 253,
+      "count": 254,
       "pct": 3.4,
       "label": "District Court (D4)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4057,
+      "count": 4058,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -451,8 +451,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 10,
-      "pct": 2.4
+      "count": 11,
+      "pct": 2.6
     },
     {
       "name": "B",
@@ -461,8 +461,8 @@
     },
     {
       "name": "C",
-      "count": 25,
-      "pct": 6
+      "count": 24,
+      "pct": 5.7
     },
     {
       "name": "D",
@@ -510,17 +510,17 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4698,
-      "pct": 54.2
+      "count": 4702,
+      "pct": 54.3
     },
     {
       "name": "COMBINED",
-      "count": 2324,
+      "count": 2322,
       "pct": 26.8
     },
     {
       "name": "BAIL BOND",
-      "count": 1642,
+      "count": 1641,
       "pct": 18.9
     },
     {
@@ -559,15 +559,15 @@
         "count": 113
       }
     ],
-    "currentMedianDaysHeld": 64.4,
+    "currentMedianDaysHeld": 64.5,
     "currentLongestDaysHeld": 1112.7
   },
   "bond": {
-    "withBond": 315,
-    "noBond": 128,
-    "medianBond": 25000,
+    "withBond": 314,
+    "noBond": 129,
+    "medianBond": 26250,
     "maxBond": 20225000,
-    "totalBond": 86845275
+    "totalBond": 86835275
   },
   "chargesPerBooking": 4.2
 }
