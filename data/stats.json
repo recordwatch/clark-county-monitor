@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:59:40",
+  "generatedAt": "2027-01-01T02:15:20",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2098,
@@ -163,8 +163,8 @@
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 850,
-      "pct": 9.8
+      "count": 849,
+      "pct": 9.7
     },
     {
       "name": "ASSAULT-4 - DV",
