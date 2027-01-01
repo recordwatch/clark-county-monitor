@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T05:38:16",
+  "generatedAt": "2027-01-01T05:55:21",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2103,
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI -GM- DRIVING UNDER THE INFLUENCE",
-      "count": 390,
+      "count": 391,
       "pct": 4.5
     },
     {
@@ -228,7 +228,7 @@
     },
     {
       "name": "RESISTING ARREST",
-      "count": 137,
+      "count": 138,
       "pct": 1.6
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "SO6",
       "count": 978,
-      "pct": 46.9,
+      "pct": 46.8,
       "label": "SO6"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "WSP",
-      "count": 84,
-      "pct": 4,
+      "count": 85,
+      "pct": 4.1,
       "label": "Washington State Patrol"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1374,
+      "count": 1376,
       "pct": 18.5,
       "label": "District Court (DARR)"
     },
@@ -394,14 +394,14 @@
     {
       "name": "D2",
       "count": 197,
-      "pct": 2.7,
+      "pct": 2.6,
       "label": "District Court (D2)"
     }
   ],
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4075,
+      "count": 4076,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -515,12 +515,12 @@
     },
     {
       "name": "COMBINED",
-      "count": 2359,
+      "count": 2360,
       "pct": 27.1
     },
     {
       "name": "BAIL BOND",
-      "count": 1653,
+      "count": 1654,
       "pct": 19
     },
     {
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1113.2
   },
   "bond": {
-    "withBond": 313,
-    "noBond": 129,
+    "withBond": 314,
+    "noBond": 128,
     "medianBond": 30000,
     "maxBond": 20225000,
-    "totalBond": 87247125
+    "totalBond": 87249125
   },
   "chargesPerBooking": 4.1
 }
