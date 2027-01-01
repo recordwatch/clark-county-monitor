@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T19:55:37",
+  "generatedAt": "2026-12-31T20:15:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2090,
     "bookingsObserved": 1621,
-    "releasesObserved": 1649,
-    "inCustody": 441,
+    "releasesObserved": 1650,
+    "inCustody": 440,
     "uniquePeople": 1925
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-31",
       "booked": 21,
-      "released": 14
+      "released": 15
     }
   ],
   "topCharges": [
@@ -203,7 +203,7 @@
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
-      "count": 171,
+      "count": 172,
       "pct": 2
     },
     {
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "SO6",
-      "count": 973,
-      "pct": 46.9,
+      "count": 976,
+      "pct": 47,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 558,
-      "pct": 26.9,
+      "count": 556,
+      "pct": 26.8,
       "label": "Vancouver Police"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "WSP",
-      "count": 85,
-      "pct": 4.1,
+      "count": 84,
+      "pct": 4,
       "label": "Washington State Patrol"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1387,
-      "pct": 18.7,
+      "count": 1379,
+      "pct": 18.6,
       "label": "District Court (DARR)"
     },
     {
@@ -357,7 +357,7 @@
     },
     {
       "name": "S8",
-      "count": 704,
+      "count": 706,
       "pct": 9.5,
       "label": "Superior Court (S8)"
     },
@@ -381,14 +381,14 @@
     },
     {
       "name": "D6",
-      "count": 227,
+      "count": 233,
       "pct": 3.1,
       "label": "District Court (D6)"
     },
     {
       "name": "D5",
-      "count": 210,
-      "pct": 2.8,
+      "count": 212,
+      "pct": 2.9,
       "label": "District Court (D5)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4057,
+      "count": 4059,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -456,13 +456,13 @@
     },
     {
       "name": "B",
-      "count": 32,
-      "pct": 7.7
+      "count": 31,
+      "pct": 7.4
     },
     {
       "name": "C",
       "count": 24,
-      "pct": 5.7
+      "pct": 5.8
     },
     {
       "name": "D",
@@ -472,17 +472,17 @@
     {
       "name": "E",
       "count": 107,
-      "pct": 25.6
+      "pct": 25.7
     },
     {
       "name": "F",
       "count": 93,
-      "pct": 22.2
+      "pct": 22.3
     },
     {
       "name": "G",
       "count": 97,
-      "pct": 23.2
+      "pct": 23.3
     },
     {
       "name": "H",
@@ -503,24 +503,24 @@
   "releaseStatus": [
     {
       "name": "RELEASED",
-      "count": 1631,
+      "count": 1632,
       "pct": 100
     }
   ],
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4692,
-      "pct": 54.1
+      "count": 4686,
+      "pct": 54
     },
     {
       "name": "COMBINED",
-      "count": 2334,
-      "pct": 26.9
+      "count": 2340,
+      "pct": 27
     },
     {
       "name": "BAIL BOND",
-      "count": 1643,
+      "count": 1645,
       "pct": 19
     },
     {
@@ -530,7 +530,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 1646,
+    "releasedCount": 1647,
     "medianDays": 2.6,
     "meanDays": 26.8,
     "buckets": [
@@ -540,7 +540,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 605
+        "count": 606
       },
       {
         "label": "3–7 days",
@@ -559,15 +559,15 @@
         "count": 114
       }
     ],
-    "currentMedianDaysHeld": 64.6,
+    "currentMedianDaysHeld": 64.8,
     "currentLongestDaysHeld": 1112.8
   },
   "bond": {
-    "withBond": 316,
-    "noBond": 125,
-    "medianBond": 25000,
+    "withBond": 317,
+    "noBond": 123,
+    "medianBond": 27500,
     "maxBond": 20225000,
-    "totalBond": 86891625
+    "totalBond": 87051125
   },
   "chargesPerBooking": 4.2
 }
