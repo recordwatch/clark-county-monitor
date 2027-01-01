@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T16:55:25",
+  "generatedAt": "2026-12-31T17:15:20",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2087,
-    "bookingsObserved": 1618,
+    "bookingsTracked": 2089,
+    "bookingsObserved": 1620,
     "releasesObserved": 1644,
-    "inCustody": 443,
-    "uniquePeople": 1922
+    "inCustody": 445,
+    "uniquePeople": 1924
   },
   "bookingsByDay": [
     {
@@ -193,7 +193,7 @@
     },
     {
       "name": "UNLAWFUL CAMPING",
-      "count": 206,
+      "count": 208,
       "pct": 2.4
     },
     {
@@ -266,13 +266,13 @@
     {
       "name": "SO6",
       "count": 971,
-      "pct": 46.9,
+      "pct": 46.8,
       "label": "SO6"
     },
     {
       "name": "VPD",
-      "count": 557,
-      "pct": 26.9,
+      "count": 559,
+      "pct": 27,
       "label": "Vancouver Police"
     },
     {
@@ -327,19 +327,19 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1391,
+      "count": 1393,
       "pct": 18.8,
       "label": "District Court (DARR)"
     },
     {
       "name": "S9",
-      "count": 906,
-      "pct": 12.2,
+      "count": 910,
+      "pct": 12.3,
       "label": "Superior Court (S9)"
     },
     {
       "name": "S3",
-      "count": 818,
+      "count": 820,
       "pct": 11.1,
       "label": "Superior Court (S3)"
     },
@@ -350,16 +350,16 @@
       "label": "Superior Court (S10)"
     },
     {
-      "name": "S8",
-      "count": 751,
-      "pct": 10.1,
-      "label": "Superior Court (S8)"
+      "name": "S12",
+      "count": 740,
+      "pct": 10,
+      "label": "Superior Court (S12)"
     },
     {
-      "name": "S12",
-      "count": 728,
-      "pct": 9.8,
-      "label": "Superior Court (S12)"
+      "name": "S8",
+      "count": 733,
+      "pct": 9.9,
+      "label": "Superior Court (S8)"
     },
     {
       "name": "D1",
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 963,
+      "count": 965,
       "pct": 11.1,
       "label": "Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 32,
-      "pct": 7.6
+      "count": 34,
+      "pct": 8.1
     },
     {
       "name": "C",
@@ -467,27 +467,27 @@
     {
       "name": "D",
       "count": 31,
-      "pct": 7.4
+      "pct": 7.3
     },
     {
       "name": "E",
       "count": 108,
-      "pct": 25.7
+      "pct": 25.6
     },
     {
       "name": "F",
       "count": 95,
-      "pct": 22.6
+      "pct": 22.5
     },
     {
       "name": "G",
       "count": 98,
-      "pct": 23.3
+      "pct": 23.2
     },
     {
       "name": "H",
       "count": 12,
-      "pct": 2.9
+      "pct": 2.8
     },
     {
       "name": "JDH",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4702,
+      "count": 4703,
       "pct": 54.3
     },
     {
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1641,
+      "count": 1642,
       "pct": 18.9
     },
     {
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1112.7
   },
   "bond": {
-    "withBond": 314,
+    "withBond": 316,
     "noBond": 129,
-    "medianBond": 26250,
+    "medianBond": 25000,
     "maxBond": 20225000,
-    "totalBond": 86835275
+    "totalBond": 86836175
   },
   "chargesPerBooking": 4.2
 }
