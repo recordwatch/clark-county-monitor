@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T00:55:17",
+  "generatedAt": "2027-01-01T01:15:22",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2095,
-    "bookingsObserved": 1626,
+    "bookingsTracked": 2097,
+    "bookingsObserved": 1628,
     "releasesObserved": 1661,
-    "inCustody": 434,
-    "uniquePeople": 1929
+    "inCustody": 436,
+    "uniquePeople": 1931
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2027-01-01",
-      "booked": 0,
+      "booked": 1,
       "released": 1
     }
   ],
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 849,
+      "count": 850,
       "pct": 9.8
     },
     {
@@ -247,14 +247,14 @@
       "pct": 1.3
     },
     {
-      "name": "IGNITION INTERLOCK VIOL-NOTATION ON DR REC-VERIFY INTERLOCK",
+      "name": "ASSAULT-2",
       "count": 109,
       "pct": 1.3
     },
     {
-      "name": "ASSAULT-2",
-      "count": 107,
-      "pct": 1.2
+      "name": "IGNITION INTERLOCK VIOL-NOTATION ON DR REC-VERIFY INTERLOCK",
+      "count": 109,
+      "pct": 1.3
     },
     {
       "name": "ASSAULT-3",
@@ -277,8 +277,8 @@
     },
     {
       "name": "CLS",
-      "count": 265,
-      "pct": 12.7,
+      "count": 266,
+      "pct": 12.8,
       "label": "CLS"
     },
     {
@@ -346,7 +346,7 @@
     {
       "name": "S10",
       "count": 820,
-      "pct": 11.1,
+      "pct": 11,
       "label": "Superior Court (S10)"
     },
     {
@@ -401,19 +401,19 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4069,
+      "count": 4070,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "FC",
       "count": 1818,
-      "pct": 21,
+      "pct": 20.9,
       "label": "Class C Felony"
     },
     {
       "name": "FB",
-      "count": 1238,
+      "count": 1240,
       "pct": 14.3,
       "label": "Class B Felony"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 22,
-      "pct": 5.4
+      "count": 24,
+      "pct": 5.8
     },
     {
       "name": "C",
@@ -472,17 +472,17 @@
     {
       "name": "E",
       "count": 110,
-      "pct": 26.8
+      "pct": 26.6
     },
     {
       "name": "F",
       "count": 93,
-      "pct": 22.6
+      "pct": 22.5
     },
     {
       "name": "G",
       "count": 97,
-      "pct": 23.6
+      "pct": 23.5
     },
     {
       "name": "H",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4676,
+      "count": 4679,
       "pct": 53.8
     },
     {
@@ -560,11 +560,11 @@
       }
     ],
     "currentMedianDaysHeld": 66.2,
-    "currentLongestDaysHeld": 1113
+    "currentLongestDaysHeld": 1113.1
   },
   "bond": {
     "withBond": 311,
-    "noBond": 123,
+    "noBond": 125,
     "medianBond": 30000,
     "maxBond": 20225000,
     "totalBond": 87244625
