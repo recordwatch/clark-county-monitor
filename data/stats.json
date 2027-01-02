@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T20:38:17",
+  "generatedAt": "2027-01-01T20:55:31",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2117,
-    "bookingsObserved": 1648,
+    "bookingsTracked": 2118,
+    "bookingsObserved": 1649,
     "releasesObserved": 1664,
-    "inCustody": 453,
-    "uniquePeople": 1946
+    "inCustody": 454,
+    "uniquePeople": 1947
   },
   "bookingsByDay": [
     {
@@ -203,7 +203,7 @@
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOWINGLY POSSESS",
-      "count": 177,
+      "count": 178,
       "pct": 2
     },
     {
@@ -313,7 +313,7 @@
     },
     {
       "name": "WGP",
-      "count": 20,
+      "count": 21,
       "pct": 1,
       "label": "WGP"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1391,
+      "count": 1392,
       "pct": 18.6,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4093,
+      "count": 4094,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 33,
-      "pct": 7.7
+      "count": 34,
+      "pct": 7.9
     },
     {
       "name": "C",
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1666,
+      "count": 1667,
       "pct": 19.1
     },
     {
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1113.9
   },
   "bond": {
-    "withBond": 320,
+    "withBond": 321,
     "noBond": 133,
-    "medianBond": 29000,
+    "medianBond": 28000,
     "maxBond": 20225000,
-    "totalBond": 87547625
+    "totalBond": 87548625
   },
   "chargesPerBooking": 4.1
 }
