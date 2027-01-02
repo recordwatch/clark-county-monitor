@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-02T08:38:17",
+  "generatedAt": "2027-01-02T08:55:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2127,
-    "bookingsObserved": 1658,
+    "bookingsTracked": 2128,
+    "bookingsObserved": 1659,
     "releasesObserved": 1667,
-    "inCustody": 460,
+    "inCustody": 461,
     "uniquePeople": 1954
   },
   "bookingsByDay": [
@@ -193,7 +193,7 @@
     },
     {
       "name": "UNLAWFUL CAMPING",
-      "count": 212,
+      "count": 213,
       "pct": 2.4
     },
     {
@@ -271,8 +271,8 @@
     },
     {
       "name": "VPD",
-      "count": 571,
-      "pct": 27,
+      "count": 572,
+      "pct": 27.1,
       "label": "Vancouver Police"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1400,
+      "count": 1402,
       "pct": 18.7,
       "label": "District Court (DARR)"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4098,
+      "count": 4099,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -419,14 +419,14 @@
     },
     {
       "name": "M",
-      "count": 979,
+      "count": 981,
       "pct": 11.2,
       "label": "Misdemeanor"
     },
     {
       "name": "FA",
       "count": 389,
-      "pct": 4.5,
+      "pct": 4.4,
       "label": "Class A Felony"
     },
     {
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 34,
-      "pct": 7.8
+      "count": 35,
+      "pct": 8
     },
     {
       "name": "C",
@@ -477,12 +477,12 @@
     {
       "name": "F",
       "count": 97,
-      "pct": 22.2
+      "pct": 22.1
     },
     {
       "name": "G",
       "count": 100,
-      "pct": 22.9
+      "pct": 22.8
     },
     {
       "name": "H",
@@ -520,7 +520,7 @@
     },
     {
       "name": "BAIL BOND",
-      "count": 1673,
+      "count": 1675,
       "pct": 19.1
     },
     {
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1114.4
   },
   "bond": {
-    "withBond": 324,
+    "withBond": 325,
     "noBond": 136,
-    "medianBond": 26250,
+    "medianBond": 25000,
     "maxBond": 20225000,
-    "totalBond": 87487625
+    "totalBond": 87488875
   },
   "chargesPerBooking": 4.1
 }
