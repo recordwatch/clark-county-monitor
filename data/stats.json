@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T21:38:17",
+  "generatedAt": "2027-01-01T21:55:16",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2119,
@@ -333,7 +333,7 @@
     },
     {
       "name": "S9",
-      "count": 957,
+      "count": 958,
       "pct": 12.8,
       "label": "Superior Court (S9)"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 32,
-      "pct": 7.4
+      "count": 31,
+      "pct": 7.2
     },
     {
       "name": "C",
@@ -476,8 +476,8 @@
     },
     {
       "name": "F",
-      "count": 97,
-      "pct": 22.5
+      "count": 98,
+      "pct": 22.7
     },
     {
       "name": "G",
