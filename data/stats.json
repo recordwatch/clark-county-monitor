@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T23:15:20",
+  "generatedAt": "2027-01-01T23:38:16",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2121,
-    "bookingsObserved": 1652,
+    "bookingsTracked": 2122,
+    "bookingsObserved": 1653,
     "releasesObserved": 1664,
-    "inCustody": 457,
-    "uniquePeople": 1950
+    "inCustody": 458,
+    "uniquePeople": 1951
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2027-01-01",
-      "booked": 26,
+      "booked": 27,
       "released": 4
     }
   ],
@@ -209,7 +209,7 @@
     {
       "name": "OBSTRUCT LAW ENFORCEMENT OFC",
       "count": 162,
-      "pct": 1.9
+      "pct": 1.8
     },
     {
       "name": "ASSAULT-2 -DV",
@@ -247,13 +247,13 @@
       "pct": 1.3
     },
     {
-      "name": "ASSAULT-2",
+      "name": "IGNITION INTERLOCK VIOL-NOTATION ON DR REC-VERIFY INTERLOCK",
       "count": 111,
       "pct": 1.3
     },
     {
-      "name": "IGNITION INTERLOCK VIOL-NOTATION ON DR REC-VERIFY INTERLOCK",
-      "count": 110,
+      "name": "ASSAULT-2",
+      "count": 111,
       "pct": 1.3
     },
     {
@@ -319,16 +319,16 @@
     },
     {
       "name": "TRB",
-      "count": 20,
-      "pct": 0.9,
+      "count": 21,
+      "pct": 1,
       "label": "TRB"
     }
   ],
   "courts": [
     {
       "name": "DARR",
-      "count": 1393,
-      "pct": 18.6,
+      "count": 1395,
+      "pct": 18.7,
       "label": "District Court (DARR)"
     },
     {
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4095,
+      "count": 4096,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 974,
+      "count": 975,
       "pct": 11.2,
       "label": "Misdemeanor"
     },
@@ -456,13 +456,13 @@
     },
     {
       "name": "B",
-      "count": 32,
-      "pct": 7.4
+      "count": 33,
+      "pct": 7.6
     },
     {
       "name": "C",
       "count": 28,
-      "pct": 6.5
+      "pct": 6.4
     },
     {
       "name": "D",
@@ -472,17 +472,17 @@
     {
       "name": "E",
       "count": 107,
-      "pct": 24.7
+      "pct": 24.6
     },
     {
       "name": "F",
       "count": 98,
-      "pct": 22.6
+      "pct": 22.5
     },
     {
       "name": "G",
       "count": 101,
-      "pct": 23.3
+      "pct": 23.2
     },
     {
       "name": "H",
@@ -515,12 +515,12 @@
     },
     {
       "name": "COMBINED",
-      "count": 2370,
+      "count": 2371,
       "pct": 27.1
     },
     {
       "name": "BAIL BOND",
-      "count": 1668,
+      "count": 1669,
       "pct": 19.1
     },
     {
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1114
   },
   "bond": {
-    "withBond": 322,
+    "withBond": 323,
     "noBond": 135,
-    "medianBond": 27750,
+    "medianBond": 27500,
     "maxBond": 20225000,
-    "totalBond": 87549625
+    "totalBond": 87551125
   },
   "chargesPerBooking": 4.1
 }
