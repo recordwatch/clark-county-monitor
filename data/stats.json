@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01T18:38:18",
+  "generatedAt": "2027-01-01T18:55:21",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2113,
-    "bookingsObserved": 1644,
+    "bookingsTracked": 2114,
+    "bookingsObserved": 1645,
     "releasesObserved": 1664,
-    "inCustody": 449,
+    "inCustody": 450,
     "uniquePeople": 1945
   },
   "bookingsByDay": [
@@ -156,14 +156,14 @@
     },
     {
       "date": "2027-01-01",
-      "booked": 18,
+      "booked": 19,
       "released": 4
     }
   ],
   "topCharges": [
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 849,
+      "count": 850,
       "pct": 9.7
     },
     {
@@ -271,7 +271,7 @@
     },
     {
       "name": "VPD",
-      "count": 564,
+      "count": 565,
       "pct": 26.9,
       "label": "Vancouver Police"
     },
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4089,
+      "count": 4090,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -413,7 +413,7 @@
     },
     {
       "name": "FB",
-      "count": 1247,
+      "count": 1248,
       "pct": 14.3,
       "label": "Class B Felony"
     },
@@ -452,12 +452,12 @@
     {
       "name": "A",
       "count": 13,
-      "pct": 3.1
+      "pct": 3
     },
     {
       "name": "B",
-      "count": 31,
-      "pct": 7.3
+      "count": 32,
+      "pct": 7.5
     },
     {
       "name": "C",
@@ -472,12 +472,12 @@
     {
       "name": "E",
       "count": 109,
-      "pct": 25.6
+      "pct": 25.5
     },
     {
       "name": "F",
       "count": 95,
-      "pct": 22.3
+      "pct": 22.2
     },
     {
       "name": "G",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4693,
+      "count": 4695,
       "pct": 53.8
     },
     {
@@ -564,7 +564,7 @@
   },
   "bond": {
     "withBond": 318,
-    "noBond": 131,
+    "noBond": 132,
     "medianBond": 30000,
     "maxBond": 20225000,
     "totalBond": 87544125
