@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-02T03:57:57",
+  "generatedAt": "2027-01-02T04:15:19",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2126,
-    "bookingsObserved": 1657,
+    "bookingsTracked": 2127,
+    "bookingsObserved": 1658,
     "releasesObserved": 1664,
-    "inCustody": 462,
+    "inCustody": 463,
     "uniquePeople": 1954
   },
   "bookingsByDay": [
@@ -193,7 +193,7 @@
     },
     {
       "name": "UNLAWFUL CAMPING",
-      "count": 210,
+      "count": 211,
       "pct": 2.4
     },
     {
@@ -271,7 +271,7 @@
     },
     {
       "name": "VPD",
-      "count": 570,
+      "count": 571,
       "pct": 27,
       "label": "Vancouver Police"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "DARR",
-      "count": 1397,
+      "count": 1400,
       "pct": 18.7,
       "label": "District Court (DARR)"
     },
@@ -419,7 +419,7 @@
     },
     {
       "name": "M",
-      "count": 975,
+      "count": 978,
       "pct": 11.2,
       "label": "Misdemeanor"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 33,
-      "pct": 7.5
+      "count": 34,
+      "pct": 7.7
     },
     {
       "name": "C",
@@ -515,12 +515,12 @@
     },
     {
       "name": "COMBINED",
-      "count": 2372,
+      "count": 2373,
       "pct": 27.1
     },
     {
       "name": "BAIL BOND",
-      "count": 1670,
+      "count": 1672,
       "pct": 19.1
     },
     {
@@ -563,11 +563,11 @@
     "currentLongestDaysHeld": 1114.2
   },
   "bond": {
-    "withBond": 324,
+    "withBond": 325,
     "noBond": 138,
-    "medianBond": 26250,
+    "medianBond": 25000,
     "maxBond": 20225000,
-    "totalBond": 87553125
+    "totalBond": 87553625
   },
   "chargesPerBooking": 4.1
 }
