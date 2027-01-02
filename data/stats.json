@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T16:38:32",
+  "generatedAt": "2027-01-01T16:55:19",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2110,
-    "bookingsObserved": 1641,
+    "bookingsTracked": 2111,
+    "bookingsObserved": 1642,
     "releasesObserved": 1664,
-    "inCustody": 446,
-    "uniquePeople": 1942
+    "inCustody": 447,
+    "uniquePeople": 1943
   },
   "bookingsByDay": [
     {
@@ -253,8 +253,8 @@
     },
     {
       "name": "IGNITION INTERLOCK VIOL-NOTATION ON DR REC-VERIFY INTERLOCK",
-      "count": 109,
-      "pct": 1.2
+      "count": 110,
+      "pct": 1.3
     },
     {
       "name": "ASSAULT-3",
@@ -401,7 +401,7 @@
   "chargeClasses": [
     {
       "name": "GM",
-      "count": 4085,
+      "count": 4088,
       "pct": 46.9,
       "label": "Gross Misdemeanor"
     },
@@ -559,12 +559,12 @@
         "count": 115
       }
     ],
-    "currentMedianDaysHeld": 65.3,
+    "currentMedianDaysHeld": 65.1,
     "currentLongestDaysHeld": 1113.7
   },
   "bond": {
     "withBond": 316,
-    "noBond": 130,
+    "noBond": 131,
     "medianBond": 30000,
     "maxBond": 20225000,
     "totalBond": 87542625
