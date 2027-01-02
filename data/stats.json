@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T23:38:16",
+  "generatedAt": "2027-01-01T23:55:31",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
-    "bookingsTracked": 2122,
-    "bookingsObserved": 1653,
+    "bookingsTracked": 2123,
+    "bookingsObserved": 1654,
     "releasesObserved": 1664,
-    "inCustody": 458,
-    "uniquePeople": 1951
+    "inCustody": 459,
+    "uniquePeople": 1952
   },
   "bookingsByDay": [
     {
@@ -183,7 +183,7 @@
     },
     {
       "name": "PROTECTION ORDER VIOL PREV CONVICTI",
-      "count": 260,
+      "count": 261,
       "pct": 3
     },
     {
@@ -272,12 +272,12 @@
     {
       "name": "VPD",
       "count": 568,
-      "pct": 27,
+      "pct": 26.9,
       "label": "Vancouver Police"
     },
     {
       "name": "CLS",
-      "count": 271,
+      "count": 272,
       "pct": 12.9,
       "label": "CLS"
     },
@@ -407,7 +407,7 @@
     },
     {
       "name": "FC",
-      "count": 1825,
+      "count": 1826,
       "pct": 20.9,
       "label": "Class C Felony"
     },
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 33,
-      "pct": 7.6
+      "count": 34,
+      "pct": 7.8
     },
     {
       "name": "C",
@@ -467,12 +467,12 @@
     {
       "name": "D",
       "count": 32,
-      "pct": 7.4
+      "pct": 7.3
     },
     {
       "name": "E",
       "count": 107,
-      "pct": 24.6
+      "pct": 24.5
     },
     {
       "name": "F",
@@ -510,7 +510,7 @@
   "bailTypes": [
     {
       "name": "NONE",
-      "count": 4700,
+      "count": 4701,
       "pct": 53.8
     },
     {
@@ -559,12 +559,12 @@
         "count": 115
       }
     ],
-    "currentMedianDaysHeld": 64.1,
+    "currentMedianDaysHeld": 64,
     "currentLongestDaysHeld": 1114
   },
   "bond": {
     "withBond": 323,
-    "noBond": 135,
+    "noBond": 136,
     "medianBond": 27500,
     "maxBond": 20225000,
     "totalBond": 87551125
