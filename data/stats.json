@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T22:15:19",
+  "generatedAt": "2027-01-01T22:38:17",
   "monitoringSince": "2026-10-10T18:32:10",
   "totals": {
     "bookingsTracked": 2119,
@@ -456,8 +456,8 @@
     },
     {
       "name": "B",
-      "count": 31,
-      "pct": 7.2
+      "count": 30,
+      "pct": 6.9
     },
     {
       "name": "C",
@@ -486,8 +486,8 @@
     },
     {
       "name": "H",
-      "count": 12,
-      "pct": 2.8
+      "count": 13,
+      "pct": 3
     },
     {
       "name": "JDH",
